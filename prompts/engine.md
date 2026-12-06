@@ -5,14 +5,14 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 ## Shot fields
 ```json
 {
-  "say": "Max had exactly one day with his dog.",
+  "say": "Max had exactly one day with his robot twin.",
   "set": "park",
   "cam": "mid",
   "time": "day",
   "music": "happy",
   "actors": [
     { "id": "max", "at": [-0.8, 0.4], "face": 40, "pose": "hug", "mood": "happy" },
-    { "id": "dog", "at": [0.7, 0.6], "face": -60, "mood": "happy" }
+    { "id": "twin", "at": [0.7, 0.6], "face": -60, "mood": "happy" }
   ]
 }
 ```
@@ -48,7 +48,7 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 "cast": {
   "bix": { "name": "Bix", "skin": "#f6cfa6", "shirt": "#12b886", "pants": "#1c3d5a", "hair": "#2b1d14", "hairStyle": "short", "hoodie": true },
   "max": { "name": "Max", "skin": "#e8b48a", "shirt": "#fa5252", "pants": "#364fc7", "hair": "#7a4a21", "hairStyle": "short" },
-  "dog": { "name": "Block Dog", "kind": "dog", "skin": "#74c0fc", "pants": "#1c7ed6", "shirt": "#74c0fc" }
+  "twin": { "name": "Block Max", "skin": "#74c0fc", "shirt": "#fa5252", "pants": "#364fc7", "hair": "#1c7ed6", "hairStyle": "short" }
 }
 ```
 - Always include **bix exactly as above**. At most 6 cast members.

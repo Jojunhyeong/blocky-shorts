@@ -161,11 +161,13 @@ export function pastList() {
   if (!history.length) return '- (none yet)'
   const views = (h) => (typeof h.views === 'number' ? `; ${h.views} views after ${h.viewsAge ?? '?'} days` : '')
   const list = history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item}${views(h)})`).join('\n')
+  const recentItems = history.slice(-7).map((h) => h.item).filter(Boolean)
+  const itemsLine = recentItems.length ? `\n\nRecent things Bix built (do NOT build the same kind of thing again): ${recentItems.join('; ')}.` : ''
   const ranked = history.filter((h) => typeof h.views === 'number' && (h.viewsAge ?? 0) >= 2 && h.length !== 'long').sort((a, b) => b.views - a.views)
-  if (ranked.length < 4) return list
+  if (ranked.length < 4) return list + itemsLine
   const top = ranked.slice(0, 3).map((h) => `"${h.title}" (${h.views})`).join(', ')
   const low = ranked.slice(-2).map((h) => `"${h.title}" (${h.views})`).join(', ')
-  return `${list}\n\nAudience signal: best so far ${top}; weakest ${low}. Lean toward what the best ones share (story type, kind of villain, kind of item, hook style) with a fresh customer and item, and move away from what the weakest share. Never copy a past plot.`
+  return `${list}\n\nAudience signal: best so far ${top}; weakest ${low}. Lean toward what the best ones share (story type, kind of villain, kind of item, hook style) with a fresh customer and item, and move away from what the weakest share. Never copy a past plot.${itemsLine}`
 }
 
 // 한국어 번역표를 ko.md 에 덧붙인다. 실패해도 업로드는 계속한다

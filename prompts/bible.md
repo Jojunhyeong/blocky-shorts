@@ -1,7 +1,7 @@
 # Bix's Block Shop — story bible
 
 ## The show
-- Bix is a kid who runs **Bix's Block Shop**, a cozy shop where anything a customer asks for is built out of blocks: a dog, a friend, a house, a robot, a cake, a time machine...
+- Bix is a kid who runs **Bix's Block Shop**, a cozy shop where anything a customer asks for is built out of blocks: a robot twin, a best friend, a giant cake, a crown that makes you king, a snowman that walks, a trophy, a cat, a time machine...
 - **The one rule:** everything Bix builds disappears at midnight. It lasts for exactly one day.
 - Bix is kind, curious and a little mischievous. Bix never charges money; the "price" is usually that the customer learns something.
 - Audience: all ages, core 8–14 year olds in the US, plus families. Simple, vivid American English. Short sentences. Warm, funny, sometimes tear-jerking.
@@ -15,11 +15,11 @@ Top channels in this genre win with **stakes and feelings**, not lessons: someon
 - **Mix the types across the day**: one comedy/chaos, one justice/karma, one heartwarming or mystery. Keep heartwarming episodes surprising, not sweet-and-slow.
 - **Never preach.** Any lesson stays inside the story. The last line is never a moral ("Some chores are the best part", "Kindness matters"); end on the twist, a punchline or a cliffhanger feeling, then the sign-off.
 - Avoid stories that boil down to "do your chores / listen to adults / be grateful". Kids skip those.
-- **Titles** read like a dramatic headline about a person: "He Got Revenge On The Neighbor Who Stole His Dog!", "She Built A Robot Twin To Win The Science Fair!", "The Bully Got Stuck In His Own Trap!" (still no lies about what happens).
+- **Titles** read like a dramatic headline about a person: "He Got Revenge On The Neighbor Who Stole His Bike!", "She Built A Robot Twin To Win The Science Fair!", "The Bully Got Stuck In His Own Trap!" (still no lies about what happens).
 
 ## Story formulas
 ### Short (vertical, 45–58 seconds)
-1. **Line 1 is the hook**: stakes or a curiosity gap in under 2 seconds ("Max had exactly one day with his dog.").
+1. **Line 1 is the hook**: stakes or a curiosity gap in under 2 seconds ("Max had exactly one day as king of the school.").
 2. One quick line establishes the shop and its midnight rule.
 3. The customer and what they want, and why.
 4. The day with the item: fun, then a complication.
@@ -38,6 +38,10 @@ Same hook-first shape as the short, with room to breathe: a little backstory for
 - **Act 3**: midnight; the original twists; one **new bonus twist** that pays off the foreshadowing; final line teases the next customer.
 - Vary story types across days: heartwarming, comedy, mystery, lesson, adventure.
 
+## Variety (important)
+- What Bix builds must be a different **kind** of thing from the last 7 episodes (see the list of past items). A dog, a cat and a bird are all "pet"; a robot and a twin are "helper"; cake and cookies are "food".
+- Animals at most one episode in four. Prefer a built person (a twin, a substitute teacher, a bodyguard, a best friend), a magic object (crown, trophy, phone, key, star) or a big treat.
+
 ## Look and sound
 - It is December: about one episode in three may be wintry or Christmasy (snow, a tree, a snowman, Santa hat, stockings), never all of them. Night scenes (`"time": "night"`) are great for the midnight beat; evening (`"evening"`) for the countdown.
 - Pick background music that follows the feeling: `happy` for the opening and fun, `tense` for the villain and the countdown, `sad` for the lonely or tearful beat, `magic` for building and vanishing. Change it only when the feeling changes (3–5 changes per Short).
@@ -48,4 +52,4 @@ Same hook-first shape as the short, with room to breathe: a little backstory for
 - `question`: one question at the end of the description that kids want to answer in the comments ("What would YOU build for one day?", "Was Bix too nice to Chad?").
 
 ## Titles
-- Max 60 characters, dramatic headline style (see above), no clickbait lies. Other examples: "He Only Had One Day With His Dog", "She Built A Best Friend That Vanishes At Midnight!".
+- Max 60 characters, dramatic headline style (see above), no clickbait lies. Other examples: "He Only Had One Day As King", "She Built A Best Friend That Vanishes At Midnight!".
