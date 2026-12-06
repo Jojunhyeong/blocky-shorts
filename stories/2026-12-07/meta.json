@@ -1,35 +1,5 @@
 {
   "date": "2026-12-07",
-  "a": {
-    "title": "She Got Blamed For Stolen Cookies. Then She Hired A Detective!",
-    "description": "Every night the cookies vanished, and Zoe got blamed. So Bix built her a block detective with just one day to crack the case before midnight.",
-    "tags": [
-      "bix block shop",
-      "cookie mystery",
-      "block detective",
-      "animated story",
-      "kids mystery",
-      "funny family story",
-      "midnight magic",
-      "blocky animation",
-      "sleepwalking dad",
-      "story for kids"
-    ],
-    "idea": {
-      "type": "mystery",
-      "customer": "Zoe, a kid blamed by her mom for cookies that vanish from the kitchen every night while her big brother Kyle smirks",
-      "item": "Detective Dot, a pink block detective girl with a nose for crumbs",
-      "twists": [
-        "The cookie thief is Dad. He sleepwalks to the kitchen every night and eats cookies fast asleep.",
-        "Dot's goodbye note says 'Case closed. P.S. I ate one too.' She was holding a cookie the whole investigation."
-      ]
-    },
-    "length": "short",
-    "hook": "Someone steals cookies at night\nThe thief will shock you...",
-    "question": "Who did YOU think was stealing the cookies?",
-    "seconds": 59.220000000000006,
-    "videoId": "2vqZFc_fEfQ"
-  },
   "usage": {
     "input": 15729,
     "output": 30977,
@@ -85,5 +55,36 @@
     "length": "mid",
     "hook": "Every sneaky bite tasted WORSE\nWait for Grandma's secret...",
     "question": "What would the cake taste like if YOU grabbed it?"
+  },
+  "x": {
+    "title": "She Got Blamed For Stolen Cookies. Then She Hired A Detective!",
+    "description": "Every night the cookies vanished, and Zoe got blamed. So Bix built her a block detective with just one day to crack the case before midnight.",
+    "tags": [
+      "bix block shop",
+      "cookie mystery",
+      "block detective",
+      "animated story",
+      "kids mystery",
+      "funny family story",
+      "midnight magic",
+      "blocky animation",
+      "sleepwalking dad",
+      "story for kids"
+    ],
+    "idea": {
+      "type": "mystery",
+      "customer": "Zoe, a kid blamed by her mom for cookies that vanish from the kitchen every night while her big brother Kyle smirks",
+      "item": "Detective Dot, a pink block detective girl with a nose for crumbs",
+      "twists": [
+        "The cookie thief is Dad. He sleepwalks to the kitchen every night and eats cookies fast asleep.",
+        "Dot's goodbye note says 'Case closed. P.S. I ate one too.' She was holding a cookie the whole investigation."
+      ]
+    },
+    "length": "short",
+    "hook": "Someone steals cookies at night\nThe thief will shock you...",
+    "question": "Who did YOU think was stealing the cookies?",
+    "seconds": 59.220000000000006,
+    "videoId": "2vqZFc_fEfQ",
+    "note": "a \uce78\uc73c\ub85c \ub9cc\ub4e4\uc5c8\uc9c0\ub9cc \uc2e4\ud589\uc774 \ub2a6\uc5b4 \uc0ac\ub78c\uc774 2026-12-07 05:44 KST \uc5d0 \uc9c1\uc811 \uacf5\uac1c. a \uce78\uc740 \uc0c8\ub85c \ucc44\uc6b4\ub2e4"
   }
 }
