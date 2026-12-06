@@ -6,7 +6,8 @@
 //   node daily.mjs --no-upload           렌더까지만(결과는 out/ 에)
 //   node daily.mjs --reuse               stories/<날짜>/ 에 이미 있는 대본은 다시 쓰지 않는다
 // 쇼츠 칸: a = 45~58초, b·c = 1분 반~2분 반. 모두 서로 다른 독립된 이야기
-// 공개 시각(UTC): a 17:00(미국 동부 낮 12시), b 23:00(오후 6시), c 02:00(오후 9시), 롱폼 22:00(오후 5시)
+// 공개 시각(UTC): a 15:00(미국 동부 오전 10시), b 19:00(오후 2시), 롱폼 22:00(오후 5시), c 00:00(오후 7시)
+//   한국 시간으로는 a 자정, b 새벽 4시, 롱폼 오전 7시, c 오전 9시. 잘 되는 채널(Bloopo)처럼 매일 같은 시각에 예약
 //   바꾸려면 PUBLISH_A / PUBLISH_B / PUBLISH_C / PUBLISH_LONG 환경변수
 // 롱폼 요일: LONG_DAYS(기본 "1,3,5" = 한국 시간 월·수·금)
 import { execFileSync } from 'node:child_process'
@@ -29,9 +30,9 @@ const dir = join(ROOT, 'stories', date)
 const FOOTER = "\n\nA new story every day at Bix's Block Shop. Subscribe and see who walks in tomorrow!\n\n※ Made with the help of AI tools."
 const FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
 const SLOTS = [
-  { slot: 'a', length: 'short', publish: process.env.PUBLISH_A || '17:00' },
-  { slot: 'b', length: 'mid', publish: process.env.PUBLISH_B || '23:00' },
-  { slot: 'c', length: 'mid', publish: process.env.PUBLISH_C || '02:00' },
+  { slot: 'a', length: 'short', publish: process.env.PUBLISH_A || '15:00' },
+  { slot: 'b', length: 'mid', publish: process.env.PUBLISH_B || '19:00' },
+  { slot: 'c', length: 'mid', publish: process.env.PUBLISH_C || '00:00' },
 ].slice(0, shortsWanted)
 
 // 다음 HH:MM(UTC). 30분 안쪽이면 다음 날로

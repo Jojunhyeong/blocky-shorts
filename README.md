@@ -5,7 +5,7 @@
 ## 흐름
 1. `generate.mjs`: Claude 가 쇼츠 대본(`stories/<날짜>/a|b|c.json`)과, 롱폼 요일이면 인기 쇼츠를 확장한 롱폼 대본(`long.json`)을 쓴다. 한국어 번역표는 `ko.md`. `validate.mjs` 검사를 통과할 때까지 고쳐 쓰게 한다.
 2. `make.mjs`: Google TTS(Chirp 3 HD Puck)로 나레이션 → 음성 길이에 맞춰 컷·자막 시간표 → Remotion + Three.js 로 렌더 → 음량 -14 LUFS.
-3. `upload.mjs`: 모두 비공개 + 공개 예약(미국 동부: 쇼츠 a 낮 12시, 롱폼 오후 5시, 쇼츠 b 오후 6시, 쇼츠 c 오후 9시). 롱폼은 썸네일도 올린다. 롱폼 원작은 업로드된 쇼츠의 조회수(youtube.readonly)로 고른다.
+3. `upload.mjs`: 모두 비공개 + 공개 예약(미국 동부: 쇼츠 a 오전 10시, 쇼츠 b 오후 2시, 롱폼 오후 5시, 쇼츠 c 오후 7시 / 한국: 자정, 새벽 4시, 오전 7시, 오전 9시). 롱폼은 썸네일도 올린다. 롱폼 원작은 업로드된 쇼츠의 조회수(youtube.readonly)로 고른다.
 4. `.github/workflows/daily.yml`: 매일 한국 시간 19:00 에 1~3 을 돌리고, `stories/` 를 저장소에 커밋한다.
 
 ## GitHub Secrets (Settings → Secrets and variables → Actions)
