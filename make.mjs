@@ -104,7 +104,19 @@ async function shotVoice(shot, story, ttsDir) {
   }
   const voice = voiceFor(who, story.cast?.[who], narrator)
   const pieces = []
-  for (const p of parts) pieces.push({ ...p, ...(await speak(p.text.replace(/["\u201c\u201d]/g, ''), { voice: p.quote ? voice : narrator, rate, dir: ttsDir })) })
+  for (const p of parts) {
+    const text = p.text.replace(/["\u201c\u201d]/g, '')
+    let r
+    try {
+      r = await speak(text, { voice: p.quote ? voice : narrator, rate, dir: ttsDir })
+    } catch (e) {
+      // 캐릭터 목소리가 실패하면 나레이터 목소리로라도 만든다(영상이 멈추지 않게)
+      if (!p.quote) throw e
+      console.log(`  경고: ${voice} 목소리 실패, 나레이터로 대신: ${e.message.slice(0, 120)}`)
+      r = await speak(text, { voice: narrator, rate, dir: ttsDir })
+    }
+    pieces.push({ ...p, ...r })
+  }
   const PAUSE = 0.08
   const id = createHash('sha1').update(pieces.map((p) => p.file).join('|')).digest('hex').slice(0, 16)
   const file = `mix-${id}.wav`
