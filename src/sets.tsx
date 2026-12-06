@@ -51,6 +51,8 @@ const Lights: React.FC<{ sky: string; fog?: boolean; indoor?: boolean }> = ({ sk
         shadow-camera-top={16}
         shadow-camera-bottom={-16}
       />
+      {/* 밤엔 얼굴이 어둡게 묻히지 않도록 카메라 쪽에서 약한 보조광 */}
+      {time === 'night' ? <directionalLight position={[0, 5, 14]} color="#e6ecff" intensity={0.9} /> : null}
       {indoor && time === 'night' ? <pointLight position={[0, 6, 2]} color="#ffd59a" intensity={30} distance={22} decay={1.6} /> : null}
     </>
   )
