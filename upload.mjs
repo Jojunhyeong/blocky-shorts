@@ -7,7 +7,7 @@ import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 let token = null
-async function accessToken() {
+export async function accessToken() {
   if (token && token.exp > Date.now() + 60_000) return token.value
   for (const k of ['YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN']) if (!process.env[k]) throw new Error(`${k} 가 없습니다`)
   const res = await fetch('https://oauth2.googleapis.com/token', {
@@ -90,6 +90,22 @@ export async function setThumbnail(videoId, png) {
   }
   console.log('  썸네일 설정 완료')
   return true
+}
+
+// 영상별 조회수(내 채널 영상, youtube.readonly 권한). 실패하면 빈 객체
+export async function videoStats(ids) {
+  const out = {}
+  for (let i = 0; i < ids.length; i += 50) {
+    const res = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=statistics&id=${ids.slice(i, i + 50).join(',')}`, {
+      headers: { authorization: `Bearer ${await accessToken()}` },
+    })
+    if (!res.ok) {
+      console.log(`  경고: 조회수 조회 실패 HTTP ${res.status}`)
+      return out
+    }
+    for (const v of (await res.json()).items ?? []) out[v.id] = Number(v.statistics?.viewCount ?? 0)
+  }
+  return out
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

@@ -1,11 +1,10 @@
-// Claude 로 하루치 이야기를 쓴다: 롱폼(8~10분) → 같은 이야기의 쇼츠(45~58초) → 한국어 번역표.
-//   ANTHROPIC_API_KEY=... node generate.mjs                    오늘 날짜(한국 시간) 폴더에 쓴다
-//   ANTHROPIC_API_KEY=... node generate.mjs --date 2026-12-07
-//   ... --no-long                                               쇼츠만(롱폼 없이 쇼츠를 바로 쓴다)
-//   ... --one-short                                             두 번째 쇼츠(short2.json)는 쓰지 않는다
-// 결과: stories/<날짜>/long.json, short.json, short2.json, meta.json, ko.md  그리고 stories/history.json 에 한 줄 추가
+// Claude 로 이야기를 쓴다.
+//   쇼츠:  generateShort({ date, slot: 'a', length: 'short' | 'mid' })  → stories/<날짜>/<slot>.json
+//   롱폼:  generateLong({ date, source })  인기 쇼츠(source = history 한 줄)를 4~8분으로 확장 → stories/<날짜>/long.json
+//   명령줄: node generate.mjs [--date 2026-12-07] [--slot a] [--length short|mid]   (쇼츠 한 편만 써 보기)
+// 모든 결과는 stories/<날짜>/meta.json 에 제목·설명·태그를, ko.md 에 한국어 번역을, stories/history.json 에 한 줄을 남긴다.
 // 모델: STORY_MODEL(기본 claude-opus-5-5), SMALL_MODEL(기본 claude-haiku-5-5)
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { validate, wordCount } from './validate.mjs'
@@ -111,9 +110,20 @@ async function writeValid({ system, prompt, tag, mode, maxTokens, model = STORY_
   throw new Error(`${mode} 이야기를 3번 시도해도 검사를 통과하지 못했습니다`)
 }
 
-function loadHistory() {
-  const p = join(ROOT, 'stories', 'history.json')
-  return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : []
+const HISTORY = join(ROOT, 'stories', 'history.json')
+export function loadHistory() {
+  return existsSync(HISTORY) ? JSON.parse(readFileSync(HISTORY, 'utf8')) : []
+}
+export function saveHistory(h) {
+  writeFileSync(HISTORY, JSON.stringify(h, null, 2))
+}
+
+function readMeta(dir) {
+  const p = join(dir, 'meta.json')
+  return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : {}
+}
+function writeMeta(dir, meta) {
+  writeFileSync(join(dir, 'meta.json'), JSON.stringify(meta, null, 2))
 }
 
 // 캐스트에 Bix 를 고정값으로 넣고, 목소리·상단 문구를 채운다
@@ -125,143 +135,116 @@ function finish(story, title) {
   return story
 }
 
-const SCHEMA_LONG = `Return exactly this, nothing else:
-<episode>
-{
-  "idea": { "type": "heartwarming|comedy|mystery|lesson|adventure", "customer": "...", "item": "what Bix builds", "twists": ["...", "...", "..."] },
-  "title": "long video title, max 60 chars",
-  "description": "2-3 sentence YouTube description for the long video, no links",
-  "tags": ["8-12 lowercase tags, no brand names"],
-  "thumbnail": { "shot": <1-based index of the most emotional shot>, "text": "max 4 words, ALL CAPS" },
-  "story": { "title": "...", "cast": { ... }, "shots": [ ... ] }
-}
-</episode>`
 
-const SCHEMA_SHORT = `Return exactly this, nothing else:
-<short>
+const SCHEMA = (tag, extra = '') => `Return exactly this, nothing else:
+<${tag}>
 {
-  "title": "short title, max 60 chars (do not add #shorts)",
-  "description": "1-2 sentences for the Short's description, no links",
+  "idea": { "type": "heartwarming|comedy|mystery|lesson|adventure", "customer": "...", "item": "what Bix builds", "twists": ["...", "..."] },
+  "title": "max 60 chars, emotional or curiosity-driven (do not add #shorts)",
+  "description": "1-3 sentences for YouTube, no links",
+  "tags": ["8-12 lowercase tags, no brand names"],${extra}
   "story": { "title": "...", "cast": { ... }, "shots": [ ... ] }
 }
-</short>`
+</${tag}>`
 
 function systemPrompt() {
   const bible = readFileSync(join(ROOT, 'prompts', 'bible.md'), 'utf8')
   const engine = readFileSync(join(ROOT, 'prompts', 'engine.md'), 'utf8')
-  return `You write daily episodes for a YouTube channel of blocky 3D animated story videos.\n\n${bible}\n\n${engine}`
+  return `You write episodes for a YouTube channel of blocky 3D animated story videos.\n\n${bible}\n\n${engine}`
 }
 
 function pastList() {
-  const history = loadHistory().slice(-60)
+  const history = loadHistory().slice(-80)
   return history.length
-    ? history.map((h) => `- ${h.date}: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item})`).join('\n')
+    ? history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item})`).join('\n')
     : '- (none yet)'
 }
 
-const SCHEMA_STANDALONE = SCHEMA_SHORT.replace('"title": "short title', '"idea": { "type": "...", "customer": "...", "item": "..." },\n  "tags": ["8-12 lowercase tags"],\n  "title": "short title')
-
-// 하루 두 번째 쇼츠: 롱폼과 다른 손님·물건의 독립된 이야기 → stories/<날짜>/short2.json, meta.short2
-export async function generateExtraShort({ date = todayKST() } = {}) {
-  const dir = join(ROOT, 'stories', date)
-  mkdirSync(dir, { recursive: true })
-  console.log(`두 번째 쇼츠 대본 쓰는 중 (${STORY_MODEL})`)
-  const ep = await writeValid({
-    system: systemPrompt(),
-    tag: 'short',
-    mode: 'short',
-    maxTokens: 12000,
-    prompt: `Write a SECOND, standalone short episode for ${date}: 45-58 seconds, 12-16 shots, 120-155 words. Pick a different story type, customer and item from everything below, including today's. It must be complete on its own (hook first, two twists, cozy sign-off naming Bix's Block Shop).\n\nEpisodes already made:\n${pastList()}\n\n${SCHEMA_STANDALONE}`,
-    fix: (o) => o.story && finish(o.story, o.title),
-  })
-  writeFileSync(join(dir, 'short2.json'), JSON.stringify(ep.story, null, 2))
-  console.log(`  두 번째 쇼츠: "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
-  const metaPath = join(dir, 'meta.json')
-  const meta = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8')) : { date }
-  meta.short2 = { title: ep.title, description: ep.description, tags: ep.tags ?? [], idea: ep.idea ?? {} }
-  meta.usage = usage
-  writeFileSync(metaPath, JSON.stringify(meta, null, 2))
-  const hist = loadHistory()
-  hist.push({ date, title: ep.title, type: ep.idea?.type ?? '', customer: ep.idea?.customer ?? '', item: ep.idea?.item ?? '', slot: 'short2' })
-  writeFileSync(join(ROOT, 'stories', 'history.json'), JSON.stringify(hist, null, 2))
-  return meta.short2
-}
-
-export async function generate({ date = todayKST(), long = true } = {}) {
-  const system = systemPrompt()
-  const past = pastList()
-  const dir = join(ROOT, 'stories', date)
-  mkdirSync(dir, { recursive: true })
-
-  let longEp = null
-  if (long) {
-    console.log(`롱폼 대본 쓰는 중 (${STORY_MODEL})`)
-    longEp = await writeValid({
-      system,
-      tag: 'episode',
-      mode: 'long',
-      maxTokens: 48000,
-      prompt: `Write today's episode (${date}) as a LONG video: 8-10 minutes, 95-130 shots, 1150-1500 words of narration in total.\n\nEpisodes already made (do NOT repeat their customer, item or twist; vary the story type):\n${past}\n\n${SCHEMA_LONG}`,
-      fix: (o) => o.story && finish(o.story, o.title),
-    })
-    writeFileSync(join(dir, 'long.json'), JSON.stringify(longEp.story, null, 2))
-    console.log(`  롱폼: "${longEp.title}" 컷 ${longEp.story.shots.length}개, ${wordCount(longEp.story)}단어`)
-  }
-
-  console.log(`쇼츠 대본 쓰는 중 (${STORY_MODEL})`)
-  const shortPrompt = longEp
-    ? `Here is today's long episode:\n<episode>${JSON.stringify(longEp)}</episode>\n\nNow write the SHORT version of the same story: 45-58 seconds, 12-16 shots, 120-155 words. It must be complete and satisfying on its own (hook first, two twists, cozy sign-off) but leave out the extra scenes the long video has, so viewers still want the full story. Reuse the same cast ids and colors. End the last line with an invitation like "The full story is on our channel."\n\n${SCHEMA_SHORT}`
-    : `Write today's episode (${date}) as a SHORT video: 45-58 seconds, 12-16 shots, 120-155 words.\n\nEpisodes already made (do NOT repeat their customer, item or twist):\n${past}\n\n${SCHEMA_STANDALONE}`
-  const shortEp = await writeValid({
-    system,
-    tag: 'short',
-    mode: 'short',
-    maxTokens: 12000,
-    prompt: shortPrompt,
-    fix: (o) => o.story && finish(o.story, o.title),
-  })
-  writeFileSync(join(dir, 'short.json'), JSON.stringify(shortEp.story, null, 2))
-  console.log(`  쇼츠: "${shortEp.title}" 컷 ${shortEp.story.shots.length}개, ${wordCount(shortEp.story)}단어`)
-
-  // 한국어 번역표(사람이 내용을 확인하는 용도). 실패해도 업로드는 계속한다
-  let ko = ''
+// 한국어 번역표를 ko.md 에 덧붙인다. 실패해도 업로드는 계속한다
+async function appendKorean(dir, heading, ep) {
   try {
-    console.log(`한국어 번역표 만드는 중 (${SMALL_MODEL})`)
-    const lines = (s) => s.shots.map((x, i) => `${i + 1}. ${x.say}`).join('\n')
-    ko = await claude({
+    const lines = ep.story.shots.map((x, i) => `${i + 1}. ${x.say}`).join('\n')
+    const md = await claude({
       model: SMALL_MODEL,
       maxTokens: 8000,
       system: 'You translate English narration into natural Korean for a Korean channel owner who checks each episode.',
-      messages: [{
-        role: 'user',
-        content: `Write a Korean markdown report.\n\n# 제목 (Korean translation of the title)\n## 쇼츠 나레이션\nA table: | 컷 | 영어 | 한국어 | for every line below.\n${longEp ? '## 롱폼 줄거리\nA Korean summary of the long episode in 3 acts (one short paragraph each) and list the twists.\n' : ''}\nShort title: ${shortEp.title}\nShort lines:\n${lines(shortEp.story)}\n${longEp ? `\nLong title: ${longEp.title}\nLong lines:\n${lines(longEp.story)}` : ''}`,
-      }],
+      messages: [{ role: 'user', content: `Write Korean markdown: first a line "### <Korean translation of the title>", then a table | 컷 | 영어 | 한국어 | for every line. No other text.\n\nTitle: ${ep.title}\n${lines}` }],
     })
+    appendFileSync(join(dir, 'ko.md'), `\n## ${heading}\n${md}\n`)
   } catch (e) {
-    ko = `번역표를 만들지 못했습니다: ${e.message}`
+    appendFileSync(join(dir, 'ko.md'), `\n## ${heading}\n번역표를 만들지 못했습니다: ${e.message}\n`)
   }
-  writeFileSync(join(dir, 'ko.md'), ko)
+}
 
-  const idea = longEp?.idea ?? shortEp.idea ?? {}
-  const meta = {
-    date,
-    idea,
-    short: { title: shortEp.title, description: shortEp.description },
-    long: longEp ? { title: longEp.title, description: longEp.description, thumbnail: longEp.thumbnail } : null,
-    tags: longEp?.tags ?? shortEp.tags ?? [],
-    usage,
-  }
-  writeFileSync(join(dir, 'meta.json'), JSON.stringify(meta, null, 2))
+const LENGTHS = {
+  short: '45-58 seconds, 12-16 shots, 120-155 words of narration in total ("Short" formula)',
+  mid: '1.5-2.5 minutes, 24-38 shots, 240-370 words of narration in total ("Story short" formula)',
+}
+
+// 독립된 쇼츠 한 편
+export async function generateShort({ date = todayKST(), slot = 'a', length = 'short' } = {}) {
+  const dir = join(ROOT, 'stories', date)
+  mkdirSync(dir, { recursive: true })
+  console.log(`쇼츠 ${slot}(${length}) 대본 쓰는 중 (${STORY_MODEL})`)
+  const ep = await writeValid({
+    system: systemPrompt(),
+    tag: 'short',
+    mode: length,
+    maxTokens: length === 'mid' ? 20000 : 12000,
+    prompt: `Write a new standalone vertical episode for ${date}: ${LENGTHS[length]}. It must be complete on its own: hook in line 1, twists at the end, cozy sign-off naming Bix's Block Shop.\n\nEpisodes already made (pick a different customer, item and twist; vary the story type, especially versus today's):\n${pastList()}\n\n${SCHEMA('short')}`,
+    fix: (o) => o.story && finish(o.story, o.title),
+  })
+  const file = join(dir, `${slot}.json`)
+  writeFileSync(file, JSON.stringify(ep.story, null, 2))
+  console.log(`  "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
+  const meta = readMeta(dir)
+  meta.date = date
+  meta[slot] = { title: ep.title, description: ep.description, tags: ep.tags ?? [], idea: ep.idea ?? {}, length }
+  await appendKorean(dir, `쇼츠 ${slot} (${length === 'mid' ? '1분 반~2분 반' : '1분 이내'})`, ep)
+  meta.usage = usage
+  writeMeta(dir, meta)
   const hist = loadHistory()
-  hist.push({ date, title: longEp?.title ?? shortEp.title, type: idea.type ?? '', customer: idea.customer ?? '', item: idea.item ?? '' })
-  writeFileSync(join(ROOT, 'stories', 'history.json'), JSON.stringify(hist, null, 2))
-  console.log(`토큰: 입력 ${usage.input}, 출력 ${usage.output}`)
-  return { dir, meta }
+  hist.push({ date, slot, length, title: ep.title, type: ep.idea?.type ?? '', customer: ep.idea?.customer ?? '', item: ep.idea?.item ?? '', file: `stories/${date}/${slot}.json` })
+  saveHistory(hist)
+  return meta[slot]
+}
+
+// 인기 쇼츠를 4~8분 롱폼으로 확장
+export async function generateLong({ date = todayKST(), source }) {
+  const dir = join(ROOT, 'stories', date)
+  mkdirSync(dir, { recursive: true })
+  const srcStory = JSON.parse(readFileSync(join(ROOT, source.file), 'utf8'))
+  console.log(`롱폼 대본 쓰는 중: "${source.title}" 확장 (${STORY_MODEL})`)
+  const ep = await writeValid({
+    system: systemPrompt(),
+    tag: 'episode',
+    mode: 'long',
+    maxTokens: 40000,
+    prompt: `This short did well with viewers:\n<short>${JSON.stringify({ title: source.title, story: srcStory })}</short>\n\nExpand it into a LONG horizontal video (the "Long" formula): 4-8 minutes, 60-110 shots, 700-1200 words of narration in total. Keep the same customer, item, cast ids/colors and twists, and add backstory, a new problem with a choice, a midpoint countdown crisis, foreshadowing and one new bonus twist. The title should feel like the full story (e.g. "... (Full Story)").\n\n${SCHEMA('episode', '\n  "thumbnail": { "shot": <1-based index of the most emotional shot>, "text": "max 4 words, ALL CAPS" },')}`,
+    fix: (o) => o.story && finish(o.story, o.title),
+  })
+  writeFileSync(join(dir, 'long.json'), JSON.stringify(ep.story, null, 2))
+  console.log(`  롱폼: "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
+  const meta = readMeta(dir)
+  meta.date = date
+  meta.long = { title: ep.title, description: ep.description, tags: ep.tags ?? [], thumbnail: ep.thumbnail, source: { date: source.date, slot: source.slot, videoId: source.videoId ?? null } }
+  await appendKorean(dir, '롱폼', ep)
+  meta.usage = usage
+  writeMeta(dir, meta)
+  const hist = loadHistory()
+  for (const h of hist) if (h.file === source.file) h.expanded = date
+  hist.push({ date, slot: 'long', length: 'long', title: ep.title, type: source.type ?? '', customer: source.customer ?? '', item: source.item ?? '', file: `stories/${date}/long.json`, from: source.file })
+  saveHistory(hist)
+  return meta.long
+}
+
+export function tokenUsage() {
+  return usage
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2)
-  const date = args.includes('--date') ? args[args.indexOf('--date') + 1] : todayKST()
-  await generate({ date, long: !args.includes('--no-long') })
-  if (!args.includes('--one-short')) await generateExtraShort({ date })
+  const opt = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d)
+  await generateShort({ date: opt('--date', todayKST()), slot: opt('--slot', 'a'), length: opt('--length', 'short') })
+  console.log(`토큰: 입력 ${usage.input}, 출력 ${usage.output}`)
 }

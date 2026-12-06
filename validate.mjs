@@ -1,5 +1,6 @@
 // 이야기 JSON 검사: 렌더러가 그릴 수 있는 값만 들어 있는지, 길이가 맞는지.
-//   node validate.mjs stories/2026-12-07/short.json short
+//   node validate.mjs stories/2026-12-07/a.json short
+//   node validate.mjs stories/2026-12-07/b.json mid
 //   node validate.mjs stories/2026-12-07/long.json long
 // generate.mjs 가 Claude 의 답을 받을 때마다 이 검사를 돌리고, 틀린 곳을 알려 다시 쓰게 한다.
 import { readFileSync } from 'node:fs'
@@ -11,9 +12,11 @@ export const GESTURES = ['idle', 'walk', 'cry', 'sad', 'shock', 'point', 'wave',
 export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry']
 export const HAIR = ['short', 'long', 'none']
 
+// short = 45~58초 쇼츠, mid = 1분 반~2분 반 쇼츠, long = 4~8분 롱폼(인기 쇼츠를 확장)
 export const LIMITS = {
   short: { shots: [11, 18], words: [110, 170] },
-  long: { shots: [85, 140], words: [1050, 1650] },
+  mid: { shots: [20, 42], words: [220, 390] },
+  long: { shots: [50, 120], words: [600, 1300] },
 }
 
 const HEX = /^#[0-9a-fA-F]{6}$/

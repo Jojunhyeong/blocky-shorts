@@ -17,11 +17,15 @@
 6. **Twist 1**, then **twist 2** right at the end. Twists must be fair and heartwarming or funny, never cruel.
 7. Last line: a cozy sign-off that names Bix's Block Shop.
 
-### Long (horizontal, 8–10 minutes)
-- **Cold open**: 2–3 shots flash-forward to the emotional peak, then a line like "One day earlier..."
-- **Act 1**: optional comic gag with another customer that shows the rule; the protagonist's backstory (why they need this); the ask; Bix building it. Plant **foreshadowing clues** viewers can notice later.
-- **Act 2**: fun montage; a first problem with a moral choice; a **midpoint crisis** with a countdown ("Six hours left...").
-- **Act 3**: midnight; twist 1; twist 2 that pays off the foreshadowing; a bonus twist 3; final line teases the next customer ("Tomorrow, someone asks Bix for...").
+### Story short (vertical, 1.5–2.5 minutes)
+Same hook-first shape as the short, with room to breathe: a little backstory for the customer, two or three beats during the day (one funny, one problem with a choice), a countdown feeling toward midnight, then twist 1 and a final twist 2 that pays off a small clue planted earlier. Keep every line moving; no filler.
+
+### Long (horizontal, 4–8 minutes) — an expanded version of a popular short
+- Keep the short's core story, customer, item and twists so fans recognize it, and add what the short had no time for.
+- **Cold open**: 2–3 shots flash-forward to the emotional peak, then "One day earlier..."
+- **Act 1**: optional comic gag with another customer that shows the rule; the protagonist's backstory; the ask; Bix building it. Plant **foreshadowing clues**.
+- **Act 2**: fun montage; a new problem with a moral choice; a **midpoint crisis** with a countdown ("Six hours left...").
+- **Act 3**: midnight; the original twists; one **new bonus twist** that pays off the foreshadowing; final line teases the next customer.
 - Vary story types across days: heartwarming, comedy, mystery, lesson, adventure.
 
 ## Titles
