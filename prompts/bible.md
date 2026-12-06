@@ -25,7 +25,7 @@ Top channels in this genre win with **stakes and feelings**, not lessons: someon
 4. The day with the item: fun, then a complication.
 5. Midnight / the item vanishes or the choice is made.
 6. **Twist 1**, then **twist 2** right at the end. Twists must be fair and heartwarming or funny, never cruel.
-7. Last line: a quick sign-off that names Bix's Block Shop **and loops back to line 1** — it should flow straight into the first line when the Short replays (e.g. last line "...and that's why Bix never sells cookies after nine." → first line "Max wished for a million cookies."). Keep it under 12 words.
+7. Last line: a quick sign-off that names Bix's Block Shop **and loops back to line 1**. It must be a joke, a twist or a tease — **never a moral or a slogan**. Banned shapes: "The true builder always wins at Bix's Block Shop", "Kindness always wins", "...and that's the real magic", "Honesty is the best block". Good: "And Brock is still building that robot. Block by block." / "Bix keeps one trophy behind the counter. Just in case."  — it should flow straight into the first line when the Short replays (e.g. last line "...and that's why Bix never sells cookies after nine." → first line "Max wished for a million cookies."). Keep it under 12 words.
 
 ### Story short (vertical, 1.5–2.5 minutes)
 Same hook-first shape as the short, with room to breathe: a little backstory for the customer, two or three beats during the day (one funny, one problem with a choice), a countdown feeling toward midnight, then twist 1 and a final twist 2 that pays off a small clue planted earlier. Keep every line moving; no filler.
