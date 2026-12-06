@@ -2,6 +2,7 @@
 //   node daily.mjs                       오늘(한국 시간)
 //   node daily.mjs --date 2026-12-07     날짜 지정
 //   node daily.mjs --shorts 2            쇼츠 편수(기본 SHORTS_PER_DAY 또는 3)
+//   node daily.mjs --slots c             그 칸(a|b|c)만 만든다. 공개 시각은 그 칸의 시각
 //   node daily.mjs --long yes|no|auto    롱폼(기본 auto: LONG_DAYS 요일에만)
 //   node daily.mjs --no-upload           렌더까지만(결과는 out/ 에)
 //   node daily.mjs --publish-now         예약 없이 바로 공개(수동 시험용)
@@ -33,11 +34,13 @@ const longMode = { true: 'yes', false: 'no' }[opt('--long', 'auto')] ?? opt('--l
 const dir = join(ROOT, 'stories', date)
 const FOOTER = "\n\nA new story every day at Bix's Block Shop. Subscribe and see who walks in tomorrow!\n\n※ Made with the help of AI tools."
 const FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
+// --slots c 처럼 특정 칸만 만들 수 있다(빠진 한 편만 채울 때)
+const onlySlots = opt('--slots', '') ? opt('--slots', '').split(',').map((x) => x.trim()) : null
 const SLOTS = [
   { slot: 'a', length: 'short', publish: process.env.PUBLISH_A || '15:00' },
   { slot: 'b', length: 'mid', publish: process.env.PUBLISH_B || '19:00' },
   { slot: 'c', length: 'mid', publish: process.env.PUBLISH_C || '00:00' },
-].slice(0, shortsWanted)
+].slice(0, shortsWanted).filter((x) => !onlySlots || onlySlots.includes(x.slot))
 
 // 다음 HH:MM(UTC). 30분 안쪽이면 다음 날로
 // 공개 시각: 이 날짜(한국 날짜 D)의 미국 시간대 슬롯. 12시 이후 UTC 는 D, 그 전(00:00 등)은 D+1 UTC.
