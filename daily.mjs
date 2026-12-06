@@ -4,6 +4,7 @@
 //   node daily.mjs --shorts 2            쇼츠 편수(기본 SHORTS_PER_DAY 또는 3)
 //   node daily.mjs --long yes|no|auto    롱폼(기본 auto: LONG_DAYS 요일에만)
 //   node daily.mjs --no-upload           렌더까지만(결과는 out/ 에)
+//   node daily.mjs --publish-now         예약 없이 바로 공개(수동 시험용)
 //   node daily.mjs --reuse               stories/<날짜>/ 에 이미 있는 대본은 다시 쓰지 않는다
 // 쇼츠 칸: a = 45~58초, b·c = 1분 반~2분 반. 모두 서로 다른 독립된 이야기
 // 공개 시각(UTC): a 15:00(미국 동부 오전 10시), b 19:00(오후 2시), 롱폼 22:00(오후 5시), c 00:00(오후 7시)
@@ -24,6 +25,7 @@ const opt = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d)
 const date = opt('--date', todayKST())
 const upload = !args.includes('--no-upload')
 const reuse = args.includes('--reuse')
+const publicNow = args.includes('--publish-now')
 const shortsWanted = Math.max(0, Math.min(3, Number(opt('--shorts', process.env.SHORTS_PER_DAY ?? 3))))
 // true/false 도 받는다(예전 워크플로 선택지가 yes/no 대신 true/false 로 보였다)
 const longMode = { true: 'yes', false: 'no' }[opt('--long', 'auto')] ?? opt('--long', 'auto')
@@ -124,6 +126,7 @@ for (const { slot, length, publish } of SLOTS) {
       tags: [...(m.tags ?? []), 'shorts'],
       publishAt: nextUtc(publish),
       short: true,
+      publicNow,
     })
     m.videoId = v.id
     recordVideo(file, v.id)
@@ -153,6 +156,7 @@ if (wantLong) {
         description: `${m.description}${FOOTER}\n\n${hashtags(m.tags ?? [])}`,
         tags: m.tags ?? [],
         publishAt: nextUtc(process.env.PUBLISH_LONG || '22:00'),
+        publicNow,
       })
       await setThumbnail(v.id, thumb)
       m.videoId = v.id

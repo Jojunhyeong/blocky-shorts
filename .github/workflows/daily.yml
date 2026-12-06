@@ -11,6 +11,10 @@ on:
         description: '업로드하지 않고 렌더까지만(결과는 Artifacts 에)'
         type: boolean
         default: false
+      publish_now:
+        description: '예약 없이 바로 공개(시험용)'
+        type: boolean
+        default: false
       shorts:
         description: '쇼츠 편수(0~3)'
         type: string
@@ -66,6 +70,7 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ inputs.no_upload }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
+          if [ "${{ inputs.publish_now }}" = "true" ]; then ARGS="$ARGS --publish-now"; fi
           if [ -n "${{ inputs.shorts }}" ]; then ARGS="$ARGS --shorts ${{ inputs.shorts }}"; fi
           if [ -n "${{ inputs.long }}" ]; then ARGS="$ARGS --long ${{ inputs.long }}"; fi
           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi

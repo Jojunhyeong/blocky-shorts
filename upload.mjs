@@ -28,7 +28,7 @@ export async function accessToken() {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
-export async function uploadVideo(file, { title, description, tags = [], publishAt, short = false }) {
+export async function uploadVideo(file, { title, description, tags = [], publishAt, short = false, publicNow = false }) {
   const size = statSync(file).size
   const snippet = {
     title: title.slice(0, 100),
@@ -39,12 +39,12 @@ export async function uploadVideo(file, { title, description, tags = [], publish
     defaultAudioLanguage: 'en',
   }
   const status = {
-    privacyStatus: 'private',
+    privacyStatus: publicNow ? 'public' : 'private',
     selfDeclaredMadeForKids: false, // 전 연령 대상(아동 전용 아님)
     containsSyntheticMedia: true, // AI 도구로 만든 영상임을 밝힌다
     embeddable: true,
   }
-  if (publishAt) status.publishAt = publishAt
+  if (publishAt && !publicNow) status.publishAt = publishAt
   for (let attempt = 1; ; attempt++) {
     try {
       const init = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
@@ -66,7 +66,7 @@ export async function uploadVideo(file, { title, description, tags = [], publish
       const body = await put.text()
       if (!put.ok) throw Object.assign(new Error(`업로드 실패 HTTP ${put.status}: ${body.slice(0, 400)}`), { status: put.status })
       const video = JSON.parse(body)
-      console.log(`업로드 완료${short ? '(쇼츠)' : ''}: https://youtu.be/${video.id} (${video.status?.privacyStatus}${publishAt ? `, 공개 예약 ${publishAt}` : ''})`)
+      console.log(`업로드 완료${short ? '(쇼츠)' : ''}: https://youtu.be/${video.id} (${video.status?.privacyStatus}${publishAt && !publicNow ? `, 공개 예약 ${publishAt}` : ''})`)
       return video
     } catch (e) {
       const retry = !e.status || e.status >= 500 || e.status === 429
