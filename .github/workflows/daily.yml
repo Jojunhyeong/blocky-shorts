@@ -18,8 +18,8 @@ on:
       long:
         description: '롱폼: auto(월·수·금) / yes / no'
         type: choice
-        options: [auto, yes, no]
-        default: auto
+        options: ['auto', 'yes', 'no']
+        default: 'auto'
       date:
         description: '날짜(비우면 오늘, 예: 2026-12-07)'
         type: string

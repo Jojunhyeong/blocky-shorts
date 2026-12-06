@@ -25,7 +25,8 @@ const date = opt('--date', todayKST())
 const upload = !args.includes('--no-upload')
 const reuse = args.includes('--reuse')
 const shortsWanted = Math.max(0, Math.min(3, Number(opt('--shorts', process.env.SHORTS_PER_DAY ?? 3))))
-const longMode = opt('--long', 'auto')
+// true/false 도 받는다(예전 워크플로 선택지가 yes/no 대신 true/false 로 보였다)
+const longMode = { true: 'yes', false: 'no' }[opt('--long', 'auto')] ?? opt('--long', 'auto')
 const dir = join(ROOT, 'stories', date)
 const FOOTER = "\n\nA new story every day at Bix's Block Shop. Subscribe and see who walks in tomorrow!\n\n※ Made with the help of AI tools."
 const FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
