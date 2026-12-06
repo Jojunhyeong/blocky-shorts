@@ -40,12 +40,17 @@ const SLOTS = [
 ].slice(0, shortsWanted)
 
 // 다음 HH:MM(UTC). 30분 안쪽이면 다음 날로
-function nextUtc(hhmm) {
+// 공개 시각: 이 날짜(한국 날짜 D)의 미국 시간대 슬롯. 12시 이후 UTC 는 D, 그 전(00:00 등)은 D+1 UTC.
+// 실행이 늦어 슬롯이 지났으면 다음 날로 미루지 않고 지금부터 40분 + 편마다 90분 간격으로 당긴다
+// (다음 날로 미루면 다음 날 편과 같은 시각에 겹친다)
+function nextUtc(hhmm, k = 0) {
   const [h, m] = hhmm.split(':').map(Number)
-  const t = new Date()
+  const t = new Date(`${date}T00:00:00Z`)
   t.setUTCHours(h, m, 0, 0)
-  if (t.getTime() < Date.now() + 30 * 60_000) t.setUTCDate(t.getUTCDate() + 1)
-  return t.toISOString().replace(/\.\d{3}Z$/, 'Z')
+  if (h < 12) t.setUTCDate(t.getUTCDate() + 1)
+  const soon = Date.now() + (40 + k * 90) * 60_000
+  const at = t.getTime() < Date.now() + 30 * 60_000 ? new Date(soon) : t
+  return at.toISOString().replace(/\.\d{3}Z$/, 'Z')
 }
 
 const hashtags = (tags) => tags.slice(0, 3).map((t) => `#${t.replace(/[^a-z0-9]/gi, '')}`).filter((t) => t.length > 1).join(' ')
@@ -132,9 +137,17 @@ const t0 = Date.now()
 const done = []
 
 // 1) 쇼츠
+// 같은 날을 다시 돌려도 안전하게: 이미 올린 편은 건너뛰고, 대본이 있으면 다시 쓰지 않는다(Claude 비용·중복 방지).
+// 한 편이 실패해도 다음 편은 계속 만들고, 끝에 실패로 끝낸다.
+const failures = []
 for (const { slot, length, publish } of SLOTS) {
   const file = `stories/${date}/${slot}.json`
-  if (!(reuse && existsSync(join(ROOT, file)))) await generateShort({ date, slot, length })
+  if (upload && readMeta()[slot]?.videoId) {
+    console.log(`쇼츠 ${slot}: 이미 올림(https://youtu.be/${readMeta()[slot].videoId}), 건너뜀`)
+    continue
+  }
+  try {
+  if (!(existsSync(join(ROOT, file)) && (reuse || readMeta()[slot]))) await generateShort({ date, slot, length })
   const meta = readMeta()
   console.log(`쇼츠 ${slot} 음성·렌더`)
   const tl = await buildTimeline(JSON.parse(readFileSync(join(ROOT, file), 'utf8')))
@@ -148,7 +161,7 @@ for (const { slot, length, publish } of SLOTS) {
       title: m.title,
       description: `${m.description}${ask(m)}${FOOTER}\n\n#shorts ${hashtags(m.tags ?? [])}`,
       tags: [...(m.tags ?? []), 'shorts'],
-      publishAt: privateOnly ? undefined : nextUtc(publish),
+      publishAt: privateOnly ? undefined : nextUtc(publish, SLOTS.findIndex((x) => x.slot === slot)),
       short: true,
       publicNow,
     })
@@ -157,11 +170,16 @@ for (const { slot, length, publish } of SLOTS) {
     done.push(`쇼츠 ${slot}: https://youtu.be/${v.id}`)
   }
   writeMeta(meta)
+  } catch (e) {
+    console.log(`쇼츠 ${slot} 실패: ${e.stack ?? e}`)
+    failures.push(`쇼츠 ${slot}`)
+  }
 }
 
 // 2) 롱폼(요일에 따라)
-if (wantLong) {
-  const source = reuse && existsSync(join(dir, 'long.json')) ? 'reuse' : await pickSource()
+if (wantLong && upload && readMeta().long?.videoId) console.log(`롱폼: 이미 올림, 건너뜀`)
+else if (wantLong) try {
+  const source = existsSync(join(dir, 'long.json')) && (reuse || readMeta().long) ? 'reuse' : await pickSource()
   if (!source) console.log('롱폼: 키울 쇼츠가 아직 없어 건너뜀')
   else {
     if (source !== 'reuse') await generateLong({ date, source })
@@ -179,7 +197,7 @@ if (wantLong) {
         title: m.title,
         description: `${m.description}${ask(m)}${FOOTER}\n\n${hashtags(m.tags ?? [])}`,
         tags: m.tags ?? [],
-        publishAt: privateOnly ? undefined : nextUtc(process.env.PUBLISH_LONG || '22:00'),
+        publishAt: privateOnly ? undefined : nextUtc(process.env.PUBLISH_LONG || '22:00', 3),
         publicNow,
       })
       await setThumbnail(v.id, thumb)
@@ -190,9 +208,16 @@ if (wantLong) {
     }
     writeMeta(meta)
   }
+} catch (e) {
+  console.log(`롱폼 실패: ${e.stack ?? e}`)
+  failures.push('롱폼')
 }
 
 const meta = readMeta()
 meta.usage = tokenUsage()
 writeMeta(meta)
 console.log(`\n${done.join('\n')}\n토큰: 입력 ${meta.usage.input}, 출력 ${meta.usage.output}\n끝 (${((Date.now() - t0) / 60000).toFixed(1)}분)`)
+if (failures.length) {
+  console.log(`실패: ${failures.join(', ')} — 같은 날짜로 다시 돌리면 올린 편은 건너뛰고 나머지만 만든다`)
+  process.exit(1)
+}

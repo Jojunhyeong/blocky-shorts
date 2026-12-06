@@ -9,7 +9,7 @@ import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { durationOf, speak, ttsEngine } from './tts.mjs'
@@ -163,9 +163,19 @@ export async function buildTimeline(story, log = console.log) {
   return { ...story, fps: FPS, total: at + 0.6, shots, music: music.filter((m) => m.mood !== 'none') }
 }
 
+// 번들은 한 번만 만든다. 번들을 만들 때 public/ 이 복사되므로, 그 뒤에 생긴 음성 파일(다음 편의 TTS)은
+// 렌더 전에 번들 안 public/ 에 따로 넣어 준다. 안 그러면 두 번째 편부터 404 로 렌더가 멈춘다(2026-12-07 사고)
 let bundled = null
-async function serveUrl() {
+async function serveUrl(timeline) {
   bundled ??= await bundle({ entryPoint: resolve(ROOT, 'src/index.ts'), publicDir: resolve(ROOT, 'public') })
+  for (const sh of timeline?.shots ?? []) {
+    if (!sh.audio) continue
+    const dst = join(bundled, 'public', sh.audio)
+    if (!existsSync(dst)) {
+      mkdirSync(dirname(dst), { recursive: true })
+      copyFileSync(resolve(ROOT, 'public', sh.audio), dst)
+    }
+  }
   return bundled
 }
 
@@ -174,7 +184,7 @@ const chromiumOptions = () => ({ gl: process.env.GL ?? 'swangle' }) // GPU 없�
 
 // 시간표 → mp4. 끝나면 음량을 쇼츠·유튜브 기준(약 -14 LUFS)으로 맞춘다
 export async function renderTimeline(timeline, { long = false, output, log = console.log }) {
-  const url = await serveUrl()
+  const url = await serveUrl(timeline)
   const inputProps = { timeline }
   const id = long ? 'StoryLong' : 'Story'
   const composition = await selectComposition({ serveUrl: url, id, inputProps, browserExecutable: browserExecutable(), chromiumOptions: chromiumOptions() })
@@ -199,7 +209,7 @@ export async function renderTimeline(timeline, { long = false, output, log = con
 }
 
 export async function renderStills(timeline, { long = false, shots, prefix }) {
-  const url = await serveUrl()
+  const url = await serveUrl(timeline)
   const inputProps = { timeline }
   const composition = await selectComposition({ serveUrl: url, id: long ? 'StoryLong' : 'Story', inputProps, browserExecutable: browserExecutable(), chromiumOptions: chromiumOptions() })
   const outs = []

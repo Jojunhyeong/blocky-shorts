@@ -1,10 +1,13 @@
 name: daily episode
 
-# 매일 한국 시간 저녁 7시(UTC 10:00)에 하루치 이야기를 만들어 올린다.
+# 매일 한국 시간 낮 12시 23분(UTC 03:23)에 하루치 이야기를 만들어 올린다. 공개는 미국 시간에 맞춘 예약.
 # Actions 탭 → daily episode → Run workflow 로 손으로도 돌릴 수 있다(시험할 때는 no_upload 체크).
 on:
   schedule:
-    - cron: '0 10 * * *'
+    # GitHub 의 예약 실행은 정각에 몰려 몇 시간씩 늦는다(2026-12-06 19:00 예약이 03:35 에 돎).
+    # 정각을 피해 한낮에 돌리고, 늦거나 실패하면 오후에 한 번 더 돈다(이미 올린 편은 건너뜀).
+    - cron: '23 3 * * *'
+    - cron: '41 7 * * *'
   workflow_dispatch:
     inputs:
       no_upload:
