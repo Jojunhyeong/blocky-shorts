@@ -2,7 +2,8 @@
 //   ANTHROPIC_API_KEY=... node generate.mjs                    오늘 날짜(한국 시간) 폴더에 쓴다
 //   ANTHROPIC_API_KEY=... node generate.mjs --date 2026-12-07
 //   ... --no-long                                               쇼츠만(롱폼 없이 쇼츠를 바로 쓴다)
-// 결과: stories/<날짜>/long.json, short.json, meta.json, ko.md  그리고 stories/history.json 에 한 줄 추가
+//   ... --one-short                                             두 번째 쇼츠(short2.json)는 쓰지 않는다
+// 결과: stories/<날짜>/long.json, short.json, short2.json, meta.json, ko.md  그리고 stories/history.json 에 한 줄 추가
 // 모델: STORY_MODEL(기본 claude-opus-5-5), SMALL_MODEL(기본 claude-haiku-5-5)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
@@ -145,14 +146,50 @@ const SCHEMA_SHORT = `Return exactly this, nothing else:
 }
 </short>`
 
-export async function generate({ date = todayKST(), long = true } = {}) {
+function systemPrompt() {
   const bible = readFileSync(join(ROOT, 'prompts', 'bible.md'), 'utf8')
   const engine = readFileSync(join(ROOT, 'prompts', 'engine.md'), 'utf8')
-  const system = `You write daily episodes for a YouTube channel of blocky 3D animated story videos.\n\n${bible}\n\n${engine}`
+  return `You write daily episodes for a YouTube channel of blocky 3D animated story videos.\n\n${bible}\n\n${engine}`
+}
+
+function pastList() {
   const history = loadHistory().slice(-60)
-  const past = history.length
+  return history.length
     ? history.map((h) => `- ${h.date}: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item})`).join('\n')
     : '- (none yet)'
+}
+
+const SCHEMA_STANDALONE = SCHEMA_SHORT.replace('"title": "short title', '"idea": { "type": "...", "customer": "...", "item": "..." },\n  "tags": ["8-12 lowercase tags"],\n  "title": "short title')
+
+// 하루 두 번째 쇼츠: 롱폼과 다른 손님·물건의 독립된 이야기 → stories/<날짜>/short2.json, meta.short2
+export async function generateExtraShort({ date = todayKST() } = {}) {
+  const dir = join(ROOT, 'stories', date)
+  mkdirSync(dir, { recursive: true })
+  console.log(`두 번째 쇼츠 대본 쓰는 중 (${STORY_MODEL})`)
+  const ep = await writeValid({
+    system: systemPrompt(),
+    tag: 'short',
+    mode: 'short',
+    maxTokens: 12000,
+    prompt: `Write a SECOND, standalone short episode for ${date}: 45-58 seconds, 12-16 shots, 120-155 words. Pick a different story type, customer and item from everything below, including today's. It must be complete on its own (hook first, two twists, cozy sign-off naming Bix's Block Shop).\n\nEpisodes already made:\n${pastList()}\n\n${SCHEMA_STANDALONE}`,
+    fix: (o) => o.story && finish(o.story, o.title),
+  })
+  writeFileSync(join(dir, 'short2.json'), JSON.stringify(ep.story, null, 2))
+  console.log(`  두 번째 쇼츠: "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
+  const metaPath = join(dir, 'meta.json')
+  const meta = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8')) : { date }
+  meta.short2 = { title: ep.title, description: ep.description, tags: ep.tags ?? [], idea: ep.idea ?? {} }
+  meta.usage = usage
+  writeFileSync(metaPath, JSON.stringify(meta, null, 2))
+  const hist = loadHistory()
+  hist.push({ date, title: ep.title, type: ep.idea?.type ?? '', customer: ep.idea?.customer ?? '', item: ep.idea?.item ?? '', slot: 'short2' })
+  writeFileSync(join(ROOT, 'stories', 'history.json'), JSON.stringify(hist, null, 2))
+  return meta.short2
+}
+
+export async function generate({ date = todayKST(), long = true } = {}) {
+  const system = systemPrompt()
+  const past = pastList()
   const dir = join(ROOT, 'stories', date)
   mkdirSync(dir, { recursive: true })
 
@@ -174,7 +211,7 @@ export async function generate({ date = todayKST(), long = true } = {}) {
   console.log(`쇼츠 대본 쓰는 중 (${STORY_MODEL})`)
   const shortPrompt = longEp
     ? `Here is today's long episode:\n<episode>${JSON.stringify(longEp)}</episode>\n\nNow write the SHORT version of the same story: 45-58 seconds, 12-16 shots, 120-155 words. It must be complete and satisfying on its own (hook first, two twists, cozy sign-off) but leave out the extra scenes the long video has, so viewers still want the full story. Reuse the same cast ids and colors. End the last line with an invitation like "The full story is on our channel."\n\n${SCHEMA_SHORT}`
-    : `Write today's episode (${date}) as a SHORT video: 45-58 seconds, 12-16 shots, 120-155 words.\n\nEpisodes already made (do NOT repeat their customer, item or twist):\n${past}\n\n${SCHEMA_SHORT.replace('"title": "short title', '"idea": { "type": "...", "customer": "...", "item": "..." },\n  "tags": ["8-12 lowercase tags"],\n  "title": "short title')}`
+    : `Write today's episode (${date}) as a SHORT video: 45-58 seconds, 12-16 shots, 120-155 words.\n\nEpisodes already made (do NOT repeat their customer, item or twist):\n${past}\n\n${SCHEMA_STANDALONE}`
   const shortEp = await writeValid({
     system,
     tag: 'short',
@@ -226,4 +263,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const args = process.argv.slice(2)
   const date = args.includes('--date') ? args[args.indexOf('--date') + 1] : todayKST()
   await generate({ date, long: !args.includes('--no-long') })
+  if (!args.includes('--one-short')) await generateExtraShort({ date })
 }

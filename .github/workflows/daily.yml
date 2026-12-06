@@ -11,8 +11,12 @@ on:
         description: '업로드하지 않고 렌더까지만(결과는 Artifacts 에)'
         type: boolean
         default: false
+      one_short:
+        description: '쇼츠 1편만(기본은 2편)'
+        type: boolean
+        default: false
       no_long:
-        description: '쇼츠만 만들기'
+        description: '쇼츠만 만들기(롱폼 없이)'
         type: boolean
         default: false
       date:
@@ -62,6 +66,7 @@ jobs:
           ARGS=""
           if [ "${{ inputs.no_upload }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
           if [ "${{ inputs.no_long }}" = "true" ]; then ARGS="$ARGS --no-long"; fi
+          if [ "${{ inputs.one_short }}" = "true" ]; then ARGS="$ARGS --one-short"; fi
           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
           node daily.mjs $ARGS
 

@@ -3,13 +3,15 @@
 //   node daily.mjs --date 2026-12-07     날짜 지정
 //   node daily.mjs --no-long             쇼츠만
 //   node daily.mjs --no-upload           렌더까지만(결과는 out/ 에)
+//   node daily.mjs --one-short           쇼츠 1편만(기본은 2편: 롱폼 압축판 + 독립된 이야기)
 //   node daily.mjs --reuse               stories/<날짜>/ 가 이미 있으면 다시 쓰지 않고 그걸로 렌더·업로드
-// 공개 시각(UTC, 환경변수): LONG_PUBLISH_UTC(기본 22:00 = 미국 동부 오후 5시), SHORT_PUBLISH_UTC(기본 23:00)
+// 공개 시각(UTC, 환경변수): LONG_PUBLISH_UTC(기본 22:00 = 미국 동부 오후 5시), SHORT_PUBLISH_UTC(기본 23:00 = 오후 6시),
+//                         SHORT2_PUBLISH_UTC(기본 17:00 = 낮 12시)
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { generate, todayKST } from './generate.mjs'
+import { generate, generateExtraShort, todayKST } from './generate.mjs'
 import { buildTimeline, renderStills, renderTimeline } from './make.mjs'
 import { setThumbnail, uploadVideo } from './upload.mjs'
 
@@ -18,6 +20,7 @@ const args = process.argv.slice(2)
 const date = args.includes('--date') ? args[args.indexOf('--date') + 1] : todayKST()
 const wantLong = !args.includes('--no-long')
 const upload = !args.includes('--no-upload')
+const twoShorts = !args.includes('--one-short') && (process.env.SHORTS_PER_DAY ?? '2') !== '1'
 const dir = join(ROOT, 'stories', date)
 const FOOTER = "\n\nA new story every day at Bix's Block Shop. Subscribe and see who walks in tomorrow!\n\n※ Made with the help of AI tools."
 const FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
@@ -56,6 +59,7 @@ async function makeThumbnail(timeline, thumb) {
 
 const t0 = Date.now()
 if (!(args.includes('--reuse') && existsSync(join(dir, 'short.json')))) await generate({ date, long: wantLong })
+if (twoShorts && !(args.includes('--reuse') && existsSync(join(dir, 'short2.json')))) await generateExtraShort({ date })
 const meta = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8'))
 const hasLong = wantLong && existsSync(join(dir, 'long.json'))
 
@@ -76,7 +80,17 @@ console.log(`  쇼츠 길이 ${shortTimeline.total.toFixed(1)}초`)
 const shortFile = await renderTimeline(shortTimeline, { long: false, output: join(ROOT, 'out', `${date}-short.mp4`) })
 glitchCheck(shortFile)
 
-meta.render = { longSeconds: longTimeline?.total ?? null, shortSeconds: shortTimeline.total }
+let short2File = null
+let short2Timeline = null
+if (twoShorts && existsSync(join(dir, 'short2.json'))) {
+  console.log('두 번째 쇼츠 음성·렌더')
+  short2Timeline = await buildTimeline(JSON.parse(readFileSync(join(dir, 'short2.json'), 'utf8')))
+  console.log(`  두 번째 쇼츠 길이 ${short2Timeline.total.toFixed(1)}초`)
+  short2File = await renderTimeline(short2Timeline, { long: false, output: join(ROOT, 'out', `${date}-short2.mp4`) })
+  glitchCheck(short2File)
+}
+
+meta.render = { longSeconds: longTimeline?.total ?? null, shortSeconds: shortTimeline.total, short2Seconds: short2Timeline?.total ?? null }
 if (upload) {
   const tags = meta.tags ?? []
   let longVideo = null
@@ -97,7 +111,18 @@ if (upload) {
     publishAt: nextUtc(process.env.SHORT_PUBLISH_UTC || '23:00'),
     short: true,
   })
-  meta.uploads = { long: longVideo?.id ?? null, short: shortVideo.id, at: new Date().toISOString() }
+  let short2Video = null
+  if (short2File && meta.short2) {
+    const t2 = meta.short2.tags?.length ? meta.short2.tags : tags
+    short2Video = await uploadVideo(short2File, {
+      title: meta.short2.title,
+      description: `${meta.short2.description}${FOOTER}\n\n#shorts ${hashtags(t2)}`,
+      tags: [...t2, 'shorts'],
+      publishAt: nextUtc(process.env.SHORT2_PUBLISH_UTC || '17:00'),
+      short: true,
+    })
+  }
+  meta.uploads = { long: longVideo?.id ?? null, short: shortVideo.id, short2: short2Video?.id ?? null, at: new Date().toISOString() }
   if (longVideo) console.log(`\n할 일(손으로 30초): YouTube Studio → 콘텐츠 → 쇼츠(https://youtu.be/${shortVideo.id}) → 관련 동영상 → 롱폼 선택 → 저장`)
 }
 writeFileSync(join(dir, 'meta.json'), JSON.stringify(meta, null, 2))

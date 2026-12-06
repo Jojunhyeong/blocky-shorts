@@ -1,11 +1,11 @@
 # Bix's Block Shop
 
-매일 블록 애니메이션 이야기 한 편을 만들어 유튜브에 올린다. 롱폼(8~10분, 16:9)과 같은 이야기의 쇼츠(45~58초, 9:16).
+매일 블록 애니메이션 이야기를 만들어 유튜브에 올린다. 롱폼 1편(8~10분, 16:9), 쇼츠 2편(45~58초, 9:16): 롱폼의 압축판 + 독립된 이야기 하나.
 
 ## 흐름
 1. `generate.mjs`: Claude 가 롱폼 대본 → 쇼츠 대본 → 한국어 번역표(`stories/<날짜>/ko.md`)를 쓴다. `validate.mjs` 검사를 통과할 때까지 고쳐 쓰게 한다.
 2. `make.mjs`: Google TTS(Chirp 3 HD Puck)로 나레이션 → 음성 길이에 맞춰 컷·자막 시간표 → Remotion + Three.js 로 렌더 → 음량 -14 LUFS.
-3. `upload.mjs`: 롱폼 먼저(썸네일 포함), 쇼츠 설명에 롱폼 링크. 둘 다 비공개 + 공개 예약.
+3. `upload.mjs`: 롱폼 먼저(썸네일 포함), 쇼츠 설명에 롱폼 링크. 모두 비공개 + 공개 예약(미국 동부: 쇼츠2 낮 12시, 롱폼 오후 5시, 쇼츠 오후 6시).
 4. `.github/workflows/daily.yml`: 매일 한국 시간 19:00 에 1~3 을 돌리고, `stories/` 를 저장소에 커밋한다.
 
 ## GitHub Secrets (Settings → Secrets and variables → Actions)
