@@ -1,0 +1,1035 @@
+{
+  "title": "He Stole Every First Slice. Then Came The Magic Cake!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "kenji": {
+      "name": "Kenji",
+      "skin": "#f0c8a0",
+      "shirt": "#ffa94d",
+      "pants": "#343a40",
+      "hair": "#111111",
+      "hairStyle": "short",
+      "voice": "Fenrir"
+    },
+    "derek": {
+      "name": "Derek",
+      "skin": "#c68642",
+      "shirt": "#5f3dc4",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "short",
+      "hoodie": true,
+      "age": "teen",
+      "voice": "Umbriel"
+    },
+    "grandma": {
+      "name": "Grandma",
+      "skin": "#eec39a",
+      "shirt": "#e64980",
+      "pants": "#5c3c2e",
+      "hairStyle": "long",
+      "age": "elder",
+      "voice": "Gacrux"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#f0c8a0",
+      "shirt": "#4dabf7",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "long",
+      "age": "adult",
+      "voice": "Sulafat"
+    }
+  },
+  "shots": [
+    {
+      "say": "Derek had stolen the first slice of cake at every family party. Six years straight.",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "tense",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 1.6,
+          "color": "#ffd8a8"
+        }
+      ],
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            0.8,
+            2.6
+          ],
+          "face": -30,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#ffd8a8",
+          "mood": "happy"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.6,
+            2.8
+          ],
+          "face": 50,
+          "pose": "angry"
+        }
+      ]
+    },
+    {
+      "say": "So Kenji ran to Bix's Block Shop. Everything built there vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -2.5,
+            0.5
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "face": 120,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"Tonight is Grandma's eightieth birthday,\" Kenji said. \"For once, she should get the first slice.\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 140,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Eighty? Tell her Bix says hi,\" Bix said with a wink.",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 140
+        }
+      ]
+    },
+    {
+      "say": "Bix stacked pink blocks and sky-blue frosting into one giant, glowing cake.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.8,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "cheer"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 150,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"It tastes perfect to the right person,\" Bix said. \"Anyone who grabs gets a surprise.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.8,
+            -2.3
+          ],
+          "face": -10,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "By four, the cake towered on the kitchen table.",
+      "set": "kitchen",
+      "cam": "wide",
+      "music": "happy",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -2.5,
+            2.8
+          ],
+          "face": 30,
+          "pose": "cheer"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.8,
+            2.6
+          ],
+          "face": -40,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Derek waited exactly two minutes. Then he swiped a fingerful of frosting.",
+      "set": "kitchen",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            3.5,
+            2.6
+          ],
+          "to": [
+            1,
+            2
+          ],
+          "face": -60,
+          "pose": "walk",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Pickles?\" Derek gagged. \"And... socks?!\"",
+      "set": "kitchen",
+      "cam": "face:derek",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            1,
+            2
+          ],
+          "face": 0,
+          "pose": "eat",
+          "mood": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "He fell flat. Kenji laughed so hard he snorted.",
+      "set": "kitchen",
+      "cam": "wide",
+      "sfx": "thud",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            1,
+            2.4
+          ],
+          "face": 0,
+          "pose": "fall"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -2.4,
+            2.8
+          ],
+          "face": 50,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Derek tried a sneaky spoonful. \"Broccoli! And old gym shoes!\"",
+      "set": "kitchen",
+      "cam": "close:derek",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            1.4,
+            2.2
+          ],
+          "face": -20,
+          "pose": "angry",
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Kenji grinned. The cake was working perfectly.",
+      "set": "kitchen",
+      "cam": "close:kenji",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -2,
+            2.8
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Then Mom's phone rang. Grandma's bus was stuck in the snow.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "music": "sad",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.8,
+            2.6
+          ],
+          "face": -40,
+          "hold": "phone",
+          "mood": "sad"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.4,
+            2.8
+          ],
+          "face": 50,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"She might not get here until after midnight,\" Mom said.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.8,
+            2.6
+          ],
+          "face": -30,
+          "hold": "phone",
+          "pose": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "After midnight, the cake would be gone. Grandma would get nothing.",
+      "set": "kitchen",
+      "cam": "face:kenji",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.4,
+            2.8
+          ],
+          "face": 10,
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Ten o'clock. Eleven o'clock. Kenji watched the snowy street. No bus.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -2,
+            -0.5
+          ],
+          "face": 90,
+          "pose": "sad",
+          "wear": "beanie",
+          "wearColor": "#ffa94d",
+          "label": "1h"
+        }
+      ]
+    },
+    {
+      "say": "\"You brought it, sweetie,\" Mom said. \"Take the first slice before it's gone.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.8,
+            2.6
+          ],
+          "face": -60,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "face": 60,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Kenji stared at the cake. \"No. It's Grandma's. I'll wait.\"",
+      "set": "kitchen",
+      "cam": "close:kenji",
+      "time": "night",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "face": 20,
+          "mood": "normal",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At eleven forty-five, Derek lunged for the biggest piece. \"It's vanishing anyway. Mine!\"",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            4,
+            3
+          ],
+          "to": [
+            1,
+            2
+          ],
+          "face": -60,
+          "pose": "run",
+          "talk": true,
+          "label": "15m"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -2.4,
+            2.8
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "One giant bite. \"Pickles, socks... and wet dog!\" Derek croaked.",
+      "set": "kitchen",
+      "cam": "face:derek",
+      "time": "night",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            1,
+            2
+          ],
+          "face": 0,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#f783ac",
+          "mood": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At eleven fifty-two, Grandma came stomping through the snow, scarf flying.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            6,
+            -0.5
+          ],
+          "to": [
+            1.2,
+            -0.5
+          ],
+          "face": -90,
+          "pose": "walk",
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "label": "8m"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -4,
+            0
+          ],
+          "to": [
+            -0.2,
+            -0.3
+          ],
+          "face": 90,
+          "pose": "run",
+          "wear": "beanie",
+          "wearColor": "#ffa94d"
+        }
+      ]
+    },
+    {
+      "say": "Grandma took the very first bite. Her eyes went wide.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": 0,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#f783ac",
+          "wear": "scarf",
+          "wearColor": "#fa5252"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.8,
+            2.8
+          ],
+          "face": 50,
+          "mood": "shock"
+        },
+        {
+          "id": "derek",
+          "at": [
+            1.9,
+            2.8
+          ],
+          "face": -50,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Strawberry and cinnamon! Just like my mama made,\" Grandma said.",
+      "set": "kitchen",
+      "cam": "close:grandma",
+      "time": "night",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "cake",
+          "holdColor": "#f783ac",
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Then Grandma cut a slice and handed it to Derek. He flinched.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": 60,
+          "pose": "hug",
+          "hold": "cake",
+          "holdColor": "#f783ac",
+          "wear": "scarf",
+          "wearColor": "#fa5252"
+        },
+        {
+          "id": "derek",
+          "at": [
+            1.9,
+            2.8
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "He took a tiny bite. \"It's... amazing?\" Derek gasped.",
+      "set": "kitchen",
+      "cam": "face:derek",
+      "time": "night",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "derek",
+          "at": [
+            1.9,
+            2.8
+          ],
+          "face": 0,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#f783ac",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "The cake never cared who ate it. Only who grabbed it.",
+      "set": "kitchen",
+      "cam": "close:kenji",
+      "time": "night",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.8,
+            2.8
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the cake sparkled away. Not one crumb left.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.8,
+            2.8
+          ],
+          "face": 30,
+          "mood": "happy",
+          "label": "12"
+        },
+        {
+          "id": "grandma",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": 0,
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "mood": "happy"
+        },
+        {
+          "id": "derek",
+          "at": [
+            1.9,
+            2.8
+          ],
+          "face": -30,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Grandma winked. \"Tell Bix I said hi back.\"",
+      "set": "kitchen",
+      "cam": "close:grandma",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": -30,
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Kenji froze. \"You know Bix?!\"",
+      "set": "kitchen",
+      "cam": "face:kenji",
+      "time": "night",
+      "punch": true,
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.8,
+            2.8
+          ],
+          "face": 30,
+          "pose": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"He built my tenth birthday cake,\" Grandma said. \"My cousin got socks too.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0.4,
+            2.6
+          ],
+          "face": -60,
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.6,
+            2.8
+          ],
+          "face": 60,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Which cousin?\" Kenji asked.",
+      "set": "kitchen",
+      "cam": "close:kenji",
+      "time": "night",
+      "actors": [
+        {
+          "id": "kenji",
+          "at": [
+            -1.6,
+            2.8
+          ],
+          "face": 40,
+          "mood": "normal",
+          "talk": true,
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "Grandma pointed at Derek. \"His grandpa.\"",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            0.4,
+            2.6
+          ],
+          "face": 60,
+          "pose": "point",
+          "wear": "scarf",
+          "wearColor": "#fa5252",
+          "talk": true
+        },
+        {
+          "id": "derek",
+          "at": [
+            2.4,
+            2.8
+          ],
+          "face": -40,
+          "pose": "shock"
+        },
+        {
+          "id": "kenji",
+          "at": [
+            -1.6,
+            2.8
+          ],
+          "face": 50,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, first-slice stealing runs in Derek's family.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Every sneaky bite tasted WORSE\nWait for Grandma's secret..."
+}

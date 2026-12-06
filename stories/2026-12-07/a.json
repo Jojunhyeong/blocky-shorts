@@ -1,0 +1,551 @@
+{
+  "title": "She Got Blamed For Stolen Cookies. Then She Hired A Detective!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "zoe": {
+      "name": "Zoe",
+      "skin": "#8d5a3b",
+      "shirt": "#7950f2",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "long",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "dot": {
+      "name": "Detective Dot",
+      "skin": "#f783ac",
+      "shirt": "#ffffff",
+      "pants": "#d6336c",
+      "hair": "#c2255c",
+      "hairStyle": "short",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#8d5a3b",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#1a1110",
+      "hairStyle": "long",
+      "voice": "Kore",
+      "age": "adult"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#7a4b2f",
+      "shirt": "#4dabf7",
+      "pants": "#4dabf7",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "voice": "Charon",
+      "age": "adult"
+    },
+    "kyle": {
+      "name": "Kyle",
+      "skin": "#8d5a3b",
+      "shirt": "#2f9e44",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "voice": "Umbriel",
+      "age": "teen"
+    }
+  },
+  "shots": [
+    {
+      "say": "Someone was stealing cookies every night, and Zoe got the blame.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.5,
+            2.8
+          ],
+          "face": -60,
+          "pose": "angry",
+          "hold": "box",
+          "holdColor": "#e8590c"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"No dessert for a week!\" Mom said. Kyle just smirked.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.5,
+            2.8
+          ],
+          "face": -60,
+          "pose": "point",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#e8590c"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "kyle",
+          "at": [
+            4,
+            2.5
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "wear": "backpack",
+          "wearColor": "#343a40"
+        }
+      ]
+    },
+    {
+      "say": "So Zoe ran to Bix's Block Shop, where everything lasts until midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "face": 90,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"I need a detective,\" Zoe said. \"A really good one.\"",
+      "set": "shop",
+      "cam": "close:zoe",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": -20,
+          "pose": "idle",
+          "mood": "normal",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built Detective Dot, a pink block girl with a nose for crumbs.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "cheer"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "dot",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -60,
+          "pose": "wave",
+          "mood": "happy",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "Dot sniffed the table, the floor, and Kyle's backpack.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "day",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#e8590c",
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "dot",
+          "at": [
+            -1,
+            2.8
+          ],
+          "to": [
+            2.6,
+            2.8
+          ],
+          "face": 90,
+          "pose": "walk",
+          "hold": "cookie"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -3.5,
+            3
+          ],
+          "face": 60
+        },
+        {
+          "id": "kyle",
+          "at": [
+            4,
+            2.6
+          ],
+          "face": -60,
+          "pose": "shock",
+          "wear": "backpack",
+          "wearColor": "#343a40"
+        }
+      ]
+    },
+    {
+      "say": "\"It wasn't me!\" Kyle squeaked. \"I'm on a cookie diet!\"",
+      "set": "kitchen",
+      "cam": "close:kyle",
+      "time": "day",
+      "actors": [
+        {
+          "id": "kyle",
+          "at": [
+            4,
+            2.6
+          ],
+          "face": -30,
+          "pose": "shock",
+          "talk": true,
+          "wear": "backpack",
+          "wearColor": "#343a40"
+        },
+        {
+          "id": "dot",
+          "at": [
+            2.6,
+            2.8
+          ],
+          "face": 60,
+          "hold": "cookie"
+        }
+      ]
+    },
+    {
+      "say": "By evening, Dot had zero suspects and only hours left.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "zoe",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sad"
+        },
+        {
+          "id": "dot",
+          "at": [
+            -1.5,
+            0.5
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "sad",
+          "label": "2h"
+        }
+      ]
+    },
+    {
+      "say": "At 11:58, the kitchen door creaked open.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#e8590c",
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "zoe",
+          "at": [
+            -4.5,
+            3.2
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "dot",
+          "at": [
+            -3.5,
+            3.4
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "dad",
+          "at": [
+            5.5,
+            3
+          ],
+          "to": [
+            1.5,
+            2.6
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "It was Dad. Fast asleep. Eating cookies!",
+      "set": "kitchen",
+      "cam": "close:dad",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            1.5,
+            2.6
+          ],
+          "face": -20,
+          "pose": "sleep",
+          "hold": "cookie"
+        }
+      ]
+    },
+    {
+      "say": "\"He sleepwalks!\" Zoe gasped. Mom's face went bright red.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "zoe",
+          "at": [
+            -2,
+            3
+          ],
+          "face": 60,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "dad",
+          "at": [
+            0.5,
+            2.6
+          ],
+          "face": 0,
+          "pose": "sleep",
+          "hold": "cookie"
+        },
+        {
+          "id": "mom",
+          "at": [
+            3,
+            2.8
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Dot shrank into sparkles... but she left a note.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -2.5,
+            3
+          ],
+          "spin": true,
+          "color": "#fff3bf",
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "dot",
+          "at": [
+            -2.5,
+            3
+          ],
+          "face": 0,
+          "pose": "vanish"
+        },
+        {
+          "id": "zoe",
+          "at": [
+            -4.5,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Zoe read it: \"Case closed. P.S. I ate one too.\"",
+      "set": "kitchen",
+      "cam": "face:zoe",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "zoe",
+          "at": [
+            -2.5,
+            3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "note",
+          "holdColor": "#fff3bf"
+        }
+      ]
+    },
+    {
+      "say": "And at Bix's Block Shop, the cookie jar is empty too.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#e8590c",
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "eat",
+          "hold": "cookie"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Someone steals cookies at night\nThe thief will shock you..."
+}

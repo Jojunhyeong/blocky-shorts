@@ -30,6 +30,29 @@
     "customer": "Nia, a kid whose classmate Brock stole her homemade toy robot and claimed he built it",
     "item": "a golden block trophy that only shines for whoever truly made something",
     "file": "stories/2026-12-05/a.json",
-    "videoId": "94rH1JAb4vI"
+    "videoId": "94rH1JAb4vI",
+    "views": 3,
+    "viewsAge": 2
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "a",
+    "length": "short",
+    "title": "She Got Blamed For Stolen Cookies. Then She Hired A Detective!",
+    "type": "mystery",
+    "customer": "Zoe, a kid blamed by her mom for cookies that vanish from the kitchen every night while her big brother Kyle smirks",
+    "item": "Detective Dot, a pink block detective girl with a nose for crumbs",
+    "file": "stories/2026-12-07/a.json",
+    "videoId": "2vqZFc_fEfQ"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "b",
+    "length": "mid",
+    "title": "He Stole Every First Slice. Then Came The Magic Cake!",
+    "type": "comedy",
+    "customer": "Kenji, a kid whose big cousin Derek has grabbed the first slice of cake at every family party for six years, and who wants Grandma to finally get the first slice at her 80th birthday",
+    "item": "a giant pink block cake that tastes perfect to the right person and like pickles and socks to anyone who grabs it",
+    "file": "stories/2026-12-07/b.json"
   }
 ]
