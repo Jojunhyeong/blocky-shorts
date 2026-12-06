@@ -1,0 +1,517 @@
+{
+  "title": "Grumpy Neighbor Kept 42 Balls. Then Came The Dog!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "theo": {
+      "name": "Theo",
+      "skin": "#8d5a3b",
+      "shirt": "#fd7e14",
+      "pants": "#364fc7",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "hoodie": true,
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#f1c7a3",
+      "shirt": "#5c5f66",
+      "pants": "#3b3b3b",
+      "hairStyle": "short",
+      "voice": "Algenib",
+      "age": "elder"
+    },
+    "dog": {
+      "name": "Block Dog",
+      "kind": "dog",
+      "skin": "#94d82d",
+      "pants": "#5c940d",
+      "shirt": "#94d82d"
+    }
+  },
+  "shots": [
+    {
+      "say": "Mr. Crabb had kept forty-two balls kicked over his fence.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            -1
+          ],
+          "face": 0,
+          "pose": "angry",
+          "label": "42"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            2.8,
+            -1.5
+          ]
+        }
+      ]
+    },
+    {
+      "say": "Theo's new ball was number forty-three.",
+      "set": "street",
+      "cam": "close:theo",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "theo",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 40,
+          "pose": "sad"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1.2,
+            -0.8
+          ],
+          "face": -50,
+          "pose": "idle",
+          "mood": "angry",
+          "hold": "ball",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "Theo ran to Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "theo",
+          "at": [
+            -2.5,
+            0.5
+          ],
+          "to": [
+            -0.6,
+            0.3
+          ],
+          "pose": "run",
+          "face": 60
+        }
+      ]
+    },
+    {
+      "say": "\"I need a dog that fetches!\" Theo said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "idle",
+          "mood": "happy"
+        },
+        {
+          "id": "theo",
+          "at": [
+            -0.6,
+            0.3
+          ],
+          "face": 20,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime-green dog. \"It fetches anything,\" Bix grinned. \"Anything.\"",
+      "set": "shop",
+      "cam": "close:dog",
+      "music": "magic",
+      "sfx": "sparkle",
+      "speaker": "bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "theo",
+          "at": [
+            -1.4,
+            0.4
+          ],
+          "face": 40,
+          "pose": "cheer"
+        },
+        {
+          "id": "dog",
+          "at": [
+            0.6,
+            0.5
+          ],
+          "face": -30,
+          "mood": "happy",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "The dog zoomed into Mr. Crabb's yard and fetched every ball.",
+      "set": "street",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "whoosh",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "dog",
+          "at": [
+            3,
+            -1
+          ],
+          "to": [
+            -3,
+            0
+          ],
+          "pose": "run",
+          "face": -90,
+          "hold": "ball",
+          "holdColor": "#fa5252"
+        },
+        {
+          "id": "theo",
+          "at": [
+            -4.5,
+            0
+          ],
+          "face": 60,
+          "pose": "cheer"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -5.5,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "say": "Then it fetched his phone, his cookies, and his Christmas tree!",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "dog",
+          "at": [
+            -0.5,
+            0
+          ],
+          "face": 30,
+          "hold": "phone",
+          "mood": "happy"
+        },
+        {
+          "id": "theo",
+          "at": [
+            -2.2,
+            0
+          ],
+          "face": 40,
+          "pose": "laugh"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            2,
+            -0.5
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -3.5,
+            -1.5
+          ],
+          "size": 1.5
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -1.4,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "say": "\"Come back!\" Mr. Crabb yelled, then slipped into the snow.",
+      "set": "street",
+      "cam": "wide",
+      "sfx": "thud",
+      "weather": "snow",
+      "speaker": "crabb",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            3,
+            -0.5
+          ],
+          "to": [
+            0.5,
+            0
+          ],
+          "pose": "fall",
+          "talk": true
+        },
+        {
+          "id": "dog",
+          "at": [
+            -2,
+            0
+          ],
+          "to": [
+            -5,
+            0
+          ],
+          "pose": "run",
+          "face": -90,
+          "hold": "phone"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, as the new year began, the dog vanished.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "theo",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 40,
+          "pose": "sad"
+        },
+        {
+          "id": "dog",
+          "at": [
+            0.8,
+            0.2
+          ],
+          "face": -40,
+          "pose": "vanish"
+        }
+      ]
+    },
+    {
+      "say": "But the balls stayed. All forty-three were real.",
+      "set": "street",
+      "cam": "face:theo",
+      "time": "night",
+      "weather": "snow",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "theo",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 20,
+          "pose": "cheer",
+          "label": "43"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            0.8,
+            -0.8
+          ],
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "One old, faded ball said: Billy Crabb, age eight.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "theo",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "shock",
+          "hold": "ball",
+          "holdColor": "#a0785a"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.8,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "say": "\"That was mine,\" Mr. Crabb whispered. \"My grumpy neighbor kept it.\"",
+      "set": "street",
+      "cam": "face:crabb",
+      "time": "night",
+      "weather": "snow",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            -0.2
+          ],
+          "face": -30,
+          "pose": "sad",
+          "talk": true,
+          "hold": "ball",
+          "holdColor": "#a0785a"
+        }
+      ]
+    },
+    {
+      "say": "Theo handed it back. Mr. Crabb smiled for the first time in years.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "theo",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 60,
+          "pose": "laugh"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "ball",
+          "holdColor": "#a0785a"
+        }
+      ]
+    },
+    {
+      "say": "Now Bix's Block Shop has a new customer named Mr. Crabb.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": -20,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "ball",
+          "holdColor": "#a0785a"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "His neighbor kept 42 balls\nWait for midnight..."
+}

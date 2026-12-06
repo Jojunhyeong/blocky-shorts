@@ -1,0 +1,48 @@
+{
+  "date": "2099-12-31",
+  "a": {
+    "title": "Grumpy Neighbor Kept 42 Balls. Then Came The Dog!",
+    "description": "Mr. Crabb keeps every ball that lands in his yard, so Theo asks Bix for a dog that fetches ANYTHING. It's New Year's Eve, and the dog vanishes at midnight.",
+    "tags": [
+      "block shop",
+      "bix",
+      "animated story",
+      "grumpy neighbor",
+      "block dog",
+      "new years eve",
+      "funny story",
+      "kids cartoon",
+      "karma",
+      "midnight magic"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Theo, a kid whose new ball landed in grumpy Mr. Crabb's yard",
+      "item": "a lime-green block dog that fetches anything",
+      "twists": [
+        "When the dog vanishes at midnight, all 43 fetched balls stay real",
+        "One old ball in the pile belongs to Mr. Crabb himself, from when HIS grumpy neighbor kept it. He finally smiles and becomes Bix's next customer"
+      ]
+    },
+    "length": "short",
+    "hook": "His neighbor kept 42 balls\nWait for midnight...",
+    "question": "What would YOU make Bix's dog fetch?",
+    "seconds": 58.739999999999995
+  },
+  "usage": {
+    "input": 6882,
+    "output": 7667,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 6384,
+        "output": 6590
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 498,
+        "output": 1077
+      }
+    ]
+  }
+}

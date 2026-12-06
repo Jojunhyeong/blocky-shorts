@@ -10,5 +10,15 @@
     "file": "stories/2026-12-06/a.json",
     "videoId": "ScFRuUkQiyc",
     "removed": true
+  },
+  {
+    "date": "2099-12-31",
+    "slot": "a",
+    "length": "short",
+    "title": "Grumpy Neighbor Kept 42 Balls. Then Came The Dog!",
+    "type": "comedy",
+    "customer": "Theo, a kid whose new ball landed in grumpy Mr. Crabb's yard",
+    "item": "a lime-green block dog that fetches anything",
+    "file": "stories/2099-12-31/a.json"
   }
 ]
