@@ -1,0 +1,86 @@
+name: daily episode
+
+# 매일 한국 시간 저녁 7시(UTC 10:00)에 하루치 이야기를 만들어 올린다.
+# Actions 탭 → daily episode → Run workflow 로 손으로도 돌릴 수 있다(시험할 때는 no_upload 체크).
+on:
+  schedule:
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+    inputs:
+      no_upload:
+        description: '업로드하지 않고 렌더까지만(결과는 Artifacts 에)'
+        type: boolean
+        default: false
+      no_long:
+        description: '쇼츠만 만들기'
+        type: boolean
+        default: false
+      date:
+        description: '날짜(비우면 오늘, 예: 2026-12-07)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-episode
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 글꼴·ffmpeg 설치
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk fonts-noto-color-emoji ffmpeg
+
+      - name: 패키지 설치
+        run: |
+          npm ci
+          npx remotion browser ensure
+
+      - name: 하루치 만들기
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TTS: google
+          CONCURRENCY: '4'
+        run: |
+          ARGS=""
+          if [ "${{ inputs.no_upload }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
+          if [ "${{ inputs.no_long }}" = "true" ]; then ARGS="$ARGS --no-long"; fi
+          if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
+          node daily.mjs $ARGS
+
+      - name: 영상 보관(7일)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ github.run_number }}
+          path: |
+            out/*.mp4
+            out/*-thumbnail.png
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: 이야기 기록 저장
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stories
+          git diff --cached --quiet || git commit -m "episode: $(date -u +%F)"
+          git push

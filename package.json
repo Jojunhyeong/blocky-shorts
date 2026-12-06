@@ -1,0 +1,29 @@
+{
+  "name": "blocky-shorts",
+  "version": "1.0.0",
+  "description": "Bix's Block Shop: daily blocky story shorts and long videos",
+  "scripts": {
+    "daily": "node daily.mjs",
+    "make": "node make.mjs",
+    "still": "node still.mjs",
+    "generate": "node generate.mjs",
+    "validate": "node validate.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.170.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}

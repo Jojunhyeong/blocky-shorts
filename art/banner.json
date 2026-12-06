@@ -1,0 +1,48 @@
+{
+  "comp": "StoryLong",
+  "out": "out/banner-scene.png",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "bdog": {
+      "name": "Block Dog",
+      "kind": "dog",
+      "skin": "#74c0fc",
+      "pants": "#1c7ed6",
+      "shirt": "#74c0fc"
+    }
+  },
+  "shots": [
+    {
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -6.3,
+            -0.2
+          ],
+          "face": 25,
+          "pose": "wave"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            6.3,
+            0.6
+          ],
+          "face": -35,
+          "mood": "happy"
+        }
+      ]
+    }
+  ]
+}

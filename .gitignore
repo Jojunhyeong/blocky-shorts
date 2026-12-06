@@ -1,0 +1,8 @@
+node_modules/
+out/
+public/tts/
+*.env
+.env*
+yt-refresh-token.txt
+blocky-tts/
+.DS_Store

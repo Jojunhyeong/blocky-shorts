@@ -1,0 +1,52 @@
+# What the animation engine can draw
+
+Every episode is a JSON list of **shots**. Each shot has exactly one narration line, read aloud by one narrator voice (about 2–5 seconds). The shot lasts as long as its line.
+
+## Shot fields
+```json
+{
+  "say": "Max had exactly one day with his dog.",
+  "set": "park",
+  "cam": "mid",
+  "actors": [
+    { "id": "max", "at": [-0.8, 0.4], "face": 40, "pose": "hug", "mood": "happy" },
+    { "id": "dog", "at": [0.7, 0.6], "face": -60, "mood": "happy" }
+  ]
+}
+```
+- `say`: one sentence or two short ones, **max 22 words**. Narration may quote a character ("Let's see if he's ready," she said).
+- `set`: one of the sets below.
+- `cam`: `wide` (whole scene), `mid` (characters waist-up group), `high` (from above), `close:<actorId>` (one character), `face:<actorId>` (very close face). The actor must be in that shot.
+- `actors`: 1–5 characters. Only characters in the cast.
+  - `at`: floor position `[x, z]`. +x is screen right, +z is toward the camera. Keep x within -8..8 and z within -3.5..7.
+  - `to`: optional `[x, z]`; the actor walks there during the shot (walking animation is automatic).
+  - `face`: degrees. 0 = facing the camera, 90 = facing screen right, -90 = facing screen left. Two characters talking: the left one about 60, the right one about -60.
+  - `pose`: `idle`, `walk` (needs `to`), `cry`, `sad`, `shock`, `point`, `wave`, `cheer` (jumping with arms up), `hug` (arms forward), `vanish` (shrinks and disappears during the shot — use for midnight).
+  - `mood` (face): `normal`, `happy`, `sad`, `shock`, `cry`. Poses set a matching mood automatically.
+  - `sit`: true to sit (only where there is a seat, see sets).
+  - `talk`: true to move the mouth (when this character is the one speaking).
+  - `label`: a small badge above the head (a number, or text of max 5 characters, e.g. "?", "6h"). `labelTo`: a number the badge counts up to during the shot.
+
+## Sets
+- `shop` — Bix's Block Shop. Bix stands behind the counter at `[0, -2.3]` (x between -1 and 1). Customers stand in front of the counter at z 0 to 0.6, x -2.5 to 2.5. **Never place anyone at z -1.9 to -0.5** (that is the counter). Good for: opening, the ask, building, the ending.
+- `street` — a town street with houses. Sidewalk z -3 to 0.8, road z 1.5 to 7. Walk along x.
+- `park` — grass, trees and a bench. Sit on the bench with `"sit": true` at z -0.25, x -2 to 2. Open grass at z 0 to 4.
+- `room` — a bedroom. Sit on the bed edge at `[-4.4, -0.4]` with `"face": 90`. Free floor x -3 to 7, z -1 to 3. Use for night and morning scenes.
+
+## Cast
+```json
+"cast": {
+  "bix": { "name": "Bix", "skin": "#f6cfa6", "shirt": "#12b886", "pants": "#1c3d5a", "hair": "#2b1d14", "hairStyle": "short", "hoodie": true },
+  "max": { "name": "Max", "skin": "#e8b48a", "shirt": "#fa5252", "pants": "#364fc7", "hair": "#7a4a21", "hairStyle": "short" },
+  "dog": { "name": "Block Dog", "kind": "dog", "skin": "#74c0fc", "pants": "#1c7ed6", "shirt": "#74c0fc" }
+}
+```
+- Always include **bix exactly as above**. At most 6 cast members.
+- People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long` or `none`; `hoodie` true/false. Use a natural variety of skin tones.
+- Dogs: `"kind": "dog"`, `skin` = fur, `pants` = ears/back patch color, optional `size` 0.5–1.3 (puppy ≈ 0.7). Things Bix builds from blocks look best in bright toy colors (sky blue, pink, lime).
+- Do not combine bright yellow skin with a blue shirt or green pants.
+- Objects (cakes, robots, houses...) cannot be drawn yet. Show them through characters' reactions and narration, or make the built thing a dog or a person-shaped block character.
+
+## Visual pacing
+- Change set or camera often; avoid more than 3 shots in a row with the same cam.
+- Use `close:`/`face:` for emotional beats, `wide` for new places, `mid` for conversations.

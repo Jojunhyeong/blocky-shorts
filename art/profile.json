@@ -1,0 +1,13 @@
+{
+  "comp": "Square",
+  "out": "out/profile.png",
+  "cast": {
+    "nemo": { "name": "네모", "skin": "#f6cfa6", "shirt": "#12b886", "pants": "#1c3d5a", "hair": "#2b1d14", "hairStyle": "short", "hoodie": true },
+    "dot":  { "name": "점순", "skin": "#f8d6b8", "shirt": "#ff922b", "pants": "#5f3dc4", "hair": "#6b3e1f", "hairStyle": "long" }
+  },
+  "shots": [
+    { "set": "street", "cam": "face:nemo", "actors": [ { "id": "nemo", "at": [0, 0], "face": 0, "mood": "happy", "pose": "wave" } ] },
+    { "set": "street", "cam": "face:nemo", "actors": [ { "id": "nemo", "at": [0, 0], "face": 0, "mood": "shock" } ] },
+    { "set": "park", "cam": "face:dot", "actors": [ { "id": "dot", "at": [0, 0], "face": 0, "mood": "shock" } ] }
+  ]
+}

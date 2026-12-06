@@ -1,0 +1,366 @@
+{
+  "title": "He Only Had One Day With His Dog",
+  "top": "Bix's Block Shop\nAnything you want... for one day",
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.0
+  },
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "max": {
+      "name": "Max",
+      "skin": "#e8b48a",
+      "shirt": "#fa5252",
+      "pants": "#364fc7",
+      "hair": "#7a4a21",
+      "hairStyle": "short"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#f3c9a0",
+      "shirt": "#9775fa",
+      "pants": "#343a40",
+      "hair": "#3b2a20",
+      "hairStyle": "long"
+    },
+    "bdog": {
+      "name": "Block Dog",
+      "kind": "dog",
+      "skin": "#74c0fc",
+      "pants": "#1c7ed6",
+      "shirt": "#74c0fc"
+    },
+    "puppy": {
+      "name": "Puppy",
+      "kind": "dog",
+      "skin": "#e9b872",
+      "pants": "#8b5a2b",
+      "shirt": "#e9b872",
+      "size": 0.72
+    }
+  },
+  "shots": [
+    {
+      "say": "Max had exactly one day with his dog. Then it would disappear forever.",
+      "set": "park",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 40,
+          "pose": "hug",
+          "mood": "happy"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            0.7,
+            0.6
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Because this dog came from Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "pose": "wave"
+        }
+      ]
+    },
+    {
+      "say": "His parents said he wasn't ready for a real one.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -0.6,
+            -2.3
+          ],
+          "face": 25
+        },
+        {
+          "id": "max",
+          "at": [
+            1.6,
+            -0.2
+          ],
+          "face": -70,
+          "talk": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "So he asked Bix for one day. Just one.",
+      "set": "shop",
+      "cam": "close:max",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            1.2,
+            0.3
+          ],
+          "face": -45,
+          "talk": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Max walked him, fed him, and played with him all day long.",
+      "set": "park",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -5,
+            1.2
+          ],
+          "to": [
+            3,
+            1.2
+          ],
+          "mood": "happy"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            -3.6,
+            2
+          ],
+          "to": [
+            4.4,
+            2
+          ],
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "He even cleaned up after him. Every single time.",
+      "set": "park",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -0.4,
+            -0.25
+          ],
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            1.5,
+            0.9
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At eleven fifty nine, Max hugged him and whispered, thank you.",
+      "set": "room",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "hug",
+          "mood": "sad"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            -3.0,
+            -0.4
+          ],
+          "face": -90
+        }
+      ]
+    },
+    {
+      "say": "And then, he was gone.",
+      "set": "room",
+      "cam": "close:max",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 60,
+          "sit": true,
+          "pose": "cry"
+        },
+        {
+          "id": "bdog",
+          "at": [
+            -3.0,
+            -0.4
+          ],
+          "face": -90,
+          "pose": "vanish"
+        }
+      ]
+    },
+    {
+      "say": "The next morning, Mom knocked on his door. And she wasn't alone.",
+      "set": "room",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -1.6,
+            0.4
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.2,
+            1.0
+          ],
+          "face": -70,
+          "mood": "happy"
+        },
+        {
+          "id": "puppy",
+          "at": [
+            0.8,
+            1.6
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Max finally had a real dog.",
+      "set": "room",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "max",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "pose": "cheer"
+        },
+        {
+          "id": "puppy",
+          "at": [
+            0.4,
+            1.5
+          ],
+          "face": -45,
+          "mood": "happy"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.4,
+            0.6
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "But here's what Max never found out. The night before, Mom visited the shop too.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -0.6,
+            -2.3
+          ],
+          "face": 25
+        },
+        {
+          "id": "mom",
+          "at": [
+            1.6,
+            -0.2
+          ],
+          "face": -70,
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "If my son asks for a dog, she said, give him one day. Let's see if he's ready.",
+      "set": "shop",
+      "cam": "close:mom",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.2,
+            0.3
+          ],
+          "face": -45,
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "He was. See you tomorrow, at Bix's Block Shop.",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "pose": "wave",
+          "talk": true
+        }
+      ]
+    }
+  ]
+}
