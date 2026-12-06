@@ -15,6 +15,10 @@ on:
         description: '예약 없이 바로 공개(시험용)'
         type: boolean
         default: false
+      private_only:
+        description: '예약 없이 비공개로만 올리기(직접 보고 공개로 바꿈)'
+        type: boolean
+        default: false
       shorts:
         description: '쇼츠 편수(0~3)'
         type: string
@@ -71,6 +75,7 @@ jobs:
           ARGS=""
           if [ "${{ inputs.no_upload }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
           if [ "${{ inputs.publish_now }}" = "true" ]; then ARGS="$ARGS --publish-now"; fi
+          if [ "${{ inputs.private_only }}" = "true" ]; then ARGS="$ARGS --private"; fi
           if [ -n "${{ inputs.shorts }}" ]; then ARGS="$ARGS --shorts ${{ inputs.shorts }}"; fi
           if [ -n "${{ inputs.long }}" ]; then ARGS="$ARGS --long ${{ inputs.long }}"; fi
           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi

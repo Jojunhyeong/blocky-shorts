@@ -26,6 +26,7 @@ const date = opt('--date', todayKST())
 const upload = !args.includes('--no-upload')
 const reuse = args.includes('--reuse')
 const publicNow = args.includes('--publish-now')
+const privateOnly = args.includes('--private') // 예약 없이 비공개로만 올린다(사람이 보고 직접 공개)
 const shortsWanted = Math.max(0, Math.min(3, Number(opt('--shorts', process.env.SHORTS_PER_DAY ?? 3))))
 // true/false 도 받는다(예전 워크플로 선택지가 yes/no 대신 true/false 로 보였다)
 const longMode = { true: 'yes', false: 'no' }[opt('--long', 'auto')] ?? opt('--long', 'auto')
@@ -147,7 +148,7 @@ for (const { slot, length, publish } of SLOTS) {
       title: m.title,
       description: `${m.description}${ask(m)}${FOOTER}\n\n#shorts ${hashtags(m.tags ?? [])}`,
       tags: [...(m.tags ?? []), 'shorts'],
-      publishAt: nextUtc(publish),
+      publishAt: privateOnly ? undefined : nextUtc(publish),
       short: true,
       publicNow,
     })
@@ -178,7 +179,7 @@ if (wantLong) {
         title: m.title,
         description: `${m.description}${ask(m)}${FOOTER}\n\n${hashtags(m.tags ?? [])}`,
         tags: m.tags ?? [],
-        publishAt: nextUtc(process.env.PUBLISH_LONG || '22:00'),
+        publishAt: privateOnly ? undefined : nextUtc(process.env.PUBLISH_LONG || '22:00'),
         publicNow,
       })
       await setThumbnail(v.id, thumb)
