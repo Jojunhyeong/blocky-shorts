@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "a": {
+    "title": "He Stole Her Robot. Then The Trophy Exposed Him!",
+    "description": "Brock stole Nia's robot and told the whole class he built it. Bix builds a golden trophy that only shines for the true maker, but it vanishes at midnight.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "animated story",
+      "science fair",
+      "trophy",
+      "karma",
+      "justice",
+      "kids story",
+      "cheater gets caught",
+      "robot",
+      "magic shop",
+      "story shorts"
+    ],
+    "idea": {
+      "type": "lesson",
+      "customer": "Nia, a kid whose classmate Brock stole her homemade toy robot and claimed he built it",
+      "item": "a golden block trophy that only shines for whoever truly made something",
+      "twists": [
+        "When Brock grabs the trophy at the science fair, it goes dark and heavy and he falls flat. When Nia touches it, it blazes like a tiny sun.",
+        "The next morning Brock stomps into the shop and demands his own show-off robot, and Bix hands him a box of blocks: 'Sure. You build it.'"
+      ]
+    },
+    "length": "short",
+    "hook": "He said he built her robot\nThe trophy knew the truth...",
+    "question": "What would YOU say if someone took credit for your work?",
+    "seconds": 54.53999999999999,
+    "videoId": "94rH1JAb4vI"
+  },
+  "usage": {
+    "input": 7220,
+    "output": 8531,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 6765,
+        "output": 7240
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 455,
+        "output": 1291
+      }
+    ]
+  }
+}

@@ -20,5 +20,16 @@
     "customer": "Theo, a kid whose new ball landed in grumpy Mr. Crabb's yard",
     "item": "a lime-green block dog that fetches anything",
     "file": "stories/2099-12-31/a.json"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "a",
+    "length": "short",
+    "title": "He Stole Her Robot. Then The Trophy Exposed Him!",
+    "type": "lesson",
+    "customer": "Nia, a kid whose classmate Brock stole her homemade toy robot and claimed he built it",
+    "item": "a golden block trophy that only shines for whoever truly made something",
+    "file": "stories/2026-12-05/a.json",
+    "videoId": "94rH1JAb4vI"
   }
 ]

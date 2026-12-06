@@ -1,0 +1,496 @@
+{
+  "title": "He Stole Her Robot. Then The Trophy Exposed Him!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "nia": {
+      "name": "Nia",
+      "skin": "#8d5524",
+      "shirt": "#9775fa",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "long",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "brock": {
+      "name": "Brock",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#e0a96d",
+      "hairStyle": "short",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "msreed": {
+      "name": "Ms. Reed",
+      "skin": "#c68642",
+      "shirt": "#2f9e44",
+      "pants": "#343a40",
+      "hair": "#3b2a1a",
+      "hairStyle": "long",
+      "voice": "Sulafat",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Nia had one day to prove the robot was hers.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad",
+          "mood": "sad"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Brock stole it and told everyone he built it.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "So she ran to Bix's Block Shop, where builds vanish at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            1.5
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"I need proof!\" Nia cried.",
+      "set": "shop",
+      "cam": "face:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "cry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a golden trophy. \"It shines only for the true maker.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "trophy",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#fcc419",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "At the science fair, Ms. Reed raised it for best robot.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            2
+          ],
+          "face": 60,
+          "pose": "idle"
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2.2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Brock snatched it. \"Mine! I built that robot!\"",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2.2
+          ],
+          "to": [
+            2.4,
+            2.2
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "trophy",
+          "holdColor": "#fcc419",
+          "talk": true
+        },
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "The trophy went dark and heavy. Brock wobbled and fell flat.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "day",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            2.4,
+            2.2
+          ],
+          "face": 0,
+          "pose": "fall",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        }
+      ]
+    },
+    {
+      "say": "Then Nia touched it, and it blazed like a tiny sun.",
+      "set": "school",
+      "cam": "close:nia",
+      "time": "day",
+      "music": "happy",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -1,
+            2
+          ],
+          "y": 2.6,
+          "color": "#fcc419",
+          "spin": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "say": "\"Well, that settles it,\" Ms. Reed said, smiling.",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            1,
+            2
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "brock",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -40,
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the trophy melted into sparkles. Nia hugged her robot.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "hug",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ],
+      "props": [
+        {
+          "item": "trophy",
+          "at": [
+            -1.5,
+            0.5
+          ],
+          "color": "#fcc419",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Brock stomped into the shop. \"Build ME a robot!\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix handed him a box of blocks. \"Sure. You build it.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "box",
+          "holdColor": "#4dabf7",
+          "talk": true
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "The true builder always wins at Bix's Block Shop.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1.8,
+            0.5
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.8,
+            0.5
+          ],
+          "face": -30,
+          "pose": "sad",
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He said he built her robot\nThe trophy knew the truth..."
+}
