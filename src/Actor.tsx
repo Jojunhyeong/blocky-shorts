@@ -153,7 +153,7 @@ const Person: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = 
 
       <group position={[0, 1.55, 0]} rotation={[pose.headX, 0, pose.headZ]}>
         <Head who={who} mood={pose.mood} talking={pose.talking} t={t} />
-        {pose.wear && ['beanie', 'cap', 'crown'].includes(pose.wear.item) ? (
+        {pose.wear && ['beanie', 'cap', 'crown', 'santahat'].includes(pose.wear.item) ? (
           <group position={[0, pose.wear.item === 'crown' ? 0.5 : 0.28, 0]}>
             <Item name={pose.wear.item} color={pose.wear.color} scale={2.25} />
           </group>

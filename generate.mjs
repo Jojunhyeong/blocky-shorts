@@ -127,11 +127,11 @@ function writeMeta(dir, meta) {
 }
 
 // 캐스트에 Bix 를 고정값으로 넣고, 목소리·상단 문구를 채운다
-function finish(story, title) {
+function finish(story, title, hook) {
   story.cast = { ...story.cast, bix: BIX }
   story.title = title ?? story.title
   story.voice = VOICE
-  story.top = TOP
+  story.top = typeof hook === 'string' && hook.trim() ? hook.trim().slice(0, 70) : TOP
   return story
 }
 
@@ -142,7 +142,9 @@ const SCHEMA = (tag, extra = '') => `Return exactly this, nothing else:
   "idea": { "type": "heartwarming|comedy|mystery|lesson|adventure", "customer": "...", "item": "what Bix builds", "twists": ["...", "..."] },
   "title": "max 60 chars, emotional or curiosity-driven (do not add #shorts)",
   "description": "1-3 sentences for YouTube, no links",
-  "tags": ["8-12 lowercase tags, no brand names"],${extra}
+  "tags": ["8-12 lowercase tags, no brand names"],
+  "hook": "on-screen top text for the whole video: 2 short lines split by \\n, max 32 chars per line, a curiosity gap that is NOT the title (e.g. \"He wished for 1,000,000 cookies\\nWait for the end...\")",
+  "question": "one comment-bait question for viewers that is fun to answer (e.g. \"What would YOU ask Bix to build?\")",${extra}
   "story": { "title": "...", "cast": { ... }, "shots": [ ... ] }
 }
 </${tag}>`
@@ -153,11 +155,17 @@ function systemPrompt() {
   return `You write episodes for a YouTube channel of blocky 3D animated story videos.\n\n${bible}\n\n${engine}`
 }
 
-function pastList() {
-  const history = loadHistory().slice(-80)
-  return history.length
-    ? history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item})`).join('\n')
-    : '- (none yet)'
+// 지난 회차 목록. 조회수를 받은 회차는 조회수를 붙이고, 잘된 회차를 따로 짚어 준다
+export function pastList() {
+  const history = loadHistory().filter((h) => !h.removed).slice(-80)
+  if (!history.length) return '- (none yet)'
+  const views = (h) => (typeof h.views === 'number' ? `; ${h.views} views after ${h.viewsAge ?? '?'} days` : '')
+  const list = history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item}${views(h)})`).join('\n')
+  const ranked = history.filter((h) => typeof h.views === 'number' && (h.viewsAge ?? 0) >= 2 && h.length !== 'long').sort((a, b) => b.views - a.views)
+  if (ranked.length < 4) return list
+  const top = ranked.slice(0, 3).map((h) => `"${h.title}" (${h.views})`).join(', ')
+  const low = ranked.slice(-2).map((h) => `"${h.title}" (${h.views})`).join(', ')
+  return `${list}\n\nAudience signal: best so far ${top}; weakest ${low}. Lean toward what the best ones share (story type, kind of villain, kind of item, hook style) with a fresh customer and item, and move away from what the weakest share. Never copy a past plot.`
 }
 
 // 한국어 번역표를 ko.md 에 덧붙인다. 실패해도 업로드는 계속한다
@@ -192,14 +200,14 @@ export async function generateShort({ date = todayKST(), slot = 'a', length = 's
     mode: length,
     maxTokens: length === 'mid' ? 20000 : 12000,
     prompt: `Write a new standalone vertical episode for ${date}: ${LENGTHS[length]}. It must be complete on its own: hook in line 1, twists at the end, cozy sign-off naming Bix's Block Shop.\n\nEpisodes already made (pick a different customer, item and twist; vary the story type, especially versus today's):\n${pastList()}\n\n${SCHEMA('short')}`,
-    fix: (o) => o.story && finish(o.story, o.title),
+    fix: (o) => o.story && finish(o.story, o.title, o.hook),
   })
   const file = join(dir, `${slot}.json`)
   writeFileSync(file, JSON.stringify(ep.story, null, 2))
   console.log(`  "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
   const meta = readMeta(dir)
   meta.date = date
-  meta[slot] = { title: ep.title, description: ep.description, tags: ep.tags ?? [], idea: ep.idea ?? {}, length }
+  meta[slot] = { title: ep.title, description: ep.description, tags: ep.tags ?? [], idea: ep.idea ?? {}, length, hook: ep.hook ?? null, question: ep.question ?? null }
   await appendKorean(dir, `쇼츠 ${slot} (${length === 'mid' ? '1분 반~2분 반' : '1분 이내'})`, ep)
   meta.usage = usage
   writeMeta(dir, meta)
@@ -221,13 +229,13 @@ export async function generateLong({ date = todayKST(), source }) {
     mode: 'long',
     maxTokens: 40000,
     prompt: `This short did well with viewers:\n<short>${JSON.stringify({ title: source.title, story: srcStory })}</short>\n\nExpand it into a LONG horizontal video (the "Long" formula): 4-8 minutes, 60-110 shots, 700-1200 words of narration in total. Keep the same customer, item, cast ids/colors and twists, and add backstory, a new problem with a choice, a midpoint countdown crisis, foreshadowing and one new bonus twist. The title should feel like the full story (e.g. "... (Full Story)").\n\n${SCHEMA('episode', '\n  "thumbnail": { "shot": <1-based index of the most emotional shot>, "text": "max 4 words, ALL CAPS" },')}`,
-    fix: (o) => o.story && finish(o.story, o.title),
+    fix: (o) => o.story && finish(o.story, o.title, o.hook),
   })
   writeFileSync(join(dir, 'long.json'), JSON.stringify(ep.story, null, 2))
   console.log(`  롱폼: "${ep.title}" 컷 ${ep.story.shots.length}개, ${wordCount(ep.story)}단어`)
   const meta = readMeta(dir)
   meta.date = date
-  meta.long = { title: ep.title, description: ep.description, tags: ep.tags ?? [], thumbnail: ep.thumbnail, source: { date: source.date, slot: source.slot, videoId: source.videoId ?? null } }
+  meta.long = { title: ep.title, description: ep.description, tags: ep.tags ?? [], thumbnail: ep.thumbnail, hook: ep.hook ?? null, question: ep.question ?? null, source: { date: source.date, slot: source.slot, videoId: source.videoId ?? null } }
   await appendKorean(dir, '롱폼', ep)
   meta.usage = usage
   writeMeta(dir, meta)

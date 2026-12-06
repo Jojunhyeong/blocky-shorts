@@ -12,7 +12,8 @@ export const Block: React.FC<{
   edges?: boolean
   shadow?: boolean
   pixel?: PixelKind
-}> = ({ size, color, position = [0, 0, 0], edges = true, shadow = true, pixel }) => {
+  emissive?: string // 밤에 빛나는 창문·전등
+}> = ({ size, color, position = [0, 0, 0], edges = true, shadow = true, pixel, emissive }) => {
   const [w, h, d] = size
   const box = useMemo(() => new BoxGeometry(w, h, d), [w, h, d])
   const lines = useMemo(() => new EdgesGeometry(box), [box])
@@ -20,7 +21,7 @@ export const Block: React.FC<{
   return (
     <group position={position}>
       <mesh geometry={box} castShadow={shadow} receiveShadow>
-        {map ? <meshLambertMaterial map={map} /> : <meshLambertMaterial color={color} />}
+        {map ? <meshLambertMaterial map={map} emissive={emissive ?? '#000000'} /> : <meshLambertMaterial color={color} emissive={emissive ?? '#000000'} />}
       </mesh>
       {edges ? (
         <lineSegments geometry={lines}>

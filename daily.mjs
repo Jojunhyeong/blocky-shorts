@@ -101,6 +101,29 @@ async function pickSource() {
   return best
 }
 
+const ask = (m) => (m.question ? `\n\n💬 ${m.question}` : '')
+
+// 조회수 학습: 최근 45일 영상의 조회수를 history 에 적어 두면 다음 대본이 참고한다
+async function refreshViews() {
+  const h = loadHistory()
+  const since = new Date(Date.now() - 45 * 86400_000).toISOString().slice(0, 10)
+  const recent = h.filter((x) => x.videoId && !x.removed && x.date >= since)
+  if (!recent.length) return
+  try {
+    const views = await videoStats(recent.map((x) => x.videoId))
+    for (const x of recent) {
+      if (views[x.videoId] === undefined) continue
+      x.views = views[x.videoId]
+      x.viewsAge = Math.max(0, Math.round((Date.now() - Date.parse(`${x.date}T00:00:00+09:00`)) / 86400_000))
+    }
+    saveHistory(h)
+    console.log(`조회수 갱신 ${recent.length}편`)
+  } catch (e) {
+    console.log(`조회수를 못 받음(대본은 조회수 없이 씀): ${e.message}`)
+  }
+}
+if (upload) await refreshViews()
+
 const kstWeekday = new Date(Date.now() + 9 * 3600_000).getUTCDay()
 const longDays = (process.env.LONG_DAYS ?? '1,3,5').split(',').map(Number)
 const wantLong = longMode === 'yes' || (longMode === 'auto' && longDays.includes(kstWeekday))
@@ -122,7 +145,7 @@ for (const { slot, length, publish } of SLOTS) {
     const m = meta[slot]
     const v = await uploadVideo(mp4, {
       title: m.title,
-      description: `${m.description}${FOOTER}\n\n#shorts ${hashtags(m.tags ?? [])}`,
+      description: `${m.description}${ask(m)}${FOOTER}\n\n#shorts ${hashtags(m.tags ?? [])}`,
       tags: [...(m.tags ?? []), 'shorts'],
       publishAt: nextUtc(publish),
       short: true,
@@ -153,7 +176,7 @@ if (wantLong) {
       const m = meta.long
       const v = await uploadVideo(mp4, {
         title: m.title,
-        description: `${m.description}${FOOTER}\n\n${hashtags(m.tags ?? [])}`,
+        description: `${m.description}${ask(m)}${FOOTER}\n\n${hashtags(m.tags ?? [])}`,
         tags: m.tags ?? [],
         publishAt: nextUtc(process.env.PUBLISH_LONG || '22:00'),
         publicNow,

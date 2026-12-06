@@ -7,15 +7,17 @@ import type { Vec3 } from './timeline'
 export const ITEMS = [
   'ball', 'beanie', 'cap', 'crown', 'trophy', 'scarf', 'mittens', 'gift', 'cake', 'cookie', 'book', 'phone',
   'robot', 'flower', 'backpack', 'note', 'bone', 'bowl', 'coin', 'key', 'star', 'heart', 'box', 'pile',
+  'xmastree', 'snowman', 'candycane', 'santahat', 'stocking', 'chair',
 ] as const
 export type ItemName = (typeof ITEMS)[number]
-export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack'] as const
+export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack', 'santahat'] as const
 
 const DEFAULT_COLOR: Record<string, string> = {
   ball: '#ff6b6b', beanie: '#2f9e44', cap: '#1c7ed6', crown: '#fcc419', trophy: '#fcc419', scarf: '#e64980',
   mittens: '#fd7e14', gift: '#cc5de8', cake: '#fff0f6', cookie: '#c78b4a', book: '#3b5bdb', phone: '#212529',
   robot: '#adb5bd', flower: '#f06595', backpack: '#e8590c', note: '#fff9db', bone: '#f8f9fa', bowl: '#fa5252',
   coin: '#fcc419', key: '#fab005', star: '#ffd43b', heart: '#ff4d6d', box: '#c8894a',
+  xmastree: '#2b8a3e', snowman: '#ffffff', candycane: '#e03131', santahat: '#e03131', stocking: '#e03131', chair: '#c07a3d',
 }
 
 const B: React.FC<{ s: Vec3; c: string; p?: Vec3; e?: boolean; px?: boolean }> = ({ s, c, p, e = true, px }) => (
@@ -219,6 +221,79 @@ export const Item: React.FC<{ name: string; color?: string; scale?: number }> = 
           <B s={[0.16, 0.16, 0.08]} c={c} p={[-0.08, 0.3, 0]} e={false} />
           <B s={[0.16, 0.16, 0.08]} c={c} p={[0.08, 0.3, 0]} e={false} />
           <B s={[0.24, 0.2, 0.08]} c={c} p={[0, 0.16, 0]} />
+        </>
+      )
+      break
+    case 'xmastree': {
+      // 크리스마스트리(크다: size 1 이면 높이 약 2.2)
+      const orn = ['#ff6b6b', '#ffd43b', '#4dabf7', '#f783ac']
+      body = (
+        <>
+          <B s={[0.3, 0.4, 0.3]} c="#8b5a2b" p={[0, 0.2, 0]} />
+          <B s={[1.4, 0.6, 1.4]} c={c} p={[0, 0.7, 0]} px />
+          <B s={[1.0, 0.55, 1.0]} c={c} p={[0, 1.25, 0]} px />
+          <B s={[0.6, 0.5, 0.6]} c={c} p={[0, 1.75, 0]} px />
+          {[[-0.55, 0.7, 0.71], [0.4, 0.85, 0.71], [-0.3, 1.3, 0.51], [0.25, 1.15, 0.51], [0, 1.8, 0.31]].map(([x, y, z], i) => (
+            <B key={i} s={[0.12, 0.12, 0.06]} c={orn[i % orn.length]} p={[x, y, z]} e={false} />
+          ))}
+          <B s={[0.24, 0.24, 0.08]} c="#ffd43b" p={[0, 2.12, 0]} e={false} />
+        </>
+      )
+      break
+    }
+    case 'snowman':
+      body = (
+        <>
+          <B s={[0.8, 0.7, 0.8]} c={c} p={[0, 0.35, 0]} px />
+          <B s={[0.6, 0.55, 0.6]} c={c} p={[0, 0.98, 0]} px />
+          <B s={[0.45, 0.42, 0.45]} c={c} p={[0, 1.46, 0]} px />
+          <B s={[0.06, 0.06, 0.02]} c="#212529" p={[-0.1, 1.52, 0.23]} e={false} />
+          <B s={[0.06, 0.06, 0.02]} c="#212529" p={[0.1, 1.52, 0.23]} e={false} />
+          <B s={[0.06, 0.06, 0.2]} c="#fd7e14" p={[0, 1.44, 0.32]} e={false} />
+          <B s={[0.62, 0.1, 0.62]} c="#e03131" p={[0, 1.24, 0]} e={false} />
+          <B s={[0.5, 0.06, 0.5]} c="#212529" p={[0, 1.7, 0]} e={false} />
+          <B s={[0.32, 0.3, 0.32]} c="#212529" p={[0, 1.86, 0]} e={false} />
+        </>
+      )
+      break
+    case 'candycane':
+      body = (
+        <>
+          {[0.05, 0.17, 0.29, 0.41].map((y, i) => (
+            <B key={y} s={[0.08, 0.12, 0.08]} c={i % 2 ? '#ffffff' : c} p={[0, y, 0]} e={false} />
+          ))}
+          <B s={[0.24, 0.08, 0.08]} c={c} p={[0.08, 0.5, 0]} e={false} />
+          <B s={[0.08, 0.12, 0.08]} c="#ffffff" p={[0.18, 0.43, 0]} e={false} />
+        </>
+      )
+      break
+    case 'santahat':
+      body = (
+        <>
+          <B s={[0.56, 0.1, 0.56]} c="#ffffff" p={[0, 0.05, 0]} e={false} />
+          <B s={[0.48, 0.22, 0.48]} c={c} p={[0, 0.2, 0]} px />
+          <B s={[0.3, 0.2, 0.3]} c={c} p={[0.05, 0.4, -0.05]} px />
+          <B s={[0.14, 0.14, 0.14]} c="#ffffff" p={[0.18, 0.48, -0.12]} e={false} />
+        </>
+      )
+      break
+    case 'stocking':
+      body = (
+        <>
+          <B s={[0.22, 0.4, 0.12]} c={c} p={[0, 0.3, 0]} px />
+          <B s={[0.3, 0.14, 0.12]} c={c} p={[0.06, 0.07, 0]} px />
+          <B s={[0.26, 0.1, 0.14]} c="#ffffff" p={[0, 0.52, 0]} e={false} />
+        </>
+      )
+      break
+    case 'chair':
+      body = (
+        <>
+          <B s={[0.5, 0.06, 0.5]} c={c} p={[0, 0.3, 0]} px />
+          <B s={[0.5, 0.45, 0.06]} c={c} p={[0, 0.55, -0.22]} px />
+          {[[-0.2, -0.2], [0.2, -0.2], [-0.2, 0.2], [0.2, 0.2]].map(([x, z], i) => (
+            <B key={i} s={[0.05, 0.3, 0.05]} c="#5c3b28" p={[x, 0.15, z]} e={false} />
+          ))}
         </>
       )
       break

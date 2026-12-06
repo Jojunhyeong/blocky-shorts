@@ -7,10 +7,12 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-export const ITEMS = ['ball', 'beanie', 'cap', 'crown', 'trophy', 'scarf', 'mittens', 'gift', 'cake', 'cookie', 'book', 'phone', 'robot', 'flower', 'backpack', 'note', 'bone', 'bowl', 'coin', 'key', 'star', 'heart', 'box', 'pile']
-export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack']
+export const ITEMS = ['ball', 'beanie', 'cap', 'crown', 'trophy', 'scarf', 'mittens', 'gift', 'cake', 'cookie', 'book', 'phone', 'robot', 'flower', 'backpack', 'note', 'bone', 'bowl', 'coin', 'key', 'star', 'heart', 'box', 'pile', 'xmastree', 'snowman', 'candycane', 'santahat', 'stocking', 'chair']
+export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack', 'santahat']
 
-export const SETS = ['shop', 'street', 'park', 'room']
+export const MUSIC = ['happy', 'tense', 'sad', 'magic']
+export const SFX = ['pop', 'sparkle', 'boing', 'whoosh', 'thud', 'ding', 'fail', 'tada', 'vanish']
+export const SETS = ['shop', 'street', 'park', 'room', 'school', 'kitchen']
 export const GESTURES = ['idle', 'walk', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish']
 export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry']
 export const HAIR = ['short', 'long', 'none']
@@ -72,6 +74,10 @@ export function validate(story, mode) {
       if (w > 26) errs.push(`${at}.say 는 26단어 이하(지금 ${w})`)
     }
     if (!SETS.includes(s.set)) errs.push(`${at}.set 은 ${SETS.join('|')}`)
+    if (s.time !== undefined && !['day', 'evening', 'night'].includes(s.time)) errs.push(`${at}.time 은 day|evening|night`)
+    if (s.weather !== undefined && !['clear', 'snow'].includes(s.weather)) errs.push(`${at}.weather 는 clear|snow`)
+    if (s.music !== undefined && ![...MUSIC, 'none'].includes(s.music)) errs.push(`${at}.music 은 ${MUSIC.join('|')}|none`)
+    if (s.sfx !== undefined && !SFX.includes(s.sfx)) errs.push(`${at}.sfx 는 ${SFX.join('|')}`)
     const actors = Array.isArray(s.actors) ? s.actors : []
     if (!actors.length || actors.length > 5) errs.push(`${at}.actors 는 1~5명`)
     const here = new Set()

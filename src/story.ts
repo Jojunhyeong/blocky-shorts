@@ -2,7 +2,7 @@
 // 렌더러는 프레임마다 이 함수들만 부른다(같은 프레임이면 언제나 같은 그림).
 import type { Vec3 } from './timeline'
 
-export type SetName = 'street' | 'room' | 'park' | 'shop'
+export type SetName = 'street' | 'room' | 'park' | 'shop' | 'school' | 'kitchen'
 export type Gesture = 'idle' | 'walk' | 'cry' | 'shock' | 'point' | 'wave' | 'cheer' | 'sad' | 'hug' | 'vanish'
 export type Mood = 'normal' | 'happy' | 'sad' | 'shock' | 'cry'
 
@@ -50,6 +50,10 @@ export interface Shot {
   cam?: string // wide | mid | close:<id> | high
   actors: ShotActor[]
   props?: ShotPropSpec[] // 바닥·가구 위에 놓인 소품
+  time?: 'day' | 'evening' | 'night'
+  weather?: 'clear' | 'snow'
+  music?: string // 배경음악 분위기(happy|tense|sad|magic|none). 바뀔 때까지 이어진다
+  sfx?: string // 컷이 시작할 때 효과음
 }
 
 export interface Story {
@@ -79,6 +83,7 @@ export interface Timeline extends Omit<Story, 'shots'> {
   fps: number
   total: number
   shots: TimedShot[]
+  music?: { mood: string; start: number; end: number }[]
 }
 
 export interface Pose {

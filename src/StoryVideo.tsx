@@ -36,27 +36,19 @@ const Caption: React.FC<{ text: string; s: number; age: number }> = ({ text, s, 
 )
 
 // 맨 위 작은 설명 글
-const TopText: React.FC<{ text: string; s: number }> = ({ text, s }) => (
-  <div style={{ position: 'absolute', top: 120 * s, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
-    <div
-      style={{
-        maxWidth: 820 * s,
-        background: 'rgba(0,0,0,0.55)',
-        color: '#fff',
-        fontFamily: FONT,
-        fontWeight: 700,
-        fontSize: 38 * s,
-        lineHeight: 1.35,
-        padding: `${14 * s}px ${26 * s}px`,
-        borderRadius: 14 * s,
-        textAlign: 'center',
-        whiteSpace: 'pre-line',
-      }}
-    >
-      {text}
+// 상단 훅 문구: 첫 줄은 노랗고 크게, 둘째 줄은 흰색
+const TopText: React.FC<{ text: string; s: number }> = ({ text, s }) => {
+  const [first, ...rest] = text.split('\n')
+  const line = (t: string, color: string, size: number) => (
+    <div style={{ color, fontSize: size * s, WebkitTextStroke: `${10 * s}px #000`, paintOrder: 'stroke fill', lineHeight: 1.15 }}>{t}</div>
+  )
+  return (
+    <div style={{ position: 'absolute', top: 150 * s, left: 40 * s, right: 40 * s, textAlign: 'center', fontFamily: FONT, fontWeight: 900 }}>
+      {line(first, '#ffe066', 64)}
+      {rest.length ? line(rest.join(' '), '#ffffff', 50) : null}
     </div>
-  </div>
-)
+  )
+}
 
 export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
   const frame = useCurrentFrame()
@@ -71,7 +63,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
     <AbsoluteFill style={{ background: '#000' }}>
       <ThreeCanvas width={width} height={height} shadows="soft" camera={{ fov: height > width ? 50 : 38, near: 0.1, far: 120 }}>
         <CameraRig pos={cam.pos} look={cam.look} />
-        <SetScene set={shot.set} />
+        <SetScene set={shot.set} time={shot.time} snow={shot.weather === 'snow'} t={t} />
         {(shot.props ?? []).map((p, i) => (
           <FloorProp key={i} prop={p} t={t} />
         ))}
@@ -82,6 +74,21 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
       </ThreeCanvas>
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}
       {chunk && !timeline.clean ? <Caption key={chunk.start} text={chunk.text} s={s} age={Math.round((lt - chunk.start) * fps)} /> : null}
+      {(timeline.music ?? []).map((m, i) => {
+        const from = Math.round(m.start * fps)
+        const dur = Math.max(1, Math.round((m.end - m.start) * fps))
+        const fade = Math.min(12, dur / 3)
+        return (
+          <Sequence key={`m${i}`} from={from} durationInFrames={dur} layout="none">
+            <Audio src={staticFile(`audio/music-${m.mood}.wav`)} loop volume={(f) => 0.13 * Math.min(1, f / fade, (dur - f) / fade)} />
+          </Sequence>
+        )
+      })}
+      {timeline.shots.map((sh, i) => sh.sfx ? (
+        <Sequence key={`s${i}`} from={Math.round(sh.start * fps)} durationInFrames={Math.round(1.2 * fps)} layout="none">
+          <Audio src={staticFile(`audio/sfx-${sh.sfx}.wav`)} volume={0.55} />
+        </Sequence>
+      ) : null)}
       {timeline.shots.map((sh, i) => sh.audio ? (
         <Sequence key={i} from={Math.round(sh.start * fps)} durationInFrames={Math.max(1, Math.round(sh.dur * fps))} layout="none">
           <Audio src={staticFile(sh.audio)} />

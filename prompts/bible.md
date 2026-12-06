@@ -25,7 +25,7 @@ Top channels in this genre win with **stakes and feelings**, not lessons: someon
 4. The day with the item: fun, then a complication.
 5. Midnight / the item vanishes or the choice is made.
 6. **Twist 1**, then **twist 2** right at the end. Twists must be fair and heartwarming or funny, never cruel.
-7. Last line: a cozy sign-off that names Bix's Block Shop.
+7. Last line: a quick sign-off that names Bix's Block Shop **and loops back to line 1** — it should flow straight into the first line when the Short replays (e.g. last line "...and that's why Bix never sells cookies after nine." → first line "Max wished for a million cookies."). Keep it under 12 words.
 
 ### Story short (vertical, 1.5–2.5 minutes)
 Same hook-first shape as the short, with room to breathe: a little backstory for the customer, two or three beats during the day (one funny, one problem with a choice), a countdown feeling toward midnight, then twist 1 and a final twist 2 that pays off a small clue planted earlier. Keep every line moving; no filler.
@@ -37,6 +37,15 @@ Same hook-first shape as the short, with room to breathe: a little backstory for
 - **Act 2**: fun montage; a new problem with a moral choice; a **midpoint crisis** with a countdown ("Six hours left...").
 - **Act 3**: midnight; the original twists; one **new bonus twist** that pays off the foreshadowing; final line teases the next customer.
 - Vary story types across days: heartwarming, comedy, mystery, lesson, adventure.
+
+## Look and sound
+- It is December: about one episode in three may be wintry or Christmasy (snow, a tree, a snowman, Santa hat, stockings), never all of them. Night scenes (`"time": "night"`) are great for the midnight beat; evening (`"evening"`) for the countdown.
+- Pick background music that follows the feeling: `happy` for the opening and fun, `tense` for the villain and the countdown, `sad` for the lonely or tearful beat, `magic` for building and vanishing. Change it only when the feeling changes (3–5 changes per Short).
+- Add a sound effect only on beats that pay off: `sparkle` when Bix builds, `vanish` at midnight, `boing`/`thud` for slapstick, `fail` when the villain's plan backfires, `tada` for the reveal, `whoosh` for fast moves, `pop` for something appearing, `ding` for an idea. Max about one in three shots.
+
+## Hook text and the comment question
+- `hook`: the top text that stays on screen the whole video. It is a promise or a curiosity gap, not the title, and works without sound ("She wished her brother was SMALLER\nWait for midnight...").
+- `question`: one question at the end of the description that kids want to answer in the comments ("What would YOU build for one day?", "Was Bix too nice to Chad?").
 
 ## Titles
 - Max 60 characters, dramatic headline style (see above), no clickbait lies. Other examples: "He Only Had One Day With His Dog", "She Built A Best Friend That Vanishes At Midnight!".

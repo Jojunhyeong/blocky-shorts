@@ -12,6 +12,7 @@ import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { basename, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { speak, ttsEngine } from './tts.mjs'
+import { MUSIC } from './validate.mjs'
 
 const ROOT = dirname(fileURLToPath(import.meta.url))
 const FPS = 30
@@ -65,7 +66,17 @@ export async function buildTimeline(story, log = console.log) {
     shots.push({ ...shot, start: at, dur: seconds + GAP, audio: `tts/${file}`, chunks })
     at += seconds + GAP
   }
-  return { ...story, fps: FPS, total: at + 0.6, shots }
+  // 배경음악 구간: 컷의 music 이 바뀔 때까지 이어진다(처음 값이 없으면 story.music, 그것도 없으면 happy)
+  const music = []
+  let cur = MUSIC.includes(story.music) || story.music === 'none' ? story.music : 'happy'
+  shots.forEach((sh, i) => {
+    if (sh.music && (MUSIC.includes(sh.music) || sh.music === 'none')) cur = sh.music
+    const last = music[music.length - 1]
+    if (last && last.mood === cur) last.end = sh.start + sh.dur
+    else music.push({ mood: cur, start: sh.start, end: sh.start + sh.dur })
+    if (i === shots.length - 1) music[music.length - 1].end = at + 0.6
+  })
+  return { ...story, fps: FPS, total: at + 0.6, shots, music: music.filter((m) => m.mood !== 'none') }
 }
 
 let bundled = null
