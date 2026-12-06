@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "date": "2026-12-06",
+    "slot": "a",
+    "length": "short",
+    "title": "The Finders Keepers Kid Got Caught By A Block Dog!",
+    "type": "comedy",
+    "customer": "Ruby, a girl whose ball was taken by Duke, the 'finders keepers' kid next door",
+    "item": "A sky-blue block dog with a nose for lost things",
+    "file": "stories/2026-12-06/a.json",
+    "videoId": "ScFRuUkQiyc"
+  }
+]

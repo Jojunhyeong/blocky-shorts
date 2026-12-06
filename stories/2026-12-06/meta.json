@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-06",
+  "a": {
+    "title": "The Finders Keepers Kid Got Caught By A Block Dog!",
+    "description": "Duke takes everything and yells \"finders keepers!\" So Ruby asks Bix for a block dog that fetches lost things. It works a little TOO well.",
+    "tags": [
+      "bix's block shop",
+      "block dog",
+      "animated story",
+      "kids story",
+      "funny story",
+      "karma",
+      "finders keepers",
+      "neighbor kid",
+      "midnight magic",
+      "short story"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Ruby, a girl whose ball was taken by Duke, the 'finders keepers' kid next door",
+      "item": "A sky-blue block dog with a nose for lost things",
+      "twists": [
+        "The dog fetches back everything Duke ever 'found' and piles it on his porch just as his mom walks out",
+        "The last thing the dog fetched before midnight is Bix's own lost lucky beanie. Duke had 'found' that too"
+      ]
+    },
+    "length": "short",
+    "seconds": 56.62,
+    "videoId": "ScFRuUkQiyc"
+  },
+  "usage": {
+    "input": 4235,
+    "output": 7444,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 3741,
+        "output": 6287
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 494,
+        "output": 1157
+      }
+    ]
+  }
+}

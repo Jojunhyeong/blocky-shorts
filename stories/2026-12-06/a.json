@@ -1,0 +1,460 @@
+{
+  "title": "The Finders Keepers Kid Got Caught By A Block Dog!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "ruby": {
+      "name": "Ruby",
+      "skin": "#8d5a3b",
+      "shirt": "#e64980",
+      "pants": "#343a40",
+      "hair": "#1a120d",
+      "hairStyle": "long",
+      "hoodie": false
+    },
+    "duke": {
+      "name": "Duke",
+      "skin": "#f1c9a5",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#c9a227",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "mom": {
+      "name": "Duke's Mom",
+      "skin": "#f1c9a5",
+      "shirt": "#7048e8",
+      "pants": "#212529",
+      "hair": "#c9a227",
+      "hairStyle": "long",
+      "hoodie": false
+    },
+    "dog": {
+      "name": "Block Dog",
+      "kind": "dog",
+      "skin": "#74c0fc",
+      "pants": "#1c7ed6",
+      "shirt": "#74c0fc",
+      "size": 0.9
+    }
+  },
+  "shots": [
+    {
+      "say": "Ruby had one day to get back what the neighbor kid stole.",
+      "set": "street",
+      "cam": "close:ruby",
+      "actors": [
+        {
+          "id": "ruby",
+          "at": [
+            0,
+            0
+          ],
+          "face": 0,
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, anything gets built from blocks. It vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.9,
+            0.3
+          ],
+          "pose": "walk",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "\"Duke took my ball. He says finders keepers,\" Ruby said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": -20,
+          "mood": "normal"
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -0.9,
+            0.3
+          ],
+          "face": 30,
+          "pose": "point",
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Then you need a fetcher,\" said Bix. \"Also, I lost my lucky beanie.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -0.9,
+            0.3
+          ],
+          "face": 30
+        }
+      ]
+    },
+    {
+      "say": "Bix built a sky-blue block dog with a nose for lost things.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "cheer"
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -1.3,
+            0.3
+          ],
+          "face": 50,
+          "pose": "shock"
+        },
+        {
+          "id": "dog",
+          "at": [
+            0.9,
+            0.5
+          ],
+          "face": -50,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "It sniffed once and bolted to Duke's yard.",
+      "set": "street",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "dog",
+          "at": [
+            -5,
+            0
+          ],
+          "to": [
+            3,
+            -1
+          ],
+          "pose": "walk",
+          "face": 90,
+          "mood": "happy"
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -7,
+            0.3
+          ],
+          "to": [
+            -1,
+            0.2
+          ],
+          "pose": "walk",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "Back came Ruby's ball. Then scarves, mittens, a trophy!",
+      "set": "street",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "ruby",
+          "at": [
+            -1,
+            0.2
+          ],
+          "face": 50,
+          "pose": "cheer"
+        },
+        {
+          "id": "dog",
+          "at": [
+            1.5,
+            -1
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy"
+        },
+        {
+          "id": "duke",
+          "at": [
+            2.5,
+            -1.5
+          ],
+          "face": -40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Hey! Finders keepers!\" Duke yelled.",
+      "set": "street",
+      "cam": "face:duke",
+      "actors": [
+        {
+          "id": "duke",
+          "at": [
+            2.5,
+            -1.5
+          ],
+          "face": -20,
+          "pose": "point",
+          "mood": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "The dog piled it on Duke's porch as his mom stepped out.",
+      "set": "street",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "dog",
+          "at": [
+            0,
+            0
+          ],
+          "to": [
+            3,
+            -2.5
+          ],
+          "pose": "walk",
+          "face": 60
+        },
+        {
+          "id": "duke",
+          "at": [
+            2.5,
+            -1.5
+          ],
+          "face": 90,
+          "pose": "shock"
+        },
+        {
+          "id": "mom",
+          "at": [
+            4.5,
+            -2.8
+          ],
+          "to": [
+            4,
+            -2
+          ],
+          "pose": "walk",
+          "face": -60
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -1.5,
+            0.3
+          ],
+          "face": 60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Duke,\" she said. \"Return. Every. Thing.\"",
+      "set": "street",
+      "cam": "close:mom",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            4,
+            -2
+          ],
+          "face": -40,
+          "pose": "point",
+          "mood": "normal",
+          "talk": true
+        },
+        {
+          "id": "duke",
+          "at": [
+            2.5,
+            -1.5
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the dog licked Ruby's cheek and shrank into sparkles.",
+      "set": "room",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "ruby",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "dog",
+          "at": [
+            -3,
+            0
+          ],
+          "face": -90,
+          "pose": "vanish",
+          "label": "12"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, one last fetched thing sat on her pillow.",
+      "set": "room",
+      "cam": "high",
+      "actors": [
+        {
+          "id": "ruby",
+          "at": [
+            -2,
+            1
+          ],
+          "to": [
+            -3.5,
+            0
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "shock",
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "A green beanie. Bix gasped. \"My lucky beanie! Duke had it?\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.4,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -0.8,
+            0.3
+          ],
+          "face": 40,
+          "pose": "hug",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Lost something? Visit Bix's Block Shop. Before midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "ruby",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 20,
+          "pose": "cheer"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Bix's Block Shop\nAnything you want... for one day"
+}
