@@ -69,7 +69,11 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
         ))}
         {shot.actors.map((a) => {
           const who = timeline.cast[a.id]
-          return who ? <Actor key={a.id} who={who} pose={poseAt(a, lt, shot.dur)} t={t} /> : null
+          if (!who) return null
+          const pose = poseAt(a, lt, shot.dur)
+          // 목소리가 나뉜 컷: 말하는 배우는 자기 대사 구간에만 입을 움직인다
+          if (shot.talkSpans && a.id === shot.speaker) pose.talking = shot.talkSpans.some(([s0, s1]) => lt >= s0 && lt < s1)
+          return <Actor key={a.id} who={who} pose={pose} t={t} />
         })}
       </ThreeCanvas>
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}

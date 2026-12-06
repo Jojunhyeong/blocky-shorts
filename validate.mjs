@@ -12,6 +12,16 @@ export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack', 'santaha
 
 export const MUSIC = ['happy', 'tense', 'sad', 'magic']
 export const SFX = ['pop', 'sparkle', 'boing', 'whoosh', 'thud', 'ding', 'fail', 'tada', 'vanish']
+// 캐릭터 목소리(Google Chirp 3 HD 이름). 나레이터 Puck 은 뺀다
+export const VOICES = {
+  boy: ['Fenrir', 'Achird', 'Umbriel'],
+  girl: ['Leda', 'Zephyr', 'Laomedeia', 'Aoede'],
+  man: ['Charon', 'Orus', 'Algenib'],
+  woman: ['Kore', 'Sulafat', 'Despina'],
+  oldman: ['Schedar'],
+  oldwoman: ['Gacrux'],
+}
+export const VOICE_NAMES = [...new Set(Object.values(VOICES).flat())]
 export const SETS = ['shop', 'street', 'park', 'room', 'school', 'kitchen']
 export const GESTURES = ['idle', 'walk', 'run', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish', 'angry', 'laugh', 'eat', 'sleep', 'fall']
 export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry', 'angry', 'sleep']
@@ -58,6 +68,7 @@ export function validate(story, mode) {
     if (m.hair !== undefined && !HEX.test(m.hair)) errs.push(`cast.${id}.hair 는 #rrggbb 색이어야 함`)
     if (m.hairStyle !== undefined && !HAIR.includes(m.hairStyle)) errs.push(`cast.${id}.hairStyle 은 ${HAIR.join('|')}`)
     if (m.kind !== undefined && !['person', 'dog', 'cat', 'bird'].includes(m.kind)) errs.push(`cast.${id}.kind 는 person|dog|cat|bird`)
+    if (m.voice !== undefined && !VOICE_NAMES.includes(m.voice)) errs.push(`cast.${id}.voice 는 ${VOICE_NAMES.join('|')}`)
     if (m.age !== undefined && !AGES.includes(m.age)) errs.push(`cast.${id}.age 는 ${AGES.join('|')}`)
     if (m.size !== undefined && !(isNum(m.size) && m.size >= 0.5 && m.size <= 1.3)) errs.push(`cast.${id}.size 는 0.5~1.3`)
     if (m.kind !== 'dog' && HEX.test(m.skin ?? '') && HEX.test(m.shirt ?? '') && HEX.test(m.pants ?? '') && looksLikeKnownAvatar(m))
@@ -79,6 +90,7 @@ export function validate(story, mode) {
     if (s.time !== undefined && !['day', 'evening', 'night'].includes(s.time)) errs.push(`${at}.time 은 day|evening|night`)
     if (s.weather !== undefined && !['clear', 'snow'].includes(s.weather)) errs.push(`${at}.weather 는 clear|snow`)
     if (s.music !== undefined && ![...MUSIC, 'none'].includes(s.music)) errs.push(`${at}.music 은 ${MUSIC.join('|')}|none`)
+    if (s.speaker !== undefined && !(s.actors ?? []).some((a) => a?.id === s.speaker)) errs.push(`${at}.speaker 는 그 컷의 배우여야 함`)
     if (s.punch !== undefined && typeof s.punch !== 'boolean') errs.push(`${at}.punch 는 true|false`)
     if (s.sfx !== undefined && !SFX.includes(s.sfx)) errs.push(`${at}.sfx 는 ${SFX.join('|')}`)
     const actors = Array.isArray(s.actors) ? s.actors : []

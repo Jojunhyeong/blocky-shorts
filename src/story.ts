@@ -59,6 +59,7 @@ export interface Shot {
   weather?: 'clear' | 'snow'
   music?: string // 배경음악 분위기(happy|tense|sad|magic|none). 바뀔 때까지 이어진다
   sfx?: string // 컷이 시작할 때 효과음
+  speaker?: string // 따옴표 대사를 말하는 배우(없으면 talk:true 인 첫 배우)
   punch?: boolean // 반전: 컷 처음에 카메라가 확 다가가며 흔들린다
 }
 
@@ -82,6 +83,8 @@ export interface TimedShot extends Shot {
   dur: number
   audio: string
   chunks: Chunk[]
+  speaker?: string // 따옴표 대사를 말하는 배우
+  talkSpans?: [number, number][] // 그 배우가 실제로 말하는 구간(컷 안 초). 이때만 입이 움직인다
 }
 
 export interface Timeline extends Omit<Story, 'shots'> {

@@ -16,7 +16,7 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
   ]
 }
 ```
-- `say`: one sentence or two short ones, **max 22 words**. Narration may quote a character ("Let's see if he's ready," she said).
+- `say`: one sentence or two short ones, **max 22 words**. Narration may quote a character ("Let's see if he's ready," she said). **Words inside double quotes are spoken in that character's own voice**, the rest by the narrator. The speaker is the actor with `"talk": true` in that shot (or set `"speaker": "<actorId>"`). Use real dialogue in about a third of the shots — short, punchy lines in straight double quotes, one speaker per shot.
 - `set`: one of the sets below.
 - `cam`: `wide` (whole scene), `mid` (characters waist-up group), `high` (from above), `close:<actorId>` (one character), `face:<actorId>` (very close face). The actor must be in that shot.
 - `time` (optional, per shot): `day` (default), `evening` (orange sunset), `night` (dark blue sky, moon and stars, lit windows and street lamps). Indoors at night the room lamp is on.
@@ -53,6 +53,7 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 ```
 - Always include **bix exactly as above**. At most 6 cast members.
 - People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long` or `none`; `hoodie` true/false. Use a natural variety of skin tones.
+- `voice` (optional, people only): the character's voice. Boys: `Fenrir` (excitable), `Achird` (friendly), `Umbriel` (easygoing). Girls: `Leda` (youthful), `Zephyr` (bright), `Laomedeia` (upbeat), `Aoede` (breezy). Men: `Charon` (deep), `Orus` (firm), `Algenib` (gravelly — good villain dad). Women: `Kore` (firm), `Sulafat` (warm), `Despina` (smooth). Grandpa: `Schedar`. Grandma: `Gacrux`. Bix always has his own voice; give two characters in the same shot different voices.
 - `age`: `kid` (smaller; most customers), `teen`, `adult` (taller: parents, teachers, neighbors), `elder` (grey hair unless `hair` is given). Always set `age` for non-kids so heights look right.
 - Cats: `"kind": "cat"`, `skin` = fur, `pants` = back patch and tail tip. Birds: `"kind": "bird"`, `skin` = head, `shirt` = body, `pants` = wings; a bird flies (hovers about 2 high) unless `"sit": true` puts it on the ground. Cats and birds can `hold` small items in the mouth or beak.
 - Dogs: `"kind": "dog"`, `skin` = fur, `pants` = ears/back patch color, optional `size` 0.5–1.3 (puppy ≈ 0.7). Things Bix builds from blocks look best in bright toy colors (sky blue, pink, lime).

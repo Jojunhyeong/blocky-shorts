@@ -8,11 +8,12 @@
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
-import { basename, dirname, resolve } from 'node:path'
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { speak, ttsEngine } from './tts.mjs'
-import { MUSIC } from './validate.mjs'
+import { durationOf, speak, ttsEngine } from './tts.mjs'
+import { MUSIC, VOICES, VOICE_NAMES } from './validate.mjs'
 
 const ROOT = dirname(fileURLToPath(import.meta.url))
 const FPS = 30
@@ -53,6 +54,78 @@ function timeChunks(text, seconds) {
   })
 }
 
+// 캐릭터 목소리: 배역의 voice(Chirp 3 HD 이름 끝부분) → 없으면 나이·이름으로 고른다. 나레이터(Puck)와 겹치지 않게
+const BIX_VOICE = 'Achird'
+function voiceFor(id, who, narrator) {
+  const lang = (narrator ?? 'en-US-Chirp3-HD-Puck').slice(0, 5)
+  let name = who?.voice
+  if (!VOICE_NAMES.includes(name)) {
+    if (id === 'bix') name = BIX_VOICE
+    else {
+      const pool = who?.age === 'elder' ? [...VOICES.oldman, ...VOICES.oldwoman] : who?.age === 'adult' ? [...VOICES.man, ...VOICES.woman] : [...VOICES.boy, ...VOICES.girl]
+      const h = [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7)
+      const pick = pool.filter((v) => v !== BIX_VOICE)
+      name = pick[h % pick.length]
+    }
+  }
+  return `${lang}-Chirp3-HD-${name}`
+}
+
+// 나레이션을 따옴표 기준으로 나눈다: 따옴표 안은 말하는 캐릭터, 밖은 나레이터
+export function splitQuotes(text) {
+  const parts = []
+  const re = /["\u201c]([^"\u201d]+)["\u201d]/g
+  let last = 0
+  let m
+  while ((m = re.exec(text))) {
+    if (m.index > last) parts.push({ text: text.slice(last, m.index), quote: false })
+    parts.push({ text: m[0], quote: true })
+    last = m.index + m[0].length
+  }
+  if (last < text.length) parts.push({ text: text.slice(last), quote: false })
+  return parts.filter((p) => /[A-Za-z0-9가-힣]/.test(p.text)).map((p) => ({ ...p, text: p.text.trim() }))
+}
+
+// 컷의 말하는 캐릭터: speaker 가 있으면 그 배우, 없으면 talk:true 인 첫 배우
+function speakerOf(shot) {
+  if (shot.speaker && shot.actors?.some((a) => a.id === shot.speaker)) return shot.speaker
+  return shot.actors?.find((a) => a.talk)?.id ?? null
+}
+
+// 한 컷의 음성: 따옴표가 있고 말하는 캐릭터가 있으면 조각마다 다른 목소리로 만들어 이어 붙인다
+async function shotVoice(shot, story, ttsDir) {
+  const narrator = story.voice?.google
+  const rate = story.voice?.rate ?? 1
+  const who = speakerOf(shot)
+  const parts = who && story.voices !== false ? splitQuotes(shot.say) : []
+  if (!parts.some((p) => p.quote) || parts.length === 0) {
+    const r = await speak(shot.say, { voice: narrator, rate, dir: ttsDir })
+    return { ...r, chunks: timeChunks(shot.say, r.seconds) }
+  }
+  const voice = voiceFor(who, story.cast?.[who], narrator)
+  const pieces = []
+  for (const p of parts) pieces.push({ ...p, ...(await speak(p.text.replace(/["\u201c\u201d]/g, ''), { voice: p.quote ? voice : narrator, rate, dir: ttsDir })) })
+  const PAUSE = 0.08
+  const id = createHash('sha1').update(pieces.map((p) => p.file).join('|')).digest('hex').slice(0, 16)
+  const file = `mix-${id}.wav`
+  const out = join(ttsDir, file)
+  if (!existsSync(out)) {
+    // 모두 24kHz 모노로 맞춰 사이에 짧은 쉼을 두고 잇는다
+    const inputs = pieces.flatMap((p) => ['-i', join(ttsDir, p.file)])
+    const f = pieces.map((_, i) => `[${i}:a]aresample=24000,aformat=channel_layouts=mono,apad=pad_dur=${PAUSE}[a${i}]`).join(';')
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', `${f};${pieces.map((_, i) => `[a${i}]`).join('')}concat=n=${pieces.length}:v=0:a=1[o]`, '-map', '[o]', '-c:a', 'pcm_s16le', out])
+  }
+  const chunks = []
+  const talkSpans = []
+  let at = 0
+  for (const p of pieces) {
+    for (const c of timeChunks(p.text, p.seconds)) chunks.push({ ...c, start: c.start + at, end: c.end + at })
+    if (p.quote) talkSpans.push([at, at + p.seconds])
+    at += p.seconds + PAUSE
+  }
+  return { file, seconds: durationOf(out), chunks, speaker: who, talkSpans }
+}
+
 // 이야기 → 시간표(음성 길이에 맞춘 컷 시작·길이, 자막 덩어리)
 export async function buildTimeline(story, log = console.log) {
   const ttsDir = resolve(ROOT, 'public', 'tts')
@@ -60,10 +133,9 @@ export async function buildTimeline(story, log = console.log) {
   let at = 0
   const shots = []
   for (const shot of story.shots) {
-    const { file, seconds } = await speak(shot.say, { voice: story.voice?.google, rate: story.voice?.rate ?? 1, dir: ttsDir })
-    const chunks = timeChunks(shot.say, seconds)
+    const { file, seconds, chunks, speaker, talkSpans } = await shotVoice(shot, story, ttsDir)
     chunks[chunks.length - 1].end = seconds + GAP // 마지막 덩어리는 다음 컷 직전까지 남긴다
-    shots.push({ ...shot, start: at, dur: seconds + GAP, audio: `tts/${file}`, chunks })
+    shots.push({ ...shot, start: at, dur: seconds + GAP, audio: `tts/${file}`, chunks, ...(speaker ? { speaker, talkSpans } : {}) })
     at += seconds + GAP
   }
   // 배경음악 구간: 컷의 music 이 바뀔 때까지 이어진다(처음 값이 없으면 story.music, 그것도 없으면 happy)
