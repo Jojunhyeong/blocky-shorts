@@ -56,7 +56,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
   const t = frame / fps
   const s = Math.min(width, height) / 1080
   const { shot, lt } = shotAt(timeline, t)
-  const cam = cameraFor(shot, lt, shot.dur)
+  const cam = cameraFor(shot, lt, shot.dur, timeline.cast)
   const chunk = shot.chunks.find((c) => lt >= c.start && lt < c.end)
 
   return (
@@ -65,7 +65,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
         <CameraRig pos={cam.pos} look={cam.look} />
         <SetScene set={shot.set} time={shot.time} snow={shot.weather === 'snow'} t={t} />
         {(shot.props ?? []).map((p, i) => (
-          <FloorProp key={i} prop={p} t={t} />
+          <FloorProp key={i} prop={p} t={t} p={lt / Math.max(0.01, shot.dur)} />
         ))}
         {shot.actors.map((a) => {
           const who = timeline.cast[a.id]

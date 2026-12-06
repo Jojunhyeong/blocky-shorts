@@ -22,13 +22,15 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 - `time` (optional, per shot): `day` (default), `evening` (orange sunset), `night` (dark blue sky, moon and stars, lit windows and street lamps). Indoors at night the room lamp is on.
 - `weather` (optional): `snow` — snowflakes fall and the ground, roofs and treetops are white. Outdoor sets only (street, park). Keep it the same for every outdoor shot of one episode.
 - `music` (optional): background music from this shot on, until another shot changes it: `happy`, `tense`, `sad`, `magic`, `none`. Set it on shot 1.
+- `punch` (optional): true — the camera slams in and shakes at the start of the shot. Use only on the big twist or reveal, about once or twice per Short.
 - `sfx` (optional): a sound effect at the start of the shot: `pop`, `sparkle`, `boing`, `whoosh`, `thud`, `ding`, `fail`, `tada`, `vanish`.
 - `actors`: 1–5 characters. Only characters in the cast.
   - `at`: floor position `[x, z]`. +x is screen right, +z is toward the camera. Keep x within -8..8 and z within -3.5..7.
   - `to`: optional `[x, z]`; the actor walks there during the shot (walking animation is automatic).
   - `face`: degrees. 0 = facing the camera, 90 = facing screen right, -90 = facing screen left. Two characters talking: the left one about 60, the right one about -60.
-  - `pose`: `idle`, `walk` (needs `to`), `cry`, `sad`, `shock`, `point`, `wave`, `cheer` (jumping with arms up), `hug` (arms forward), `vanish` (shrinks and disappears during the shot — use for midnight).
-  - `mood` (face): `normal`, `happy`, `sad`, `shock`, `cry`. Poses set a matching mood automatically.
+  - `pose`: `idle`, `walk` (needs `to`), `run` (needs `to`; fast, for chases and panic), `cry`, `sad`, `shock`, `point`, `wave`, `cheer` (jumping with arms up), `hug` (arms forward), `angry` (fists, stomping — villains and tantrums), `laugh`, `eat` (hand to mouth, chewing; pair with `hold` cookie/cake), `sleep` (dozing with "zZz"), `fall` (falls flat on their back — the classic comeuppance), `vanish` (shrinks into sparkles and disappears during the shot — use for midnight).
+  - `mood` (face): `normal`, `happy`, `sad`, `shock`, `cry`, `angry`, `sleep`. Poses set a matching mood automatically.
+  - `appear`: true — the character or creature assembles out of sparkling blocks at the start of the shot. Use it the moment Bix builds something alive.
   - `sit`: true to sit (only where there is a seat, see sets).
   - `talk`: true to move the mouth (when this character is the one speaking).
   - `label`: a small badge above the head (a number, or text of max 5 characters, e.g. "?", "6h"). `labelTo`: a number the badge counts up to during the shot.
@@ -51,14 +53,16 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 ```
 - Always include **bix exactly as above**. At most 6 cast members.
 - People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long` or `none`; `hoodie` true/false. Use a natural variety of skin tones.
+- `age`: `kid` (smaller; most customers), `teen`, `adult` (taller: parents, teachers, neighbors), `elder` (grey hair unless `hair` is given). Always set `age` for non-kids so heights look right.
+- Cats: `"kind": "cat"`, `skin` = fur, `pants` = back patch and tail tip. Birds: `"kind": "bird"`, `skin` = head, `shirt` = body, `pants` = wings; a bird flies (hovers about 2 high) unless `"sit": true` puts it on the ground. Cats and birds can `hold` small items in the mouth or beak.
 - Dogs: `"kind": "dog"`, `skin` = fur, `pants` = ears/back patch color, optional `size` 0.5–1.3 (puppy ≈ 0.7). Things Bix builds from blocks look best in bright toy colors (sky blue, pink, lime).
 - Do not combine bright yellow skin with a blue shirt or green pants.
-- Houses, cars and big machines cannot be drawn. The small objects in **Props** below can.
+- Houses, cars, big machines and other animals (horses, dinosaurs…) cannot be drawn — use a dog, cat or bird, or a blocky `robot` prop. The small objects in **Props** below can.
 
 ## Props (objects) — every object the story depends on MUST be visible
 Available items: `ball`, `beanie`, `cap`, `crown`, `trophy`, `scarf`, `mittens`, `gift`, `cake`, `cookie`, `book`, `phone`, `robot` (small toy robot), `flower`, `backpack`, `note` (paper/letter/list), `bone`, `bowl`, `coin`, `key`, `star`, `heart`, `box`, `pile` (a heap of mixed stuff: stolen things, presents, junk), `xmastree` (Christmas tree; size about 1.5 makes it taller than a kid), `snowman`, `candycane`, `santahat`, `stocking`, `chair`.
 - In an actor: `"hold": "trophy"` (in the hand; a dog holds it in its mouth), optional `"holdColor": "#rrggbb"`. `"wear": "beanie"` (only `beanie`, `cap`, `crown`, `scarf`, `backpack`, `santahat`), optional `"wearColor"`.
-- In a shot: `"props": [{ "item": "pile", "at": [2, 1] }]` puts items on the floor. Optional `"y"` height to put it on furniture (shop counter top 1.25 at z -1.2, bed 0.62), `"size"` (default 1.6), `"color"`, `"spin": true` (floats and spins — use for a magical reveal or the key clue). Max 6 props per shot.
+- In a shot: `"props": [{ "item": "pile", "at": [2, 1] }]` puts items on the floor. Optional `"y"` height to put it on furniture (shop counter top 1.25 at z -1.2, bed 0.62), `"size"` (default 1.6), `"color"`, `"spin": true` (floats and spins — use for a magical reveal or the key clue), `"appear": true` (pops into existence with sparkles at the start of the shot — use when Bix builds it). Max 6 props per shot.
 - **Rule:** if the narration mentions an object that matters (the thing stolen, the clue, the gift, the twist reveal), that object must appear on screen in that shot via hold, wear or props, and keep the same item and color across shots. If none of the items fits, change the story so it does not depend on an object that cannot be shown.
 
 ## Visual pacing

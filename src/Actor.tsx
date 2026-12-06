@@ -4,6 +4,7 @@ import { faceTexture } from './pixel'
 import { Item } from './items'
 import { Block } from './Block'
 import type { CastMember, Mood, Pose } from './story'
+import { AGE_SIZE } from './story'
 
 const H = 1.1 // 머리 크기(몸보다 살짝 큰 귀여운 비율)
 
@@ -102,20 +103,142 @@ const Dog: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
   )
 }
 
-export const Actor: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, t }) => {
-  const k = (who.size ?? 1) * pose.scale
-  if (k <= 0.001) return null
-  if (who.kind === 'dog')
-    return (
-      <group position={[pose.pos[0], Math.max(0, pose.pos[1]), pose.pos[2]]} rotation={[0, pose.yaw, 0]} scale={k}>
-        <Dog who={who} pose={pose} t={t} />
+// 고양이: 강아지보다 작고 귀가 뾰족, 꼬리는 위로
+const Cat: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, t }) => {
+  const s = pose.legL
+  const fur = who.skin
+  const dark = who.pants
+  const face = faceTexture(fur, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
+  const legs: [number, number][] = [[-0.17, 0.3], [0.17, 0.3], [-0.17, -0.3], [0.17, -0.3]]
+  return (
+    <group>
+      {legs.map((l, i) => (
+        <group key={i} position={[l[0], 0.4, l[1]]} rotation={[i % 3 === 0 ? s : -s, 0, 0]}>
+          <Block size={[0.18, 0.4, 0.18]} color={fur} position={[0, -0.2, 0]} pixel="noise" />
+        </group>
+      ))}
+      <Block size={[0.52, 0.42, 0.95]} color={fur} position={[0, 0.6, 0]} pixel="noise" />
+      <Block size={[0.54, 0.12, 0.3]} color={dark} position={[0, 0.78, -0.1]} edges={false} />
+      <group position={[0, 0.7, -0.48]} rotation={[-0.5 + Math.sin(t * 3) * 0.15, Math.sin(t * 2) * 0.3, 0]}>
+        <Block size={[0.12, 0.12, 0.7]} color={fur} position={[0, 0, -0.35]} />
+        <Block size={[0.13, 0.13, 0.2]} color={dark} position={[0, 0, -0.68]} edges={false} />
       </group>
+      <group position={[0, 1.0, 0.52]}>
+        <mesh castShadow>
+          <boxGeometry args={[0.6, 0.55, 0.55]} />
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color: fur })} />
+          ))}
+        </mesh>
+        <Block size={[0.16, 0.2, 0.1]} color={fur} position={[-0.2, 0.36, -0.05]} />
+        <Block size={[0.16, 0.2, 0.1]} color={fur} position={[0.2, 0.36, -0.05]} />
+        <Block size={[0.08, 0.1, 0.04]} color="#f783ac" position={[-0.2, 0.34, 0.01]} edges={false} shadow={false} />
+        <Block size={[0.08, 0.1, 0.04]} color="#f783ac" position={[0.2, 0.34, 0.01]} edges={false} shadow={false} />
+        {[-1, 1].map((k) => (
+          <Block key={k} size={[0.22, 0.02, 0.02]} color="#343a40" position={[k * 0.38, -0.08, 0.28]} edges={false} shadow={false} />
+        ))}
+        {pose.hold ? (
+          <group position={[0, -0.36, 0.38]}>
+            <Item name={pose.hold.item} color={pose.hold.color} scale={0.75} />
+          </group>
+        ) : null}
+      </group>
+    </group>
+  )
+}
+
+// 새: 평소엔 날갯짓하며 떠 있고, sit 이면 땅에 앉는다
+const Bird: React.FC<{ who: CastMember; pose: Pose; t: number; sit: boolean }> = ({ who, pose, t, sit }) => {
+  const flap = sit ? 0.15 : 0.25 + Math.sin(t * 22) * 0.6
+  const face = faceTexture(who.skin, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
+  const lift = sit ? 0 : 2.0 + Math.sin(t * 3) * 0.15
+  return (
+    <group position={[0, lift, 0]}>
+      {sit
+        ? [-0.1, 0.1].map((x) => <Block key={x} size={[0.05, 0.22, 0.05]} color="#fd7e14" position={[x, 0.11, 0]} edges={false} />)
+        : null}
+      <Block size={[0.42, 0.38, 0.55]} color={who.shirt} position={[0, 0.42, 0]} pixel="noise" />
+      <Block size={[0.3, 0.06, 0.3]} color={who.pants} position={[0, 0.5, -0.4]} edges={false} />
+      {[-1, 1].map((k) => (
+        <group key={k} position={[k * 0.21, 0.5, 0]} rotation={[0, 0, k * flap]}>
+          <Block size={[0.34, 0.06, 0.42]} color={who.pants} position={[k * 0.17, 0, -0.02]} edges={false} />
+        </group>
+      ))}
+      <group position={[0, 0.78, 0.18]}>
+        <mesh castShadow>
+          <boxGeometry args={[0.36, 0.36, 0.36]} />
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color: who.skin })} />
+          ))}
+        </mesh>
+        <Block size={[0.12, 0.08, 0.16]} color="#fd7e14" position={[0, -0.04, 0.24]} edges={false} />
+        {pose.hold ? (
+          <group position={[0, -0.22, 0.32]}>
+            <Item name={pose.hold.item} color={pose.hold.color} scale={0.5} />
+          </group>
+        ) : null}
+      </group>
+    </group>
+  )
+}
+
+// 나타나기·사라지기 반짝이: 알록달록 작은 블록이 모여들거나(appear) 터져 나간다(vanish)
+const SPARK = ['#ffd43b', '#ff6b6b', '#4dabf7', '#69db7c', '#f783ac', '#ffffff']
+export const Sparkles: React.FC<{ kind: 'appear' | 'vanish'; q: number; at: [number, number, number]; h?: number }> = ({ kind, q, at, h = 2.6 }) => {
+  const n = 18
+  const fade = kind === 'appear' ? Math.min(1, (1 - q) * 3) : Math.min(1, (1 - q) * 2.5)
+  return (
+    <group position={at}>
+      {Array.from({ length: n }, (_, i) => {
+        const a = (i / n) * Math.PI * 2 + q * 2.5
+        const y0 = ((i * 7) % n) / n
+        const r = kind === 'appear' ? 1.9 * (1 - q) + 0.2 : 0.3 + q * 2.2
+        const y = kind === 'appear' ? h * (0.15 + y0 * 0.8) : h * (0.3 + y0 * 0.6) + q * 1.4
+        const s = 0.16 * (0.6 + 0.4 * Math.sin(q * 20 + i))
+        return (
+          <mesh key={i} position={[Math.cos(a) * r, y, Math.sin(a) * r]} rotation={[q * 6 + i, q * 4, 0]}>
+            <boxGeometry args={[s, s, s]} />
+            <meshBasicMaterial color={SPARK[i % SPARK.length]} transparent opacity={Math.max(0, fade)} toneMapped={false} />
+          </mesh>
+        )
+      })}
+    </group>
+  )
+}
+
+export const Actor: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, t }) => {
+  const base = who.size ?? (who.kind === 'dog' ? 1 : who.kind === 'cat' ? 0.85 : who.kind === 'bird' ? 0.9 : AGE_SIZE[who.age ?? ''] ?? 1)
+  const k = base * pose.scale
+  const fx = pose.fx ? <Sparkles kind={pose.fx.kind} q={pose.fx.q} at={[pose.pos[0], 0, pose.pos[2]]} h={(who.kind === 'dog' ? 1.3 : 3.2) * base} /> : null
+  if (k <= 0.001) return fx
+  const w = who.age === 'elder' && !who.hair ? { ...who, hair: '#d9d9d9', hairStyle: who.hairStyle ?? 'short' } : who
+  if (who.kind === 'dog' || who.kind === 'cat' || who.kind === 'bird')
+    return (
+      <>
+        <group position={[pose.pos[0], Math.max(0, pose.pos[1]), pose.pos[2]]} rotation={[0, pose.yaw, 0]} scale={k}>
+          <group rotation={[pose.tilt, 0, 0]}>
+            {who.kind === 'dog' ? <Dog who={who} pose={pose} t={t} /> : who.kind === 'cat' ? <Cat who={who} pose={pose} t={t} /> : <Bird who={who} pose={pose} t={t} sit={pose.pos[1] < -0.2} />}
+          </group>
+        </group>
+        {pose.label !== undefined ? (
+          <group position={[pose.pos[0], (who.kind === 'bird' && pose.pos[1] >= -0.2 ? 2.0 : 0) + (who.kind === 'dog' ? -1.6 : who.kind === 'cat' ? -2.0 : -2.4) * 1, pose.pos[2]]} scale={k}>
+            <Label text={pose.label} />
+          </group>
+        ) : null}
+        {fx}
+      </>
     )
-  return <Person who={who} pose={pose} t={t} k={k} />
+  return (
+    <>
+      <Person who={w} pose={pose} t={t} k={k} />
+      {fx}
+    </>
+  )
 }
 
 const Person: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = ({ who, pose, t, k }) => (
   <group position={pose.pos} rotation={[0, pose.yaw, 0]} scale={k}>
+   <group rotation={[pose.tilt, 0, 0]}>
     <group position={[-0.25, 1, 0]} rotation={[pose.legL, 0, 0]}>
       <Block size={[0.48, 1, 0.5]} color={who.pants} position={[0, -0.5, 0]} />
     </group>
@@ -176,5 +299,6 @@ const Person: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = 
     </group>
 
     {pose.label !== undefined ? <Label text={pose.label} /> : null}
+   </group>
   </group>
 )

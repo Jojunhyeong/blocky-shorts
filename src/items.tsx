@@ -1,3 +1,4 @@
+import { Sparkles } from './Actor'
 import React from 'react'
 import { Block } from './Block'
 import type { Vec3 } from './timeline'
@@ -324,10 +325,22 @@ export interface ShotProp {
   color?: string
   size?: number
   spin?: boolean // 빙글빙글(반짝 강조)
+  appear?: boolean // 컷 처음에 반짝이며 나타난다
 }
 
-export const FloorProp: React.FC<{ prop: ShotProp; t: number }> = ({ prop, t }) => (
-  <group position={[prop.at[0], (prop.y ?? 0) + (prop.spin ? 0.15 + Math.sin(t * 3) * 0.08 : 0), prop.at[1]]} rotation={[0, prop.spin ? t * 2 : 0, 0]}>
-    <Item name={prop.item} color={prop.color} scale={prop.size ?? 1.6} />
-  </group>
-)
+// p: 컷 진행(0~1). appear 면 컷의 0~30% 동안 커지며 나타나고 반짝이가 모여든다
+export const FloorProp: React.FC<{ prop: ShotProp; t: number; p?: number }> = ({ prop, t, p = 1 }) => {
+  const q = prop.appear ? Math.max(0, Math.min(1, p / 0.3)) : 1
+  const k = q < 1 ? Math.sin(q * Math.PI * 0.62) / Math.sin(Math.PI * 0.62) : 1
+  const size = prop.size ?? 1.6
+  return (
+    <>
+      {k > 0.001 ? (
+        <group position={[prop.at[0], (prop.y ?? 0) + (prop.spin ? 0.15 + Math.sin(t * 3) * 0.08 : 0), prop.at[1]]} rotation={[0, prop.spin ? t * 2 : prop.appear && q < 1 ? (1 - q) * 4 : 0, 0]} scale={k}>
+          <Item name={prop.item} color={prop.color} scale={size} />
+        </group>
+      ) : null}
+      {prop.appear && p < 0.55 ? <Sparkles kind="appear" q={p / 0.55} at={[prop.at[0], prop.y ?? 0, prop.at[1]]} h={size * 0.9} /> : null}
+    </>
+  )
+}

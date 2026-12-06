@@ -13,8 +13,9 @@ export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack', 'santaha
 export const MUSIC = ['happy', 'tense', 'sad', 'magic']
 export const SFX = ['pop', 'sparkle', 'boing', 'whoosh', 'thud', 'ding', 'fail', 'tada', 'vanish']
 export const SETS = ['shop', 'street', 'park', 'room', 'school', 'kitchen']
-export const GESTURES = ['idle', 'walk', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish']
-export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry']
+export const GESTURES = ['idle', 'walk', 'run', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish', 'angry', 'laugh', 'eat', 'sleep', 'fall']
+export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry', 'angry', 'sleep']
+export const AGES = ['kid', 'teen', 'adult', 'elder']
 export const HAIR = ['short', 'long', 'none']
 
 // short = 45~58초 쇼츠, mid = 1분 반~2분 반 쇼츠, long = 4~8분 롱폼(인기 쇼츠를 확장)
@@ -56,7 +57,8 @@ export function validate(story, mode) {
     for (const k of ['skin', 'shirt', 'pants']) if (!HEX.test(m?.[k] ?? '')) errs.push(`cast.${id}.${k} 는 #rrggbb 색이어야 함`)
     if (m.hair !== undefined && !HEX.test(m.hair)) errs.push(`cast.${id}.hair 는 #rrggbb 색이어야 함`)
     if (m.hairStyle !== undefined && !HAIR.includes(m.hairStyle)) errs.push(`cast.${id}.hairStyle 은 ${HAIR.join('|')}`)
-    if (m.kind !== undefined && !['person', 'dog'].includes(m.kind)) errs.push(`cast.${id}.kind 는 person|dog`)
+    if (m.kind !== undefined && !['person', 'dog', 'cat', 'bird'].includes(m.kind)) errs.push(`cast.${id}.kind 는 person|dog|cat|bird`)
+    if (m.age !== undefined && !AGES.includes(m.age)) errs.push(`cast.${id}.age 는 ${AGES.join('|')}`)
     if (m.size !== undefined && !(isNum(m.size) && m.size >= 0.5 && m.size <= 1.3)) errs.push(`cast.${id}.size 는 0.5~1.3`)
     if (m.kind !== 'dog' && HEX.test(m.skin ?? '') && HEX.test(m.shirt ?? '') && HEX.test(m.pants ?? '') && looksLikeKnownAvatar(m))
       errs.push(`cast.${id}: 노란 피부 + 파란 옷/초록 바지 조합은 쓰지 말 것(유명 게임 아바타와 닮음)`)
@@ -77,6 +79,7 @@ export function validate(story, mode) {
     if (s.time !== undefined && !['day', 'evening', 'night'].includes(s.time)) errs.push(`${at}.time 은 day|evening|night`)
     if (s.weather !== undefined && !['clear', 'snow'].includes(s.weather)) errs.push(`${at}.weather 는 clear|snow`)
     if (s.music !== undefined && ![...MUSIC, 'none'].includes(s.music)) errs.push(`${at}.music 은 ${MUSIC.join('|')}|none`)
+    if (s.punch !== undefined && typeof s.punch !== 'boolean') errs.push(`${at}.punch 는 true|false`)
     if (s.sfx !== undefined && !SFX.includes(s.sfx)) errs.push(`${at}.sfx 는 ${SFX.join('|')}`)
     const actors = Array.isArray(s.actors) ? s.actors : []
     if (!actors.length || actors.length > 5) errs.push(`${at}.actors 는 1~5명`)
@@ -89,7 +92,8 @@ export function validate(story, mode) {
       const okPos = (p) => Array.isArray(p) && p.length === 2 && isNum(p[0]) && isNum(p[1]) && Math.abs(p[0]) <= 9 && p[1] >= -4 && p[1] <= 8
       if (!okPos(a.at)) errs.push(`${aa}.at 은 [x(-9~9), z(-4~8)]`)
       if (a.to !== undefined && !okPos(a.to)) errs.push(`${aa}.to 는 [x(-9~9), z(-4~8)]`)
-      if (a.pose === 'walk' && a.to === undefined) errs.push(`${aa}: walk 에는 to 가 필요함`)
+      if ((a.pose === 'walk' || a.pose === 'run') && a.to === undefined) errs.push(`${aa}: ${a.pose} 에는 to 가 필요함`)
+      if (a.appear !== undefined && typeof a.appear !== 'boolean') errs.push(`${aa}.appear 는 true|false`)
       if (a.face !== undefined && !(isNum(a.face) && Math.abs(a.face) <= 180)) errs.push(`${aa}.face 는 -180~180`)
       if (a.pose !== undefined && !GESTURES.includes(a.pose)) errs.push(`${aa}.pose 는 ${GESTURES.join('|')}`)
       if (a.mood !== undefined && !MOODS.includes(a.mood)) errs.push(`${aa}.mood 는 ${MOODS.join('|')}`)

@@ -118,6 +118,15 @@ export function faceTexture(skin: string, mood: Mood, talkOpen: boolean, tearSte
       rect(ex, 6, 1, 1, WHITE)
       rect(ex + 1, 7, 1, 1, WHITE)
     }
+  } else if (mood === 'sleep') {
+    for (const ex of [3, 10]) rect(ex, 8, 3, 1, INK)
+  } else if (mood === 'angry') {
+    for (const ex of [4, 10]) rect(ex, 8, 2, 2, INK)
+    // 안쪽으로 내려온 굵은 눈썹(눈과 한 칸 띄운다)
+    rect(3, 5, 2, 1, INK)
+    rect(5, 6, 2, 1, INK)
+    rect(11, 5, 2, 1, INK)
+    rect(9, 6, 2, 1, INK)
   } else {
     const ey = sad ? 8 : 7
     for (const ex of [4, 10]) {
@@ -134,7 +143,10 @@ export function faceTexture(skin: string, mood: Mood, talkOpen: boolean, tearSte
   }
 
   // 볼터치
-  if (mood !== 'shock') {
+  if (mood === 'angry') {
+    rect(2, 10, 2, 1, '#e8590c')
+    rect(12, 10, 2, 1, '#e8590c')
+  } else if (mood !== 'shock') {
     rect(2, 10, 2, 1, BLUSH)
     rect(12, 10, 2, 1, BLUSH)
   }
@@ -145,7 +157,9 @@ export function faceTexture(skin: string, mood: Mood, talkOpen: boolean, tearSte
     rect(7, 12, 2, 1, TONGUE)
   } else if (mood === 'shock') {
     rect(7, 11, 2, 2, MOUTH)
-  } else if (sad) {
+  } else if (mood === 'sleep') {
+    rect(7, 12, 2, 1, INK)
+  } else if (sad || mood === 'angry') {
     rect(7, 11, 2, 1, INK)
     rect(6, 12, 1, 1, INK)
     rect(9, 12, 1, 1, INK)

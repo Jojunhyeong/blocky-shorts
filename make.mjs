@@ -123,7 +123,7 @@ export async function renderStills(timeline, { long = false, shots, prefix }) {
     const sh = timeline.shots[n - 1]
     const output = `${prefix}-shot${n}.png`
     mkdirSync(dirname(output), { recursive: true })
-    await renderStill({ composition, serveUrl: url, output, frame: Math.round((sh.start + sh.dur * 0.6) * FPS), inputProps, browserExecutable: browserExecutable(), chromiumOptions: chromiumOptions() })
+    await renderStill({ composition, serveUrl: url, output, frame: Math.round((sh.start + sh.dur * Number(process.env.STILL_AT ?? 0.6)) * FPS), inputProps, browserExecutable: browserExecutable(), chromiumOptions: chromiumOptions() })
     outs.push(output)
   }
   return outs

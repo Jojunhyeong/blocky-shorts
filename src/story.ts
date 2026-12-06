@@ -3,8 +3,8 @@
 import type { Vec3 } from './timeline'
 
 export type SetName = 'street' | 'room' | 'park' | 'shop' | 'school' | 'kitchen'
-export type Gesture = 'idle' | 'walk' | 'cry' | 'shock' | 'point' | 'wave' | 'cheer' | 'sad' | 'hug' | 'vanish'
-export type Mood = 'normal' | 'happy' | 'sad' | 'shock' | 'cry'
+export type Gesture = 'idle' | 'walk' | 'run' | 'cry' | 'shock' | 'point' | 'wave' | 'cheer' | 'sad' | 'hug' | 'vanish' | 'angry' | 'laugh' | 'eat' | 'sleep' | 'fall'
+export type Mood = 'normal' | 'happy' | 'sad' | 'shock' | 'cry' | 'angry' | 'sleep'
 
 export interface CastMember {
   name: string
@@ -14,9 +14,12 @@ export interface CastMember {
   hair?: string
   hairStyle?: 'short' | 'long' | 'none'
   hoodie?: boolean
-  kind?: 'person' | 'dog' // 기본 person
+  kind?: 'person' | 'dog' | 'cat' | 'bird' // 기본 person
   size?: number // 크기 배율(강아지 새끼 0.7 등)
+  age?: 'kid' | 'teen' | 'adult' | 'elder' // size 가 없을 때 키를 정한다
 }
+
+export const AGE_SIZE: Record<string, number> = { kid: 0.82, teen: 0.95, adult: 1.12, elder: 1.05 }
 
 export interface ShotActor {
   id: string
@@ -33,6 +36,7 @@ export interface ShotActor {
   holdColor?: string
   wear?: string // 쓰거나 두른 소품: beanie, cap, crown, scarf, backpack
   wearColor?: string
+  appear?: boolean // 컷 처음에 반짝이며 블록으로 조립되어 나타난다
 }
 
 export interface ShotPropSpec {
@@ -42,6 +46,7 @@ export interface ShotPropSpec {
   color?: string
   size?: number
   spin?: boolean
+  appear?: boolean
 }
 
 export interface Shot {
@@ -54,6 +59,7 @@ export interface Shot {
   weather?: 'clear' | 'snow'
   music?: string // 배경음악 분위기(happy|tense|sad|magic|none). 바뀔 때까지 이어진다
   sfx?: string // 컷이 시작할 때 효과음
+  punch?: boolean // 반전: 컷 처음에 카메라가 확 다가가며 흔들린다
 }
 
 export interface Story {
@@ -102,6 +108,8 @@ export interface Pose {
   talking: boolean
   label?: string
   scale: number
+  tilt: number // 몸 전체를 발끝 기준으로 뒤로 넘어뜨리는 각도(라디안, 음수가 뒤로)
+  fx?: { kind: 'appear' | 'vanish'; q: number } // 반짝이 효과의 진행(0~1)
   hold?: { item: string; color?: string }
   wear?: { item: string; color?: string }
 }
@@ -111,7 +119,7 @@ export const SEAT = 0.55 // 의자·벤치 높이
 
 export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
   const p = Math.min(1, lt / Math.max(0.01, dur))
-  const walking = !!a.to && (a.pose === 'walk' || a.pose === undefined)
+  const walking = !!a.to && (a.pose === 'walk' || a.pose === 'run' || a.pose === undefined)
   const [x0, z0] = a.at
   const [x1, z1] = a.to ?? a.at
   const x = x0 + (x1 - x0) * p
@@ -134,13 +142,19 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
     mood: a.mood ?? 'normal',
     talking: !!a.talk,
     scale: 1,
+    tilt: 0,
     hold: a.hold ? { item: a.hold, color: a.holdColor } : undefined,
     wear: a.wear ? { item: a.wear, color: a.wearColor } : undefined,
   }
   const breathe = Math.sin(lt * 2.2) * 0.03
 
   if (walking && a.to) {
-    const s = Math.sin(lt * 9) * 0.7
+    const run = a.pose === 'run'
+    const s = Math.sin(lt * (run ? 15 : 9)) * (run ? 1.0 : 0.7)
+    if (run) {
+      pose.lean = 0.25
+      pose.pos[1] += Math.abs(Math.sin(lt * 15)) * 0.15
+    }
     pose.legL = s
     pose.legR = -s
     pose.armLX = -s
@@ -191,6 +205,54 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
       // 컷의 35%~80% 동안 작아지며 사라진다
       const q = Math.max(0, Math.min(1, (p - 0.35) / 0.45))
       pose.scale = 1 - q * q
+      if (p > 0.3 && p < 0.95) pose.fx = { kind: 'vanish', q: (p - 0.3) / 0.65 }
+      break
+    }
+    case 'angry':
+      // 주먹 쥐고 발 구르기, 머리 흔들기
+      pose.armLZ = 0.3
+      pose.armRZ = -0.3
+      pose.armLX = pose.armRX = -0.25
+      if (!a.sit) pose.legL = Math.max(0, Math.sin(lt * 11)) * -0.5
+      pose.headZ = Math.sin(lt * 14) * 0.08
+      pose.lean = 0.08
+      pose.mood = a.mood ?? 'angry'
+      break
+    case 'laugh':
+      pose.lean = -0.18
+      pose.pos[1] += Math.abs(Math.sin(lt * 10)) * 0.08
+      pose.armLZ = 0.25
+      pose.armRZ = -0.25
+      pose.mood = a.mood ?? 'happy'
+      pose.talking = Math.sin(lt * 18) > 0
+      break
+    case 'eat': {
+      // 오른손을 입으로 가져갔다 내렸다, 우물우물
+      const c = (Math.sin(lt * 5) + 1) / 2
+      pose.armRX = -1.7 - c * 0.9
+      pose.armRZ = 0.35
+      pose.mood = a.mood ?? 'happy'
+      pose.talking = Math.sin(lt * 14) > 0.3
+      break
+    }
+    case 'sleep':
+      pose.headX = 0.3
+      pose.headZ = 0.15
+      pose.pos[1] += Math.sin(lt * 1.6) * 0.03
+      pose.mood = 'sleep'
+      pose.talking = false
+      if (a.label === undefined) pose.label = ['z', 'zZ', 'zZz'][Math.floor(lt * 1.5) % 3]
+      break
+    case 'fall': {
+      // 컷의 15%~40% 동안 뒤로 넘어지고 한 번 튄다
+      const q = Math.max(0, Math.min(1, (p - 0.15) / 0.25))
+      const bounce = q >= 1 ? Math.max(0, Math.sin((p - 0.4) * 25)) * Math.exp(-(p - 0.4) * 12) * 0.25 : 0
+      pose.tilt = -(q * q) * 1.45 + bounce
+      pose.pos[1] = q * 0.28
+      pose.armLZ = -1.2 * q
+      pose.armRZ = 1.2 * q
+      pose.legL = -0.4 * q
+      pose.mood = a.mood ?? 'shock'
       break
     }
     case 'cheer':
@@ -201,8 +263,15 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
       break
   }
 
+  // 반짝이며 블록으로 조립되어 나타나기: 컷의 0~35% 동안 커지며(살짝 넘쳤다가) 자리 잡는다
+  if (a.appear) {
+    const q = Math.max(0, Math.min(1, p / 0.35))
+    pose.scale *= q < 1 ? Math.sin(q * Math.PI * 0.62) / Math.sin(Math.PI * 0.62) * (1 + 0.15 * Math.sin(q * Math.PI)) : 1
+    if (p < 0.6) pose.fx = { kind: 'appear', q: p / 0.6 }
+  }
+
   // 물건을 들고 있으면(오른팔을 따로 쓰는 동작이 아닐 때) 오른팔을 앞으로 든다
-  if (a.hold && !['wave', 'cheer', 'point', 'cry', 'hug', 'shock'].includes(a.pose ?? '')) pose.armRX = Math.min(pose.armRX, -0.45)
+  if (a.hold && !['wave', 'cheer', 'point', 'cry', 'hug', 'shock', 'eat', 'fall', 'angry'].includes(a.pose ?? '')) pose.armRX = Math.min(pose.armRX, -0.45)
 
   if (a.label !== undefined) {
     if (a.labelTo !== undefined && typeof a.label === 'number') {
@@ -217,7 +286,31 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
 const lerp = (a: number, b: number, p: number) => a + (b - a) * p
 
 // 카메라 미리 정한 구도 + 컷 동안 천천히 다가가기
-export function cameraFor(shot: Shot, lt: number, dur: number): { pos: Vec3; look: Vec3 } {
+// 배우의 머리 높이(사람 2.55 기준). 동물·아이는 낮아서 가까운 구도가 이 높이를 따라간다
+export function headHeight(who: CastMember | undefined, a: ShotActor): number {
+  if (!who) return 2.55
+  const size = who.size ?? (who.kind === 'cat' ? 0.85 : who.kind === 'bird' ? 0.9 : who.kind === 'dog' ? 1 : AGE_SIZE[who.age ?? ''] ?? 1)
+  const base = who.kind === 'dog' ? 1.2 : who.kind === 'cat' ? 1.0 : who.kind === 'bird' ? (a.sit ? 0.8 : 2.8) : 2.55
+  return base * (who.kind === 'bird' && !a.sit ? 1 : size)
+}
+
+export function cameraFor(shot: Shot, lt: number, dur: number, cast?: Record<string, CastMember>): { pos: Vec3; look: Vec3 } {
+  const c = baseCamera(shot, lt, dur, cast)
+  if (!shot.punch) return c
+  // 반전 연출: 0.2초 만에 25% 다가가고, 짧게 흔들린다
+  const k = 1 - 0.25 * Math.min(1, lt / 0.2)
+  const shake = 0.12 * Math.exp(-lt * 5)
+  return {
+    pos: [
+      c.look[0] + (c.pos[0] - c.look[0]) * k + Math.sin(lt * 53) * shake,
+      c.look[1] + (c.pos[1] - c.look[1]) * k + Math.sin(lt * 41 + 1) * shake,
+      c.look[2] + (c.pos[2] - c.look[2]) * k,
+    ],
+    look: c.look,
+  }
+}
+
+function baseCamera(shot: Shot, lt: number, dur: number, cast?: Record<string, CastMember>): { pos: Vec3; look: Vec3 } {
   const p = Math.min(1, lt / Math.max(0.01, dur))
   const push = lerp(1.06, 0.95, p)
   const poses = shot.actors.map((a) => ({ a, s: poseAt(a, lt, dur) }))
@@ -228,8 +321,9 @@ export function cameraFor(shot: Shot, lt: number, dur: number): { pos: Vec3; loo
   if (cam.startsWith('face:')) {
     // 얼굴만 크게(프로필 사진·썸네일용). 살짝 올려다봐서 뒤가 하늘이 된다
     const t = poses.find((q) => q.a.id === cam.slice(5)) ?? poses[0]
-    const headY = t.s.pos[1] + 2.55
-    const d = 3.4
+    const h = headHeight(cast?.[t.a.id], t.a)
+    const headY = (h < 2 ? Math.max(0, t.s.pos[1]) : t.s.pos[1]) + h
+    const d = 3.4 * Math.max(0.55, Math.min(1, h / 2.55))
     return {
       pos: [t.s.pos[0] + Math.sin(t.s.yaw) * d, headY - 0.5, t.s.pos[2] + Math.cos(t.s.yaw) * d],
       look: [t.s.pos[0], headY + 0.15, t.s.pos[2]],
@@ -238,11 +332,13 @@ export function cameraFor(shot: Shot, lt: number, dur: number): { pos: Vec3; loo
   if (cam.startsWith('close:')) {
     const t = poses.find((q) => q.a.id === cam.slice(6)) ?? poses[0]
     const yaw = t.s.yaw * 0.55 // 얼굴이 보이도록 바라보는 쪽으로 반쯤 돈다
-    const headY = t.s.pos[1] + 2.55
-    const d = 6.4 * push
+    const h = headHeight(cast?.[t.a.id], t.a)
+    const small = Math.max(0.5, Math.min(1, h / 2.55))
+    const headY = (h < 2 ? Math.max(0, t.s.pos[1]) : t.s.pos[1]) + h
+    const d = 6.4 * push * small
     return {
-      pos: [t.s.pos[0] + Math.sin(yaw) * d, headY + 0.6, t.s.pos[2] + Math.cos(yaw) * d],
-      look: [t.s.pos[0], headY - 0.55, t.s.pos[2]],
+      pos: [t.s.pos[0] + Math.sin(yaw) * d, headY + 0.6 * small, t.s.pos[2] + Math.cos(yaw) * d],
+      look: [t.s.pos[0], headY - 0.55 * small, t.s.pos[2]],
     }
   }
   if (cam === 'wide') return { pos: [cx, 4.8, cz + 15 * push], look: [cx, 1.3, cz] }
