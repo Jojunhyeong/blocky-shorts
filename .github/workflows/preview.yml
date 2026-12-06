@@ -1,0 +1,38 @@
+# 다른 실행의 결과 영상(Artifacts)을 previews 브랜치에 올린다.
+# 휴대폰에서 영상을 확인하거나, Artifacts 를 받을 수 없는 곳에서 git 으로 가져갈 때 쓴다.
+# Actions 탭 → preview → Run workflow 에 run_id(실행 페이지 주소의 숫자)를 넣는다.
+# previews 브랜치는 매번 커밋 하나로 덮어쓴다(저장소가 커지지 않게).
+name: preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: '영상을 가져올 실행 번호(runs/ 뒤의 숫자)'
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 영상 받기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -D dl
+          find dl -type f | head -20
+      - name: previews 브랜치에 올리기
+        run: |
+          set -euo pipefail
+          mkdir site && cd site
+          git init -q -b previews
+          find ../dl -type f \( -name '*.mp4' -o -name '*.jpg' -o -name '*.png' \) -exec cp {} . \;
+          git add .
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "preview: run ${{ inputs.run_id }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" previews
+          ls -la
