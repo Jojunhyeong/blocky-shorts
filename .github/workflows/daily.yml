@@ -89,4 +89,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stories
           git diff --cached --quiet || git commit -m "episode: $(date -u +%F)"
-          git push
+          # 실행 중에 다른 커밋이 올라왔을 수 있다: 받아서 위에 얹고 올린다(최대 3번)
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && break
+            sleep 5
+          done

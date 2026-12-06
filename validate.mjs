@@ -14,8 +14,8 @@ export const HAIR = ['short', 'long', 'none']
 
 // short = 45~58초 쇼츠, mid = 1분 반~2분 반 쇼츠, long = 4~8분 롱폼(인기 쇼츠를 확장)
 export const LIMITS = {
-  short: { shots: [11, 18], words: [110, 170] },
-  mid: { shots: [20, 42], words: [220, 390] },
+  short: { shots: [11, 18], words: [100, 145] },
+  mid: { shots: [20, 42], words: [220, 360] },
   long: { shots: [50, 120], words: [600, 1300] },
 }
 

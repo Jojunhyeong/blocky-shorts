@@ -177,8 +177,8 @@ async function appendKorean(dir, heading, ep) {
 }
 
 const LENGTHS = {
-  short: '45-58 seconds, 12-16 shots, 120-155 words of narration in total ("Short" formula)',
-  mid: '1.5-2.5 minutes, 24-38 shots, 240-370 words of narration in total ("Story short" formula)',
+  short: '45-58 seconds, 12-16 shots, 110-140 words of narration in total ("Short" formula; the narrator reads about 2.4 words per second, so stay under 140 words)',
+  mid: '1.5-2.5 minutes, 24-38 shots, 230-350 words of narration in total ("Story short" formula)',
 }
 
 // 독립된 쇼츠 한 편
