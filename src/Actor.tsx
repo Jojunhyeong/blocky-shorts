@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react'
 import { BoxGeometry, CanvasTexture, EdgesGeometry, SRGBColorSpace } from 'three'
 import { faceTexture } from './pixel'
+import { Item } from './items'
 import { Block } from './Block'
 import type { CastMember, Mood, Pose } from './story'
 
@@ -89,6 +90,11 @@ const Dog: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
         </mesh>
         <Block size={[0.3, 0.2, 0.2]} color={fur} position={[0, -0.16, 0.44]} />
         <Block size={[0.12, 0.08, 0.04]} color="#2b2440" position={[0, -0.1, 0.55]} edges={false} shadow={false} />
+        {pose.hold ? (
+          <group position={[0, -0.42, 0.5]}>
+            <Item name={pose.hold.item} color={pose.hold.color} scale={0.9} />
+          </group>
+        ) : null}
         <Block size={[0.2, 0.32, 0.1]} color={dark} position={[-0.34, 0.3, -0.05]} edges={false} />
         <Block size={[0.2, 0.32, 0.1]} color={dark} position={[0.34, 0.3, -0.05]} edges={false} />
       </group>
@@ -128,10 +134,30 @@ const Person: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = 
       <group position={[0.75, 1, 0]} rotation={[pose.armRX, 0, pose.armRZ]}>
         <Block size={[0.48, 1, 0.48]} color={who.hoodie ? who.shirt : who.skin} position={[0, -0.5, 0]} />
         {who.hoodie ? <Block size={[0.46, 0.2, 0.46]} color={who.skin} position={[0, -1.08, 0]} edges={false} /> : null}
+        {pose.hold ? (
+          <group position={[0, -1.1, 0.18]} rotation={[Math.PI / 2 - 0.45, 0, 0]}>
+            <Item name={pose.hold.item} color={pose.hold.color} scale={1.2} />
+          </group>
+        ) : null}
       </group>
+      {pose.wear?.item === 'scarf' ? (
+        <group position={[0, 0.86, 0]}>
+          <Item name="scarf" color={pose.wear.color} scale={1.55} />
+        </group>
+      ) : null}
+      {pose.wear?.item === 'backpack' ? (
+        <group position={[0, 0.1, -0.62]}>
+          <Item name="backpack" color={pose.wear.color} scale={1.25} />
+        </group>
+      ) : null}
 
       <group position={[0, 1.55, 0]} rotation={[pose.headX, 0, pose.headZ]}>
         <Head who={who} mood={pose.mood} talking={pose.talking} t={t} />
+        {pose.wear && ['beanie', 'cap', 'crown'].includes(pose.wear.item) ? (
+          <group position={[0, pose.wear.item === 'crown' ? 0.5 : 0.28, 0]}>
+            <Item name={pose.wear.item} color={pose.wear.color} scale={2.25} />
+          </group>
+        ) : null}
         {who.hair && who.hairStyle !== 'none' ? (
           <>
             <Block size={[H + 0.08, 0.26, H + 0.08]} color={who.hair} position={[0, 0.52, 0]} edges={false} pixel="noise" />

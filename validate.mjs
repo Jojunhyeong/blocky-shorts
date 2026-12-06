@@ -7,6 +7,9 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+export const ITEMS = ['ball', 'beanie', 'cap', 'crown', 'trophy', 'scarf', 'mittens', 'gift', 'cake', 'cookie', 'book', 'phone', 'robot', 'flower', 'backpack', 'note', 'bone', 'bowl', 'coin', 'key', 'star', 'heart', 'box', 'pile']
+export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack']
+
 export const SETS = ['shop', 'street', 'park', 'room']
 export const GESTURES = ['idle', 'walk', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish']
 export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry']
@@ -87,9 +90,20 @@ export function validate(story, mode) {
       if (a.sit !== undefined && typeof a.sit !== 'boolean') errs.push(`${aa}.sit 은 true|false`)
       if (a.labelTo !== undefined && !(isNum(a.labelTo) && isNum(a.label))) errs.push(`${aa}: labelTo 는 숫자 label 과 함께`)
       if (typeof a.label === 'string' && a.label.length > 5) errs.push(`${aa}.label 은 5글자 이하`)
+      if (a.hold !== undefined && !ITEMS.includes(a.hold)) errs.push(`${aa}.hold 는 ${ITEMS.join('|')}`)
+      if (a.wear !== undefined && !WEARABLE.includes(a.wear)) errs.push(`${aa}.wear 는 ${WEARABLE.join('|')}`)
+      for (const k of ['holdColor', 'wearColor']) if (a[k] !== undefined && !HEX.test(a[k])) errs.push(`${aa}.${k} 는 #rrggbb`)
       if (s.set === 'shop' && okPos(a.at) && a.at[1] > -1.9 && a.at[1] < -0.5 && Math.abs(a.at[0]) < 2.6)
         errs.push(`${aa}: 가게에서 z -1.9~-0.5 는 계산대 자리(주인은 z≈-2.3, 손님은 z 0~0.6)`)
     }
+    for (const [j, p] of (Array.isArray(s.props) ? s.props : []).entries()) {
+      const pp = `${at}.props[${j}]`
+      if (!ITEMS.includes(p?.item)) errs.push(`${pp}.item 은 ${ITEMS.join('|')}`)
+      if (!(Array.isArray(p?.at) && p.at.length === 2 && isNum(p.at[0]) && isNum(p.at[1]))) errs.push(`${pp}.at 은 [x, z]`)
+      if (p?.y !== undefined && !(isNum(p.y) && p.y >= 0 && p.y <= 3)) errs.push(`${pp}.y 는 0~3`)
+      if (p?.size !== undefined && !(isNum(p.size) && p.size >= 0.5 && p.size <= 4)) errs.push(`${pp}.size 는 0.5~4`)
+    }
+    if (s.props !== undefined && (!Array.isArray(s.props) || s.props.length > 6)) errs.push(`${at}.props 는 6개 이하 배열`)
     const cam = s.cam ?? 'mid'
     const m = /^(close|face):(.+)$/.exec(cam)
     if (m) {

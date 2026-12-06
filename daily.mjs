@@ -84,7 +84,7 @@ async function makeThumbnail(timeline, thumb) {
 // 롱폼으로 키울 쇼츠: 최근 21일, 아직 확장하지 않은 쇼츠 중 조회수가 가장 높은 것(조회수를 못 받으면 가장 최근 것)
 async function pickSource() {
   const since = new Date(Date.now() - 21 * 86400_000).toISOString().slice(0, 10)
-  const cands = loadHistory().filter((h) => h.length !== 'long' && !h.expanded && h.date >= since && h.date < date && existsSync(join(ROOT, h.file)))
+  const cands = loadHistory().filter((h) => h.length !== 'long' && !h.expanded && !h.removed && h.date >= since && h.date < date && existsSync(join(ROOT, h.file)))
   if (!cands.length) return null
   const ids = cands.map((c) => c.videoId).filter(Boolean)
   let views = {}

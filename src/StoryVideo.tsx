@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoCon
 import { ThreeCanvas } from '@remotion/three'
 import { Actor } from './Actor'
 import { SetScene } from './sets'
+import { FloorProp } from './items'
 import { CameraRig } from './camera'
 import { cameraFor, poseAt, shotAt, type Timeline } from './story'
 
@@ -71,6 +72,9 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
       <ThreeCanvas width={width} height={height} shadows="soft" camera={{ fov: height > width ? 50 : 38, near: 0.1, far: 120 }}>
         <CameraRig pos={cam.pos} look={cam.look} />
         <SetScene set={shot.set} />
+        {(shot.props ?? []).map((p, i) => (
+          <FloorProp key={i} prop={p} t={t} />
+        ))}
         {shot.actors.map((a) => {
           const who = timeline.cast[a.id]
           return who ? <Actor key={a.id} who={who} pose={poseAt(a, lt, shot.dur)} t={t} /> : null

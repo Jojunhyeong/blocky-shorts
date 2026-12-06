@@ -29,6 +29,19 @@ export interface ShotActor {
   talk?: boolean
   label?: string | number // 머리 위 표시
   labelTo?: number // 있으면 컷 동안 label 에서 이 숫자까지 올라간다
+  hold?: string // 손(강아지는 입)에 든 소품(items.tsx 의 ITEMS)
+  holdColor?: string
+  wear?: string // 쓰거나 두른 소품: beanie, cap, crown, scarf, backpack
+  wearColor?: string
+}
+
+export interface ShotPropSpec {
+  item: string
+  at: [number, number]
+  y?: number
+  color?: string
+  size?: number
+  spin?: boolean
 }
 
 export interface Shot {
@@ -36,6 +49,7 @@ export interface Shot {
   set: SetName
   cam?: string // wide | mid | close:<id> | high
   actors: ShotActor[]
+  props?: ShotPropSpec[] // 바닥·가구 위에 놓인 소품
 }
 
 export interface Story {
@@ -83,6 +97,8 @@ export interface Pose {
   talking: boolean
   label?: string
   scale: number
+  hold?: { item: string; color?: string }
+  wear?: { item: string; color?: string }
 }
 
 const rad = (d: number) => (d * Math.PI) / 180
@@ -113,6 +129,8 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
     mood: a.mood ?? 'normal',
     talking: !!a.talk,
     scale: 1,
+    hold: a.hold ? { item: a.hold, color: a.holdColor } : undefined,
+    wear: a.wear ? { item: a.wear, color: a.wearColor } : undefined,
   }
   const breathe = Math.sin(lt * 2.2) * 0.03
 
@@ -177,6 +195,9 @@ export function poseAt(a: ShotActor, lt: number, dur: number): Pose {
       pose.mood = a.mood ?? 'happy'
       break
   }
+
+  // 물건을 들고 있으면(오른팔을 따로 쓰는 동작이 아닐 때) 오른팔을 앞으로 든다
+  if (a.hold && !['wave', 'cheer', 'point', 'cry', 'hug', 'shock'].includes(a.pose ?? '')) pose.armRX = Math.min(pose.armRX, -0.45)
 
   if (a.label !== undefined) {
     if (a.labelTo !== undefined && typeof a.label === 'number') {

@@ -45,7 +45,13 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 - People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long` or `none`; `hoodie` true/false. Use a natural variety of skin tones.
 - Dogs: `"kind": "dog"`, `skin` = fur, `pants` = ears/back patch color, optional `size` 0.5–1.3 (puppy ≈ 0.7). Things Bix builds from blocks look best in bright toy colors (sky blue, pink, lime).
 - Do not combine bright yellow skin with a blue shirt or green pants.
-- Objects (cakes, robots, houses...) cannot be drawn yet. Show them through characters' reactions and narration, or make the built thing a dog or a person-shaped block character.
+- Houses, cars and big machines cannot be drawn. The small objects in **Props** below can.
+
+## Props (objects) — every object the story depends on MUST be visible
+Available items: `ball`, `beanie`, `cap`, `crown`, `trophy`, `scarf`, `mittens`, `gift`, `cake`, `cookie`, `book`, `phone`, `robot` (small toy robot), `flower`, `backpack`, `note` (paper/letter/list), `bone`, `bowl`, `coin`, `key`, `star`, `heart`, `box`, `pile` (a heap of mixed stuff: stolen things, presents, junk).
+- In an actor: `"hold": "trophy"` (in the hand; a dog holds it in its mouth), optional `"holdColor": "#rrggbb"`. `"wear": "beanie"` (only `beanie`, `cap`, `crown`, `scarf`, `backpack`), optional `"wearColor"`.
+- In a shot: `"props": [{ "item": "pile", "at": [2, 1] }]` puts items on the floor. Optional `"y"` height to put it on furniture (shop counter top 1.25 at z -1.2, bed 0.62), `"size"` (default 1.6), `"color"`, `"spin": true` (floats and spins — use for a magical reveal or the key clue). Max 6 props per shot.
+- **Rule:** if the narration mentions an object that matters (the thing stolen, the clue, the gift, the twist reveal), that object must appear on screen in that shot via hold, wear or props, and keep the same item and color across shots. If none of the items fits, change the story so it does not depend on an object that cannot be shown.
 
 ## Visual pacing
 - Change set or camera often; avoid more than 3 shots in a row with the same cam.
