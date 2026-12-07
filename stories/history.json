@@ -31,7 +31,7 @@
     "item": "a golden block trophy that only shines for whoever truly made something",
     "file": "stories/2026-12-05/a.json",
     "videoId": "94rH1JAb4vI",
-    "views": 71,
+    "views": 252,
     "viewsAge": 3,
     "expanded": "2026-12-07"
   },
@@ -43,7 +43,9 @@
     "customer": "Jada, whose mom's boss never lets her leave the bakery early on the night of Jada's first solo",
     "item": "a magic key that opens any door, just once",
     "videoId": "XlVoXuRR6J8",
-    "note": "\ub300\ubcf8 \ud30c\uc77c\uc740 \uae30\ub85d \ucda9\ub3cc\ub85c \uc720\uc2e4(2026-12-07). \uc81c\ubaa9\u00b7\uc904\uac70\ub9ac\ub294 YouTube \uc124\uba85\uc5d0\uc11c \ubcf5\uc6d0"
+    "note": "대본 파일은 기록 충돌로 유실(2026-12-07). 제목·줄거리는 YouTube 설명에서 복원",
+    "views": 24,
+    "viewsAge": 2
   },
   {
     "date": "2026-12-07",
@@ -55,7 +57,7 @@
     "item": "Detective Dot, a pink block detective girl with a nose for crumbs",
     "file": "stories/2026-12-07/x.json",
     "videoId": "2vqZFc_fEfQ",
-    "views": 589,
+    "views": 1353,
     "viewsAge": 1
   },
   {
@@ -67,7 +69,9 @@
     "customer": "Kenji, a kid whose big cousin Derek has grabbed the first slice of cake at every family party for six years, and who wants Grandma to finally get the first slice at her 80th birthday",
     "item": "a giant pink block cake that tastes perfect to the right person and like pickles and socks to anyone who grabs it",
     "file": "stories/2026-12-07/b.json",
-    "videoId": "xgy-2d_5TgU"
+    "videoId": "xgy-2d_5TgU",
+    "views": 0,
+    "viewsAge": 1
   },
   {
     "date": "2026-12-07",
@@ -91,7 +95,9 @@
     "customer": "Mila, a kid whose dad has missed every school play because his strict boss Mr. Grint never lets him leave his delivery route early",
     "item": "a glowing orange block key: open any door with it and you step out right next to whoever you're thinking of",
     "file": "stories/2026-12-07/c.json",
-    "videoId": "p_UI1wY2h84"
+    "videoId": "p_UI1wY2h84",
+    "views": 0,
+    "viewsAge": 1
   },
   {
     "date": "2026-12-07",
@@ -103,6 +109,41 @@
     "item": "a golden block trophy that only shines for whoever truly made something",
     "file": "stories/2026-12-07/long.json",
     "from": "stories/2026-12-05/a.json",
-    "videoId": "a1QZiCW4Qzw"
+    "videoId": "a1QZiCW4Qzw",
+    "views": 0,
+    "viewsAge": 1
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "a",
+    "length": "short",
+    "title": "He Lied To Win Class President. Then He Wore The Crown!",
+    "type": "comedy",
+    "customer": "Maya, a quiet kid who loses the class president vote every year to Trent, who makes huge promises and never keeps them",
+    "item": "a golden block crown: whatever you promise while wearing it comes true",
+    "file": "stories/2026-12-08/a.json",
+    "videoId": "uymUeSByBOs"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "b",
+    "length": "short",
+    "title": "Nobody Played With The New Girl. Then Came The Snowman!",
+    "type": "heartwarming",
+    "customer": "Ava, a new kid in town with no friends, because show-off Chester tells everyone she's weird",
+    "item": "a giant mint-green block snowman, taller than the shop door, that nobody can knock over",
+    "file": "stories/2026-12-08/b.json",
+    "videoId": "GDT7Kik92R0"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "c",
+    "length": "short",
+    "title": "He Cheated Every Kid. Then The Coin Rolled Home!",
+    "type": "lesson",
+    "customer": "Leo, a kid who shoveled grumpy Mr. Grubb's whole driveway for ten promised coins and got paid only one, just like every other kid on the block",
+    "item": "a sky-blue block coin: spend it or lose it, and it rolls home to you with everything you're owed",
+    "file": "stories/2026-12-08/c.json",
+    "videoId": "40-7-hd6cWk"
   }
 ]

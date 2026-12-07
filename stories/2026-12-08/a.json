@@ -1,0 +1,583 @@
+{
+  "title": "He Lied To Win Class President. Then He Wore The Crown!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "maya": {
+      "name": "Maya",
+      "skin": "#8d5524",
+      "shirt": "#9c36b5",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "bob",
+      "age": "kid",
+      "voice": "Leda"
+    },
+    "trent": {
+      "name": "Trent",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#d4a017",
+      "hairStyle": "spiky",
+      "age": "kid",
+      "voice": "Fenrir"
+    },
+    "sam": {
+      "name": "Sam",
+      "skin": "#c68642",
+      "shirt": "#4dabf7",
+      "pants": "#2b2b2b",
+      "hair": "#2a1a0e",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "teacher": {
+      "name": "Ms. Park",
+      "skin": "#f0c8a0",
+      "shirt": "#e64980",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Kore"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every year, Trent won class president with promises he never kept.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "maya",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad"
+        },
+        {
+          "id": "sam",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true
+        }
+      ]
+    },
+    {
+      "say": "\"No homework! Pizza every day!\" Nothing ever happened.",
+      "set": "school",
+      "cam": "close:trent",
+      "speaker": "trent",
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "So Maya ran to Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "maya",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.6,
+            0.4
+          ],
+          "pose": "run",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "\"I want to win without lying,\" Maya said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": -20
+        },
+        {
+          "id": "maya",
+          "at": [
+            -0.6,
+            0.4
+          ],
+          "face": 160,
+          "talk": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a golden crown. \"Promise anything, and it comes true.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "speaker": "bix",
+      "props": [
+        {
+          "item": "crown",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "maya",
+          "at": [
+            -0.6,
+            0.4
+          ],
+          "face": 160,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Next day, Maya promised cookies for everyone. Pop! Cookies on every desk.",
+      "set": "school",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -4.5,
+            0.4
+          ],
+          "appear": true
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "appear": true
+        },
+        {
+          "item": "cookie",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "appear": true
+        },
+        {
+          "item": "cookie",
+          "at": [
+            4.5,
+            0.4
+          ],
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "wear": "crown",
+          "wearColor": "#ffd43b"
+        },
+        {
+          "id": "sam",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "eat",
+          "hold": "cookie"
+        },
+        {
+          "id": "trent",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "angry"
+        }
+      ]
+    },
+    {
+      "say": "Trent snatched the crown. \"My turn!\"",
+      "set": "school",
+      "cam": "mid",
+      "music": "tense",
+      "sfx": "whoosh",
+      "speaker": "trent",
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0.8,
+            2
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "wear": "crown",
+          "wearColor": "#ffd43b",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            -0.8,
+            2
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"I promise to do everyone's homework. All year!\" he bragged.",
+      "set": "school",
+      "cam": "face:trent",
+      "speaker": "trent",
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0.8,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "wear": "crown",
+          "wearColor": "#ffd43b",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "The crown glowed. A mountain of homework landed in his arms.",
+      "set": "school",
+      "cam": "close:trent",
+      "punch": true,
+      "sfx": "fail",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            0.2,
+            2.6
+          ],
+          "appear": true
+        },
+        {
+          "item": "note",
+          "at": [
+            1.4,
+            2.6
+          ],
+          "appear": true
+        },
+        {
+          "item": "note",
+          "at": [
+            0.8,
+            3.1
+          ],
+          "appear": true
+        },
+        {
+          "item": "note",
+          "at": [
+            1.6,
+            1.9
+          ],
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0.8,
+            2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "wear": "crown",
+          "wearColor": "#ffd43b",
+          "hold": "note"
+        }
+      ]
+    },
+    {
+      "say": "Ms. Park counted the votes. Maya won by a landslide.",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "teacher",
+          "at": [
+            4.5,
+            -2
+          ],
+          "face": -40,
+          "hold": "note",
+          "mood": "happy"
+        },
+        {
+          "id": "maya",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "label": 1,
+          "labelTo": 29
+        },
+        {
+          "id": "sam",
+          "at": [
+            -2,
+            2.2
+          ],
+          "face": 40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the crown vanished. Trent jumped up. \"I'm free!\"",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "speaker": "trent",
+      "props": [
+        {
+          "item": "crown",
+          "at": [
+            2,
+            1
+          ],
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0,
+            1
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "But the homework didn't vanish. Neither did his promise.",
+      "set": "room",
+      "cam": "close:trent",
+      "time": "night",
+      "punch": true,
+      "music": "tense",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -0.6,
+            1.6
+          ]
+        },
+        {
+          "item": "note",
+          "at": [
+            0.6,
+            1.6
+          ]
+        },
+        {
+          "item": "note",
+          "at": [
+            0,
+            2.1
+          ]
+        },
+        {
+          "item": "note",
+          "at": [
+            -1,
+            0.8
+          ]
+        },
+        {
+          "item": "note",
+          "at": [
+            1,
+            0.8
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            0,
+            1
+          ],
+          "face": 0,
+          "pose": "cry",
+          "hold": "note"
+        }
+      ]
+    },
+    {
+      "say": "\"I build crowns,\" Bix said. \"Promises are on you.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "happy",
+      "speaker": "bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true,
+          "pose": "laugh"
+        },
+        {
+          "id": "maya",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 150,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Trent still visits Bix's Block Shop. For pencils. Lots of pencils.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy"
+        },
+        {
+          "id": "trent",
+          "at": [
+            2.5,
+            0.4
+          ],
+          "to": [
+            0.8,
+            0.4
+          ],
+          "pose": "walk",
+          "face": -90,
+          "hold": "note",
+          "mood": "sad"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He promised NO homework forever\nWait for midnight..."
+}

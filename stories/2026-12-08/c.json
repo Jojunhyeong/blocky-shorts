@@ -1,0 +1,546 @@
+{
+  "title": "He Cheated Every Kid. Then The Coin Rolled Home!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "leo": {
+      "name": "Leo",
+      "skin": "#8d5524",
+      "shirt": "#f08c00",
+      "pants": "#495057",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "grubb": {
+      "name": "Mr. Grubb",
+      "skin": "#f1c27d",
+      "shirt": "#5c5f66",
+      "pants": "#3b2f2f",
+      "hair": "#868e96",
+      "hairStyle": "short",
+      "voice": "Algenib",
+      "age": "adult"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "skin": "#c68642",
+      "shirt": "#e64980",
+      "pants": "#1864ab",
+      "hair": "#3b2414",
+      "hairStyle": "long",
+      "voice": "Leda",
+      "age": "kid"
+    }
+  },
+  "shots": [
+    {
+      "say": "Mr. Grubb promised Leo ten coins to shovel snow. He paid one.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 60,
+          "pose": "sad",
+          "hold": "coin",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.5,
+            -0.5
+          ],
+          "face": -60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"Deal's a deal, kid. Scram!\" Mr. Grubb laughed.",
+      "set": "street",
+      "cam": "close:grubb",
+      "time": "day",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 60,
+          "pose": "sad",
+          "hold": "coin",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.5,
+            -0.5
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "So Leo visited Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "leo",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "pose": "walk",
+          "face": 90,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"He cheats every kid on the block,\" Leo said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "leo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "angry",
+          "talk": true,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a sky-blue block coin.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "coin",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "cheer"
+        },
+        {
+          "id": "leo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"Spend it, and it rolls home. With everything you're owed.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "hold": "coin",
+          "holdColor": "#74c0fc",
+          "talk": true
+        },
+        {
+          "id": "leo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Then Grubb snatched the glowing coin. \"Magic money? Mine!\"",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 60,
+          "pose": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            0.8,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "coin",
+          "holdColor": "#74c0fc",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "But the coin leaped from his hand and rolled home to Leo.",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 60,
+          "pose": "cheer",
+          "hold": "coin",
+          "holdColor": "#74c0fc",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Nine more coins burst from Grubb's pockets and chased after it!",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "sfx": "fail",
+      "punch": true,
+      "props": [
+        {
+          "item": "coin",
+          "at": [
+            -0.6,
+            0.6
+          ],
+          "spin": true
+        },
+        {
+          "item": "coin",
+          "at": [
+            -0.2,
+            0.9
+          ],
+          "spin": true
+        },
+        {
+          "item": "coin",
+          "at": [
+            0.2,
+            0.5
+          ],
+          "spin": true
+        },
+        {
+          "item": "coin",
+          "at": [
+            0.6,
+            0.8
+          ],
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1.8,
+            0
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "coin",
+          "holdColor": "#74c0fc",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.4,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Grubb dove for them and landed flat in the snow.",
+      "set": "street",
+      "cam": "close:grubb",
+      "weather": "snow",
+      "sfx": "thud",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.4,
+            -0.2
+          ],
+          "to": [
+            0.4,
+            0.6
+          ],
+          "face": -90,
+          "pose": "fall"
+        }
+      ]
+    },
+    {
+      "say": "By evening, every kid Grubb cheated got paid back too.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "coin",
+          "at": [
+            -0.3,
+            0.8
+          ]
+        },
+        {
+          "item": "coin",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "item": "coin",
+          "at": [
+            0.3,
+            0.8
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 40,
+          "pose": "cheer",
+          "hold": "coin",
+          "holdColor": "#74c0fc",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -40,
+          "pose": "cheer",
+          "hold": "coin"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the blue coin vanished. One last coin rolled in.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "coin",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Bix grinned. \"Grubb borrowed this from me in 1987.\"",
+      "set": "shop",
+      "cam": "face:bix",
+      "time": "night",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "coin",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Now Mr. Grubb pays in full. Bix's Block Shop made sure.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "leo",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "face": 30,
+          "pose": "laugh",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -30,
+          "pose": "sad",
+          "hold": "coin"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He paid Leo 1 coin, not 10\nWatch where the coin rolls..."
+}

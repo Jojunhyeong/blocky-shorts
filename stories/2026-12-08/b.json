@@ -1,0 +1,692 @@
+{
+  "title": "Nobody Played With The New Girl. Then Came The Snowman!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "ava": {
+      "name": "Ava",
+      "skin": "#8d5a3b",
+      "shirt": "#be4bdb",
+      "pants": "#343a40",
+      "hair": "#1a120d",
+      "hairStyle": "long",
+      "age": "kid",
+      "voice": "Leda"
+    },
+    "chester": {
+      "name": "Chester",
+      "skin": "#f3d2b3",
+      "shirt": "#2f9e44",
+      "pants": "#495057",
+      "hair": "#e8a33d",
+      "hairStyle": "spiky",
+      "age": "kid",
+      "voice": "Fenrir"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "skin": "#d9a27a",
+      "shirt": "#fd7e14",
+      "pants": "#1864ab",
+      "hair": "#3b2414",
+      "hairStyle": "bun",
+      "age": "kid",
+      "voice": "Zephyr"
+    },
+    "omar": {
+      "name": "Omar",
+      "skin": "#a8714c",
+      "shirt": "#4dabf7",
+      "pants": "#5c3d2e",
+      "hair": "#120c08",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Achird"
+    }
+  },
+  "shots": [
+    {
+      "say": "Ava's giant snowman had to vanish at midnight.",
+      "set": "park",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7"
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -0.8,
+            1.6
+          ],
+          "face": 40,
+          "pose": "idle",
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, everything lasts one day.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 160,
+          "pose": "idle",
+          "mood": "normal",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Ava was new. Chester called her weird.",
+      "set": "shop",
+      "cam": "close:ava",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "sad"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "sad",
+          "mood": "sad",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"I need the biggest snowman ever,\" Ava said. \"Then everyone will come.\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "normal"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 150,
+          "pose": "point",
+          "mood": "normal",
+          "talk": true,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a mint-green snowman taller than the door.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            2.6,
+            1.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7",
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1,
+            0.5
+          ],
+          "face": 60,
+          "pose": "shock",
+          "mood": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "By lunch, every kid in town came.",
+      "set": "park",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7"
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.2,
+            1.8
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -2.8,
+            2.6
+          ],
+          "face": 40,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "omar",
+          "at": [
+            0,
+            3
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Then Chester stomped in. \"Watch me knock it over!\"",
+      "set": "park",
+      "cam": "close:chester",
+      "time": "day",
+      "weather": "snow",
+      "music": "tense",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7"
+        }
+      ],
+      "actors": [
+        {
+          "id": "chester",
+          "at": [
+            -3,
+            2
+          ],
+          "to": [
+            0,
+            1.8
+          ],
+          "face": 90,
+          "pose": "angry",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "shock",
+          "mood": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "He shoved it. The snowman didn't move. Chester did.",
+      "set": "park",
+      "cam": "mid",
+      "time": "day",
+      "weather": "snow",
+      "sfx": "thud",
+      "punch": true,
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7"
+        }
+      ],
+      "actors": [
+        {
+          "id": "chester",
+          "at": [
+            0.4,
+            1.8
+          ],
+          "face": 90,
+          "pose": "fall",
+          "mood": "shock"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -2.4,
+            2.4
+          ],
+          "face": 40,
+          "pose": "laugh",
+          "mood": "happy"
+        },
+        {
+          "id": "omar",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 30,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Everyone laughed. Ava helped him up anyway.",
+      "set": "park",
+      "cam": "close:ava",
+      "time": "day",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -0.8,
+            1.8
+          ],
+          "face": 60,
+          "pose": "hug",
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "chester",
+          "at": [
+            0.6,
+            1.8
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At sunset, Ava's heart sank. They came for the snowman.",
+      "set": "park",
+      "cam": "face:ava",
+      "time": "evening",
+      "weather": "snow",
+      "music": "sad",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7"
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -0.6,
+            2
+          ],
+          "face": 15,
+          "pose": "sad",
+          "mood": "sad",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -3.5,
+            3
+          ],
+          "to": [
+            -6,
+            3
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, it sparkled away. The park went quiet.",
+      "set": "park",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "size": 3.5,
+          "color": "#96f2d7",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 40,
+          "pose": "cry",
+          "mood": "cry",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Rosa and Omar knocked. \"Build one with us?\"",
+      "set": "street",
+      "cam": "mid",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.2,
+            -0.5
+          ],
+          "face": 60,
+          "pose": "shock",
+          "mood": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            0.6,
+            0
+          ],
+          "face": -60,
+          "pose": "wave",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "omar",
+          "at": [
+            1.8,
+            0.2
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "mittens"
+        }
+      ]
+    },
+    {
+      "say": "Their lumpy snowman didn't vanish. Bix hadn't built it.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0,
+            -1
+          ],
+          "size": 1.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.2
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            1.4,
+            -0.2
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "mood": "happy"
+        },
+        {
+          "id": "omar",
+          "at": [
+            2.6,
+            0.3
+          ],
+          "face": -30,
+          "pose": "cheer",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Then Chester walked up. \"Can I help?\" he mumbled.",
+      "set": "street",
+      "cam": "close:chester",
+      "time": "day",
+      "weather": "snow",
+      "punch": true,
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0,
+            -1
+          ],
+          "size": 1.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "chester",
+          "at": [
+            -4,
+            0.3
+          ],
+          "to": [
+            -2.6,
+            0.3
+          ],
+          "face": 90,
+          "pose": "walk",
+          "mood": "sad",
+          "talk": true
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "shock",
+          "mood": "shock",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"Only if you don't push,\" Ava said.",
+      "set": "street",
+      "cam": "face:ava",
+      "time": "day",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0,
+            -1
+          ],
+          "size": 1.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1,
+            -0.2
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "mood": "happy",
+          "talk": true,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "chester",
+          "at": [
+            -2.6,
+            0.3
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop hasn't built Ava a snowman since. Didn't need to.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Her snowman drew the whole town\nBut it vanishes at midnight..."
+}
