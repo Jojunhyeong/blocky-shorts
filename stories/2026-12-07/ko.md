@@ -57,3 +57,24 @@
 | 31 | "Which cousin?" Kenji asked. | "어느 사촌이요?" 켄지가 물었다. |
 | 32 | Grandma pointed at Derek. "His grandpa." | 할머니가 데릭을 가리켰다. "얘 할아버지." |
 | 33 | At Bix's Block Shop, first-slice stealing runs in Derek's family. | 빅스 블록 가게에서 첫 조각 훔치기는 데릭 가문의 내력이다. |
+
+## 쇼츠 a (1분 이내)
+### 미래의 나에게 전화해서 부정행위를 하려 했다. 큰 실수였다!
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | Ivy had one phone that could call the future. | 아이비에게는 미래에 전화를 걸 수 있는 휴대전화가 한 대 있었다. |
+| 2 | Bix's Block Shop builds anything. It all vanishes at midnight. | 빅스의 블록 가게는 무엇이든 만든다. 하지만 모든 것은 자정이 되면 사라진다. |
+| 3 | "Chad cheats at the spelling bee every year," Ivy said. | "채드는 매년 철자 대회에서 부정행위를 해." 아이비가 말했다. |
+| 4 | Bix built a sky-blue phone. "Call anyone. Even future you." | 빅스는 하늘색 휴대전화를 만들었다. "누구에게나 전화할 수 있어. 미래의 너에게도." |
+| 5 | That night, a voice whispered: watch out for Chad at lunch. | 그날 밤, 목소리가 속삭였다. "점심시간에 채드를 조심해." |
+| 6 | At lunch, Chad snatched it. "Future me, give me every answer!" | 점심시간에 채드가 휴대전화를 낚아챘다. "미래의 나야, 정답을 전부 알려 줘!" |
+| 7 | It was future Chad: you got caught. | 미래의 채드가 대답했다. "너는 들켰어." |
+| 8 | Chad turned. Ms. Reyes was right behind him. | 채드가 돌아섰다. 레예스 선생님이 바로 뒤에 서 있었다. |
+| 9 | "Chad, you're out of the spelling bee," she said. | "채드, 너는 철자 대회에서 실격이다." 선생님이 말했다. |
+| 10 | Ivy spelled every word herself. And she won. | 아이비는 모든 단어를 스스로 철자했다. 그리고 우승했다. |
+| 11 | At midnight, the blue phone vanished from her hands. | 자정이 되자 파란 휴대전화가 그녀의 손에서 사라졌다. |
+| 12 | Back at the shop, Bix hung up a matching phone. | 가게로 돌아온 빅스는 똑같이 생긴 휴대전화를 걸어 두었다. |
+| 13 | He'd answered every call himself. "Great voices, right?" | 그는 걸려 오는 전화를 모두 직접 받았다. "목소리가 정말 근사하지, 그렇지?" |
+| 14 | Then a third phone rang. "Bix? It's you. From tomorrow." | 그때 세 번째 전화가 울렸다. "빅스? 나야. 내일에서 온 너." |
+| 15 | And that's why Bix never calls the future anymore. | 그래서 빅스는 그 뒤로 미래에 더 이상 전화를 걸지 않는다. |

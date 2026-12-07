@@ -1,0 +1,471 @@
+{
+  "title": "He Called His Future Self To Cheat. Big Mistake!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "ivy": {
+      "name": "Ivy",
+      "skin": "#8d5524",
+      "shirt": "#ae3ec9",
+      "pants": "#364fc7",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "chad": {
+      "name": "Chad",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#e0a030",
+      "hairStyle": "spiky",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "reyes": {
+      "name": "Ms. Reyes",
+      "skin": "#c68642",
+      "shirt": "#2b8a3e",
+      "pants": "#343a40",
+      "hair": "#3b2314",
+      "hairStyle": "bun",
+      "voice": "Kore",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Ivy had one phone that could call the future.",
+      "set": "shop",
+      "cam": "close:ivy",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "ivy",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": 0,
+          "mood": "happy",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop builds anything. It all vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "ivy",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -20,
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "\"Chad cheats at the spelling bee every year,\" Ivy said.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "mood": "normal"
+        },
+        {
+          "id": "ivy",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -30,
+          "pose": "angry",
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a sky-blue phone. \"Call anyone. Even future you.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "ivy",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -30,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "That night, a voice whispered: watch out for Chad at lunch.",
+      "set": "room",
+      "cam": "close:ivy",
+      "time": "night",
+      "actors": [
+        {
+          "id": "ivy",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "At lunch, Chad snatched it. \"Future me, give me every answer!\"",
+      "set": "school",
+      "cam": "wide",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "chad",
+          "at": [
+            -1,
+            2
+          ],
+          "to": [
+            1.5,
+            2
+          ],
+          "pose": "run",
+          "mood": "happy",
+          "hold": "phone",
+          "holdColor": "#74c0fc",
+          "talk": true
+        },
+        {
+          "id": "ivy",
+          "at": [
+            -3.5,
+            2
+          ],
+          "face": 90,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "It was future Chad: you got caught.",
+      "set": "school",
+      "cam": "face:chad",
+      "actors": [
+        {
+          "id": "chad",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "mood": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "Chad turned. Ms. Reyes was right behind him.",
+      "set": "school",
+      "cam": "mid",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "chad",
+          "at": [
+            0,
+            2
+          ],
+          "face": 90,
+          "pose": "shock",
+          "mood": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "reyes",
+          "at": [
+            1.8,
+            2
+          ],
+          "face": -90,
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "\"Chad, you're out of the spelling bee,\" she said.",
+      "set": "school",
+      "cam": "close:reyes",
+      "actors": [
+        {
+          "id": "reyes",
+          "at": [
+            1.8,
+            2
+          ],
+          "face": -40,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "chad",
+          "at": [
+            0,
+            2
+          ],
+          "face": 60,
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Ivy spelled every word herself. And she won.",
+      "set": "school",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "ivy",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "chad",
+          "at": [
+            -4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad"
+        },
+        {
+          "id": "reyes",
+          "at": [
+            4.5,
+            -2
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the blue phone vanished from her hands.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            0.6,
+            1
+          ],
+          "y": 1.2,
+          "color": "#74c0fc",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "ivy",
+          "at": [
+            0,
+            1
+          ],
+          "face": 30,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Back at the shop, Bix hung up a matching phone.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "punch": true,
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "He'd answered every call himself. \"Great voices, right?\"",
+      "set": "shop",
+      "cam": "face:bix",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy",
+          "hold": "phone",
+          "holdColor": "#74c0fc",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Then a third phone rang. \"Bix? It's you. From tomorrow.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "ding",
+      "punch": true,
+      "speaker": "bix",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "pose": "shock",
+          "mood": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "And that's why Bix never calls the future anymore.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "shock"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Her phone could call the FUTURE\nWait for the last call..."
+}
