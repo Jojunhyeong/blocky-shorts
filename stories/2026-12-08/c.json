@@ -1,5 +1,5 @@
 {
-  "title": "He Cheated Every Kid. Then The Coin Rolled Home!",
+  "title": "He Was Mean Behind Her Back. Then The Parrot Talked!",
   "cast": {
     "bix": {
       "name": "Bix",
@@ -10,106 +10,95 @@
       "hairStyle": "short",
       "hoodie": true
     },
-    "leo": {
-      "name": "Leo",
-      "skin": "#8d5524",
-      "shirt": "#f08c00",
-      "pants": "#495057",
-      "hair": "#1a1110",
+    "ava": {
+      "name": "Ava",
+      "skin": "#c68a5e",
+      "shirt": "#9775fa",
+      "pants": "#364fc7",
+      "hair": "#1a120c",
       "hairStyle": "curly",
-      "voice": "Achird",
+      "voice": "Leda",
       "age": "kid"
     },
-    "grubb": {
-      "name": "Mr. Grubb",
-      "skin": "#f1c27d",
-      "shirt": "#5c5f66",
-      "pants": "#3b2f2f",
-      "hair": "#868e96",
-      "hairStyle": "short",
-      "voice": "Algenib",
+    "parrot": {
+      "name": "Block Parrot",
+      "kind": "bird",
+      "skin": "#94d82d",
+      "shirt": "#74c0fc",
+      "pants": "#f783ac"
+    },
+    "tanner": {
+      "name": "Tanner",
+      "skin": "#f1c7a3",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#e0b050",
+      "hairStyle": "spiky",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "mspark": {
+      "name": "Ms. Park",
+      "skin": "#f0d2b0",
+      "shirt": "#2f9e44",
+      "pants": "#343a40",
+      "hair": "#111111",
+      "hairStyle": "bun",
+      "voice": "Kore",
       "age": "adult"
     },
-    "rosa": {
-      "name": "Rosa",
-      "skin": "#c68642",
-      "shirt": "#e64980",
-      "pants": "#1864ab",
-      "hair": "#3b2414",
-      "hairStyle": "long",
-      "voice": "Leda",
+    "june": {
+      "name": "June",
+      "skin": "#8d5a3b",
+      "shirt": "#ffd43b",
+      "pants": "#c2255c",
+      "hair": "#2b1a10",
+      "hairStyle": "bob",
+      "voice": "Zephyr",
       "age": "kid"
     }
   },
   "shots": [
     {
-      "say": "Mr. Grubb promised Leo ten coins to shovel snow. He paid one.",
-      "set": "street",
-      "cam": "wide",
-      "time": "day",
-      "weather": "snow",
-      "music": "tense",
+      "say": "Ava's parrot repeated every word. In the exact voice.",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
       "actors": [
         {
-          "id": "leo",
+          "id": "ava",
           "at": [
             -1.5,
-            0
+            -0.6
           ],
-          "face": 60,
-          "pose": "sad",
-          "hold": "coin",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "face": 0,
+          "sit": true,
+          "mood": "happy"
         },
         {
-          "id": "grubb",
+          "id": "parrot",
+          "at": [
+            -0.4,
+            0.4
+          ],
+          "face": -30
+        },
+        {
+          "id": "tanner",
           "at": [
             1.5,
-            -0.5
+            -0.6
           ],
-          "face": -60,
-          "pose": "laugh"
+          "face": 0,
+          "sit": true,
+          "pose": "shock"
         }
       ]
     },
     {
-      "say": "\"Deal's a deal, kid. Scram!\" Mr. Grubb laughed.",
-      "set": "street",
-      "cam": "close:grubb",
-      "time": "day",
-      "weather": "snow",
-      "actors": [
-        {
-          "id": "leo",
-          "at": [
-            -1.5,
-            0
-          ],
-          "face": 60,
-          "pose": "sad",
-          "hold": "coin",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "grubb",
-          "at": [
-            1.5,
-            -0.5
-          ],
-          "face": -60,
-          "pose": "point",
-          "mood": "angry",
-          "talk": true
-        }
-      ]
-    },
-    {
-      "say": "So Leo visited Bix's Block Shop, where everything vanishes at midnight.",
+      "say": "Bix's Block Shop builds anything. It vanishes at midnight.",
       "set": "shop",
       "cam": "wide",
-      "music": "happy",
       "actors": [
         {
           "id": "bix",
@@ -122,26 +111,51 @@
           "mood": "happy"
         },
         {
-          "id": "leo",
+          "id": "ava",
           "at": [
-            -1.2,
-            0.4
+            -1,
+            0.3
           ],
           "to": [
-            0,
-            0.4
+            0.6,
+            0.3
           ],
           "pose": "walk",
-          "face": 90,
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "face": 90
         }
       ]
     },
     {
-      "say": "\"He cheats every kid on the block,\" Leo said.",
-      "set": "shop",
+      "say": "Tanner was sweet to teachers, mean to Ava. Every day.",
+      "set": "school",
       "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "tanner",
+          "at": [
+            0.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "laugh"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            1.5
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"Nobody believes me,\" Ava said.",
+      "set": "shop",
+      "cam": "face:ava",
+      "music": "sad",
       "actors": [
         {
           "id": "bix",
@@ -150,68 +164,26 @@
             -2.3
           ],
           "face": 0,
-          "mood": "normal"
+          "mood": "sad"
         },
         {
-          "id": "leo",
+          "id": "ava",
           "at": [
-            0,
-            0.4
+            0.4,
+            0.3
           ],
-          "face": 0,
-          "pose": "angry",
-          "talk": true,
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "face": -20,
+          "pose": "sad",
+          "talk": true
         }
       ]
     },
     {
-      "say": "Bix built a sky-blue block coin.",
+      "say": "Bix built a lime and pink block parrot that copies everything.",
       "set": "shop",
       "cam": "mid",
       "music": "magic",
       "sfx": "sparkle",
-      "props": [
-        {
-          "item": "coin",
-          "at": [
-            0,
-            -1.2
-          ],
-          "y": 1.25,
-          "color": "#74c0fc",
-          "spin": true,
-          "appear": true
-        }
-      ],
-      "actors": [
-        {
-          "id": "bix",
-          "at": [
-            0,
-            -2.3
-          ],
-          "face": 0,
-          "pose": "cheer"
-        },
-        {
-          "id": "leo",
-          "at": [
-            0,
-            0.4
-          ],
-          "face": 0,
-          "pose": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        }
-      ]
-    },
-    {
-      "say": "\"Spend it, and it rolls home. With everything you're owed.\"",
-      "set": "shop",
-      "cam": "close:bix",
       "actors": [
         {
           "id": "bix",
@@ -221,319 +193,392 @@
           ],
           "face": 0,
           "pose": "point",
-          "mood": "happy",
-          "hold": "coin",
-          "holdColor": "#74c0fc",
-          "talk": true
-        },
-        {
-          "id": "leo",
-          "at": [
-            0,
-            0.4
-          ],
-          "face": 0,
-          "mood": "happy",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        }
-      ]
-    },
-    {
-      "say": "Then Grubb snatched the glowing coin. \"Magic money? Mine!\"",
-      "set": "street",
-      "cam": "wide",
-      "weather": "snow",
-      "music": "tense",
-      "actors": [
-        {
-          "id": "leo",
-          "at": [
-            -1,
-            0
-          ],
-          "face": 60,
-          "pose": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "grubb",
-          "at": [
-            0.8,
-            -0.2
-          ],
-          "face": -60,
-          "pose": "laugh",
-          "hold": "coin",
-          "holdColor": "#74c0fc",
-          "talk": true
-        }
-      ]
-    },
-    {
-      "say": "But the coin leaped from his hand and rolled home to Leo.",
-      "set": "street",
-      "cam": "mid",
-      "weather": "snow",
-      "sfx": "whoosh",
-      "actors": [
-        {
-          "id": "leo",
-          "at": [
-            -1.5,
-            0
-          ],
-          "face": 60,
-          "pose": "cheer",
-          "hold": "coin",
-          "holdColor": "#74c0fc",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "grubb",
-          "at": [
-            1.2,
-            -0.2
-          ],
-          "face": -60,
-          "pose": "shock"
-        }
-      ]
-    },
-    {
-      "say": "Nine more coins burst from Grubb's pockets and chased after it!",
-      "set": "street",
-      "cam": "wide",
-      "weather": "snow",
-      "sfx": "fail",
-      "punch": true,
-      "props": [
-        {
-          "item": "coin",
-          "at": [
-            -0.6,
-            0.6
-          ],
-          "spin": true
-        },
-        {
-          "item": "coin",
-          "at": [
-            -0.2,
-            0.9
-          ],
-          "spin": true
-        },
-        {
-          "item": "coin",
-          "at": [
-            0.2,
-            0.5
-          ],
-          "spin": true
-        },
-        {
-          "item": "coin",
-          "at": [
-            0.6,
-            0.8
-          ],
-          "spin": true
-        }
-      ],
-      "actors": [
-        {
-          "id": "leo",
-          "at": [
-            -1.8,
-            0
-          ],
-          "face": 60,
-          "pose": "laugh",
-          "hold": "coin",
-          "holdColor": "#74c0fc",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "grubb",
-          "at": [
-            1.4,
-            -0.2
-          ],
-          "face": -60,
-          "pose": "shock"
-        }
-      ]
-    },
-    {
-      "say": "Grubb dove for them and landed flat in the snow.",
-      "set": "street",
-      "cam": "close:grubb",
-      "weather": "snow",
-      "sfx": "thud",
-      "music": "happy",
-      "actors": [
-        {
-          "id": "grubb",
-          "at": [
-            1.4,
-            -0.2
-          ],
-          "to": [
-            0.4,
-            0.6
-          ],
-          "face": -90,
-          "pose": "fall"
-        }
-      ]
-    },
-    {
-      "say": "By evening, every kid Grubb cheated got paid back too.",
-      "set": "street",
-      "cam": "mid",
-      "time": "evening",
-      "weather": "snow",
-      "props": [
-        {
-          "item": "coin",
-          "at": [
-            -0.3,
-            0.8
-          ]
-        },
-        {
-          "item": "coin",
-          "at": [
-            0,
-            1
-          ]
-        },
-        {
-          "item": "coin",
-          "at": [
-            0.3,
-            0.8
-          ]
-        }
-      ],
-      "actors": [
-        {
-          "id": "leo",
-          "at": [
-            -1.2,
-            0
-          ],
-          "face": 40,
-          "pose": "cheer",
-          "hold": "coin",
-          "holdColor": "#74c0fc",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "rosa",
-          "at": [
-            1.2,
-            0
-          ],
-          "face": -40,
-          "pose": "cheer",
-          "hold": "coin"
-        }
-      ]
-    },
-    {
-      "say": "At midnight, the blue coin vanished. One last coin rolled in.",
-      "set": "shop",
-      "cam": "wide",
-      "time": "night",
-      "music": "magic",
-      "sfx": "vanish",
-      "props": [
-        {
-          "item": "coin",
-          "at": [
-            0.8,
-            0.4
-          ],
-          "spin": true,
-          "appear": true
-        }
-      ],
-      "actors": [
-        {
-          "id": "bix",
-          "at": [
-            0,
-            -2.3
-          ],
-          "face": 0,
-          "pose": "shock"
-        }
-      ]
-    },
-    {
-      "say": "Bix grinned. \"Grubb borrowed this from me in 1987.\"",
-      "set": "shop",
-      "cam": "face:bix",
-      "time": "night",
-      "sfx": "tada",
-      "punch": true,
-      "actors": [
-        {
-          "id": "bix",
-          "at": [
-            0,
-            -2.3
-          ],
-          "face": 0,
-          "pose": "laugh",
-          "hold": "coin",
-          "talk": true
-        }
-      ]
-    },
-    {
-      "say": "Now Mr. Grubb pays in full. Bix's Block Shop made sure.",
-      "set": "shop",
-      "cam": "mid",
-      "time": "night",
-      "music": "happy",
-      "actors": [
-        {
-          "id": "bix",
-          "at": [
-            0,
-            -2.3
-          ],
-          "face": 0,
-          "pose": "wave",
           "mood": "happy"
         },
         {
-          "id": "leo",
+          "id": "ava",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 50,
+          "pose": "shock"
+        },
+        {
+          "id": "parrot",
+          "at": [
+            1,
+            0.5
+          ],
+          "face": -60,
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "At school, it copied every sneeze and squeaky chair.",
+      "set": "school",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "ava",
           "at": [
             -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "laugh"
+        },
+        {
+          "id": "parrot",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 0
+        },
+        {
+          "id": "june",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "laugh"
+        },
+        {
+          "id": "mspark",
+          "at": [
+            5,
+            -2
+          ],
+          "face": -30,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Teacher's gone,\" Tanner sneered. \"Nobody will ever sit with you, weirdo.\"",
+      "set": "school",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad"
+        },
+        {
+          "id": "tanner",
+          "at": [
+            0.2,
+            0.8
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "parrot",
+          "at": [
+            -2.8,
+            0.4
+          ],
+          "face": 60
+        }
+      ]
+    },
+    {
+      "say": "Ava whispered, \"I just want one friend.\" The parrot listened.",
+      "set": "school",
+      "cam": "face:ava",
+      "music": "sad",
+      "speaker": "ava",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "cry",
+          "talk": true
+        },
+        {
+          "id": "parrot",
+          "at": [
+            -0.6,
+            0.2
+          ],
+          "face": -50
+        }
+      ]
+    },
+    {
+      "say": "Ms. Park walked in. The parrot squawked, \"Nobody will ever sit with you, weirdo!\"",
+      "set": "school",
+      "cam": "wide",
+      "music": "tense",
+      "punch": true,
+      "sfx": "fail",
+      "speaker": "tanner",
+      "actors": [
+        {
+          "id": "parrot",
+          "at": [
+            0,
+            1.2
+          ],
+          "face": 60
+        },
+        {
+          "id": "mspark",
+          "at": [
+            4,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "tanner",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "shock"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "june",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Then, in Ava's voice: \"I just want one friend.\"",
+      "set": "school",
+      "cam": "close:june",
+      "music": "sad",
+      "speaker": "ava",
+      "actors": [
+        {
+          "id": "june",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": -20,
+          "sit": true,
+          "mood": "sad"
+        },
+        {
+          "id": "parrot",
+          "at": [
+            3,
+            0.6
+          ],
+          "face": 30
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Tanner spent recess writing a long apology.",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "tanner",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "cry",
+          "hold": "note"
+        },
+        {
+          "id": "mspark",
+          "at": [
+            3.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the parrot burst into sparkles.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "wave",
+          "mood": "sad"
+        },
+        {
+          "id": "parrot",
+          "at": [
+            -2.3,
+            0.3
+          ],
+          "face": -60,
+          "pose": "vanish"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, quiet June sat right beside Ava.",
+      "set": "school",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "june",
+          "at": [
+            -4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "tanner",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"I heard your wish,\" June said. \"I made the same one.\"",
+      "set": "school",
+      "cam": "close:june",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "june",
+          "at": [
+            -4.5,
+            -0.6
+          ],
+          "face": 30,
+          "sit": true,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": -30,
+          "sit": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop parrots still can't keep a secret.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "ava",
+          "at": [
+            -1,
             0.4
           ],
           "face": 30,
-          "pose": "laugh",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "pose": "cheer"
         },
         {
-          "id": "grubb",
+          "id": "june",
           "at": [
-            1.5,
+            1,
             0.4
           ],
           "face": -30,
-          "pose": "sad",
-          "hold": "coin"
+          "pose": "wave",
+          "mood": "happy"
         }
       ]
     }
@@ -542,5 +587,5 @@
     "google": "en-US-Chirp3-HD-Puck",
     "rate": 1
   },
-  "top": "He paid Leo 1 coin, not 10\nWatch where the coin rolls..."
+  "top": "Her parrot repeats EVERYTHING\nEven what the bully says..."
 }

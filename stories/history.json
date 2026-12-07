@@ -31,7 +31,7 @@
     "item": "a golden block trophy that only shines for whoever truly made something",
     "file": "stories/2026-12-05/a.json",
     "videoId": "94rH1JAb4vI",
-    "views": 252,
+    "views": 280,
     "viewsAge": 3,
     "expanded": "2026-12-07"
   },
@@ -83,7 +83,7 @@
     "item": "a sky-blue block phone that can call anyone, even your future self",
     "file": "stories/2026-12-07/a.json",
     "videoId": "yVQBqm_u-z4",
-    "views": 0,
+    "views": 43,
     "viewsAge": 1
   },
   {
@@ -117,33 +117,33 @@
     "date": "2026-12-08",
     "slot": "a",
     "length": "short",
-    "title": "He Lied To Win Class President. Then He Wore The Crown!",
+    "title": "The Bully Stole His Magic Crown. Big Mistake!",
     "type": "comedy",
-    "customer": "Maya, a quiet kid who loses the class president vote every year to Trent, who makes huge promises and never keeps them",
-    "item": "a golden block crown: whatever you promise while wearing it comes true",
+    "customer": "Omar, a kid who is never picked for teams at recess because show-off team captain Blake always skips him",
+    "item": "a golden block crown that makes the king's orders come true, but it hates mean orders",
     "file": "stories/2026-12-08/a.json",
-    "videoId": "uymUeSByBOs"
+    "videoId": "GEr5oU56OxU"
   },
   {
     "date": "2026-12-08",
     "slot": "b",
     "length": "short",
-    "title": "Nobody Played With The New Girl. Then Came The Snowman!",
+    "title": "He Had No Christmas Tree. Then Bix Built A Magic One!",
     "type": "heartwarming",
-    "customer": "Ava, a new kid in town with no friends, because show-off Chester tells everyone she's weird",
-    "item": "a giant mint-green block snowman, taller than the shop door, that nobody can knock over",
+    "customer": "Leo, a kid whose mom works night shifts, so they have no Christmas tree this year, while show-off neighbor kid Trent mocks him",
+    "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
     "file": "stories/2026-12-08/b.json",
-    "videoId": "GDT7Kik92R0"
+    "videoId": "cjr18Ew4ows"
   },
   {
     "date": "2026-12-08",
     "slot": "c",
     "length": "short",
-    "title": "He Cheated Every Kid. Then The Coin Rolled Home!",
+    "title": "He Was Mean Behind Her Back. Then The Parrot Talked!",
     "type": "lesson",
-    "customer": "Leo, a kid who shoveled grumpy Mr. Grubb's whole driveway for ten promised coins and got paid only one, just like every other kid on the block",
-    "item": "a sky-blue block coin: spend it or lose it, and it rolls home to you with everything you're owed",
+    "customer": "Ava, a quiet kid whose classmate Tanner is sweet to the teacher but mean to her behind her back, and nobody believes her",
+    "item": "a lime-and-pink block parrot that repeats every word it hears, in the exact voice of whoever said it",
     "file": "stories/2026-12-08/c.json",
-    "videoId": "40-7-hd6cWk"
+    "videoId": "cfTyHt5x-6w"
   }
 ]

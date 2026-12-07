@@ -1,134 +1,134 @@
 {
   "date": "2026-12-08",
   "a": {
-    "title": "He Lied To Win Class President. Then He Wore The Crown!",
-    "description": "Every year Trent wins class president with promises he never keeps. Maya asks Bix for help, and Bix builds a crown that makes every promise come true. Then Trent grabs it...",
+    "title": "The Bully Stole His Magic Crown. Big Mistake!",
+    "description": "Omar was never picked at recess, so Bix built him a golden crown for one day. Then team captain Blake grabbed it, and the crown had other plans.",
     "tags": [
       "bix block shop",
-      "blocky animation",
-      "story for kids",
       "magic crown",
-      "class president",
-      "funny story",
-      "karma story",
-      "school story",
-      "animated short",
-      "kids cartoon"
+      "recess",
+      "bully gets payback",
+      "blocky animation",
+      "kids story",
+      "funny animation",
+      "one day magic",
+      "snow day",
+      "karma"
     ],
     "idea": {
       "type": "comedy",
-      "customer": "Maya, a quiet kid who loses the class president vote every year to Trent, who makes huge promises and never keeps them",
-      "item": "a golden block crown: whatever you promise while wearing it comes true",
+      "customer": "Omar, a kid who is never picked for teams at recess because show-off team captain Blake always skips him",
+      "item": "a golden block crown that makes the king's orders come true, but it hates mean orders",
       "twists": [
-        "Trent snatches the crown and brags 'I promise to do everyone's homework all year!' The crown makes it come true, and a pile of homework lands in his arms while Maya wins the vote",
-        "At midnight the crown vanishes and Trent cheers, but the homework stays. The crown only lasted one day, but his promise lasts all year"
+        "Blake snatches the crown and orders everyone to bow to him, but the crown bows instead and flips Blake flat on his back in the snow",
+        "The crown only ever blocked mean orders. Omar's kind orders worked because the kids actually liked them, so the next day they still want Omar to pick teams"
       ]
     },
     "length": "short",
-    "hook": "He promised NO homework forever\nWait for midnight...",
-    "question": "What would YOU promise if you wore the crown?",
-    "seconds": 61.17999999999999,
-    "videoId": "uymUeSByBOs"
+    "hook": "He got one day as KING\nWatch what the bully did...",
+    "question": "Would YOU let Blake on your team?",
+    "seconds": 65.25999999999999,
+    "videoId": "GEr5oU56OxU"
   },
   "usage": {
-    "input": 37810,
-    "output": 35960,
+    "input": 38085,
+    "output": 36021,
     "calls": [
       {
         "model": "claude-opus-5-5",
         "input": 8059,
-        "output": 7530
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 11839,
-        "output": 4067
+        "output": 7272
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 470,
-        "output": 1049
+        "input": 480,
+        "output": 1135
       },
       {
         "model": "claude-opus-5-5",
-        "input": 8170,
-        "output": 10909
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 492,
-        "output": 1707
+        "input": 8172,
+        "output": 9008
       },
       {
         "model": "claude-opus-5-5",
-        "input": 8298,
-        "output": 9590
+        "input": 12086,
+        "output": 4018
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 482,
-        "output": 1108
+        "input": 483,
+        "output": 1119
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 8318,
+        "output": 11055
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 487,
+        "output": 2414
       }
     ]
   },
   "b": {
-    "title": "Nobody Played With The New Girl. Then Came The Snowman!",
-    "description": "Ava is new in town, and Chester tells everyone she's weird. So she asks Bix for the biggest snowman ever... but everything Bix builds vanishes at midnight.",
+    "title": "He Had No Christmas Tree. Then Bix Built A Magic One!",
+    "description": "Leo's mom works every night, and their apartment has no Christmas tree. Bix builds him a block tree that grows a gift for every kind deed, but at midnight it all disappears...",
     "tags": [
       "bix block shop",
-      "blocky animation",
-      "snowman",
-      "new kid",
-      "friendship",
-      "winter story",
+      "christmas story",
+      "magic tree",
+      "animated story",
       "kids story",
-      "animated short",
-      "magic shop",
-      "december"
+      "heartwarming",
+      "midnight magic",
+      "blocky animation",
+      "neighbor story",
+      "short story"
     ],
     "idea": {
       "type": "heartwarming",
-      "customer": "Ava, a new kid in town with no friends, because show-off Chester tells everyone she's weird",
-      "item": "a giant mint-green block snowman, taller than the shop door, that nobody can knock over",
+      "customer": "Leo, a kid whose mom works night shifts, so they have no Christmas tree this year, while show-off neighbor kid Trent mocks him",
+      "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
       "twists": [
-        "After the block snowman vanishes at midnight, the kids come back the next morning to build a real one WITH Ava, and that lumpy little snowman doesn't vanish, because Bix didn't build it",
-        "Chester, the boy Ava helped up after he fell, shows up and mumbles 'Can I help?'. Ava says yes, only if he doesn't push"
+        "At midnight the tree and all its gifts vanish, but Mom walks in with every neighbor Leo helped, all carrying real gifts",
+        "Last in line is Trent, who brings a tiny real tree and a note that says Sorry, flipping the 'Nope' note he got earlier"
       ]
     },
     "length": "short",
-    "hook": "Her snowman drew the whole town\nBut it vanishes at midnight...",
-    "question": "Would YOU have let Chester help build the snowman?",
-    "seconds": 65.03999999999998,
-    "videoId": "GDT7Kik92R0"
+    "hook": "His tree grew a gift per good deed\nWait for midnight...",
+    "question": "What kind thing would YOU do to grow a gift on Bix's tree?",
+    "seconds": 60.54000000000001,
+    "videoId": "cjr18Ew4ows"
   },
   "c": {
-    "title": "He Cheated Every Kid. Then The Coin Rolled Home!",
-    "description": "Mr. Grubb promised Leo ten coins to shovel his snow, then paid him just one. So Leo asked Bix for a magic coin that always rolls home. Mr. Grubb grabbed it, and that was his big mistake.",
+    "title": "He Was Mean Behind Her Back. Then The Parrot Talked!",
+    "description": "Tanner is an angel when the teacher is looking and a bully when she isn't. So Ava asks Bix for a block parrot that repeats EVERYTHING, in the exact same voice. Watch to the end for the second surprise!",
     "tags": [
-      "bix block shop",
+      "bix's block shop",
       "block animation",
-      "magic coin",
+      "magic parrot",
+      "bully gets caught",
       "karma story",
-      "cheating neighbor",
-      "kids story",
-      "funny animation",
-      "snow day story",
+      "school story",
+      "kids stories",
       "animated short",
-      "justice story"
+      "best friends",
+      "twist ending"
     ],
     "idea": {
       "type": "lesson",
-      "customer": "Leo, a kid who shoveled grumpy Mr. Grubb's whole driveway for ten promised coins and got paid only one, just like every other kid on the block",
-      "item": "a sky-blue block coin: spend it or lose it, and it rolls home to you with everything you're owed",
+      "customer": "Ava, a quiet kid whose classmate Tanner is sweet to the teacher but mean to her behind her back, and nobody believes her",
+      "item": "a lime-and-pink block parrot that repeats every word it hears, in the exact voice of whoever said it",
       "twists": [
-        "Grubb snatches the magic coin, but it rolls straight back to Leo, and Leo's nine missing coins burst out of Grubb's pockets and chase after it, followed by coins for every kid Grubb ever cheated",
-        "After midnight one last real coin rolls into the shop: Grubb borrowed it from Bix back in 1987"
+        "The parrot repeats Tanner's mean line in his own voice right in front of Ms. Park, and he gets caught",
+        "The parrot also repeated Ava's whispered wish for one friend. Quiet June heard it, and she had made the same wish"
       ]
     },
     "length": "short",
-    "hook": "He paid Leo 1 coin, not 10\nWatch where the coin rolls...",
-    "question": "What would YOUR magic coin bring back to you?",
-    "seconds": 58.38,
-    "videoId": "40-7-hd6cWk"
+    "hook": "Her parrot repeats EVERYTHING\nEven what the bully says...",
+    "question": "What would YOU want a magic parrot to repeat?",
+    "seconds": 65.38999999999999,
+    "videoId": "cfTyHt5x-6w"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "title": "Nobody Played With The New Girl. Then Came The Snowman!",
+  "title": "He Had No Christmas Tree. Then Bix Built A Magic One!",
   "cast": {
     "bix": {
       "name": "Bix",
@@ -10,85 +10,73 @@
       "hairStyle": "short",
       "hoodie": true
     },
-    "ava": {
-      "name": "Ava",
-      "skin": "#8d5a3b",
-      "shirt": "#be4bdb",
-      "pants": "#343a40",
-      "hair": "#1a120d",
-      "hairStyle": "long",
-      "age": "kid",
-      "voice": "Leda"
-    },
-    "chester": {
-      "name": "Chester",
-      "skin": "#f3d2b3",
-      "shirt": "#2f9e44",
+    "leo": {
+      "name": "Leo",
+      "skin": "#8d5524",
+      "shirt": "#4dabf7",
       "pants": "#495057",
-      "hair": "#e8a33d",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "hoodie": true,
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#8d5524",
+      "shirt": "#e64980",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    },
+    "trent": {
+      "name": "Trent",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#212529",
+      "hair": "#e8c547",
       "hairStyle": "spiky",
       "age": "kid",
       "voice": "Fenrir"
     },
-    "rosa": {
-      "name": "Rosa",
-      "skin": "#d9a27a",
-      "shirt": "#fd7e14",
-      "pants": "#1864ab",
-      "hair": "#3b2414",
-      "hairStyle": "bun",
-      "age": "kid",
-      "voice": "Zephyr"
-    },
-    "omar": {
-      "name": "Omar",
-      "skin": "#a8714c",
-      "shirt": "#4dabf7",
+    "pell": {
+      "name": "Mrs. Pell",
+      "skin": "#f2d6cb",
+      "shirt": "#c2255c",
       "pants": "#5c3d2e",
-      "hair": "#120c08",
-      "hairStyle": "curly",
-      "age": "kid",
-      "voice": "Achird"
+      "hairStyle": "bob",
+      "age": "elder",
+      "voice": "Gacrux"
     }
   },
   "shots": [
     {
-      "say": "Ava's giant snowman had to vanish at midnight.",
-      "set": "park",
-      "cam": "wide",
-      "time": "day",
-      "weather": "snow",
-      "music": "happy",
-      "props": [
-        {
-          "item": "snowman",
-          "at": [
-            1.8,
-            0.4
-          ],
-          "size": 3.5,
-          "color": "#96f2d7"
-        }
-      ],
+      "say": "Leo's mom worked nights. They had no Christmas tree. Not one.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "sad",
       "actors": [
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -0.8,
-            1.6
+            -4.4,
+            -0.4
           ],
-          "face": 40,
-          "pose": "idle",
-          "mood": "happy",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "face": 90,
+          "sit": true,
+          "pose": "sad",
+          "mood": "sad"
         }
       ]
     },
     {
-      "say": "At Bix's Block Shop, everything lasts one day.",
+      "say": "Bix's Block Shop builds anything. It vanishes at midnight.",
       "set": "shop",
       "cam": "wide",
+      "music": "happy",
       "actors": [
         {
           "id": "bix",
@@ -101,50 +89,18 @@
           "mood": "happy"
         },
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -0.8,
+            -1.2,
             0.4
           ],
-          "face": 160,
-          "pose": "idle",
-          "mood": "normal",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "face": 140,
+          "mood": "normal"
         }
       ]
     },
     {
-      "say": "Ava was new. Chester called her weird.",
-      "set": "shop",
-      "cam": "close:ava",
-      "actors": [
-        {
-          "id": "bix",
-          "at": [
-            0,
-            -2.3
-          ],
-          "face": 0,
-          "pose": "idle",
-          "mood": "sad"
-        },
-        {
-          "id": "ava",
-          "at": [
-            -0.8,
-            0.4
-          ],
-          "face": 20,
-          "pose": "sad",
-          "mood": "sad",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        }
-      ]
-    },
-    {
-      "say": "\"I need the biggest snowman ever,\" Ava said. \"Then everyone will come.\"",
+      "say": "\"Can you build a tree that makes Mom smile?\" Leo asked.",
       "set": "shop",
       "cam": "mid",
       "actors": [
@@ -154,40 +110,36 @@
             0,
             -2.3
           ],
-          "face": 0,
-          "pose": "idle",
-          "mood": "normal"
+          "face": -30,
+          "mood": "happy"
         },
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -0.8,
+            -1.2,
             0.4
           ],
-          "face": 150,
-          "pose": "point",
-          "mood": "normal",
+          "face": 140,
           "talk": true,
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "mood": "sad"
         }
       ]
     },
     {
-      "say": "Bix built a mint-green snowman taller than the door.",
+      "say": "Bix built a mint tree that grows a gift for every kind deed.",
       "set": "shop",
       "cam": "wide",
       "music": "magic",
       "sfx": "sparkle",
       "props": [
         {
-          "item": "snowman",
+          "item": "xmastree",
           "at": [
-            2.6,
-            1.4
+            1.8,
+            0.3
           ],
-          "size": 3.5,
-          "color": "#96f2d7",
+          "size": 1.5,
+          "color": "#63e6be",
           "appear": true
         }
       ],
@@ -198,478 +150,390 @@
             0,
             -2.3
           ],
-          "face": 30,
-          "pose": "cheer",
+          "face": 0,
+          "pose": "point",
           "mood": "happy"
         },
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -1,
-            0.5
+            -1.2,
+            0.4
           ],
           "face": 60,
-          "pose": "shock",
-          "mood": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "pose": "cheer",
+          "mood": "happy"
         }
       ]
     },
     {
-      "say": "By lunch, every kid in town came.",
-      "set": "park",
-      "cam": "wide",
-      "time": "day",
+      "say": "Leo shoveled Mrs. Pell's steps. Pop! A gift grew.",
+      "set": "street",
+      "cam": "mid",
       "weather": "snow",
+      "music": "happy",
       "props": [
         {
-          "item": "snowman",
+          "item": "xmastree",
           "at": [
-            1.8,
-            0.4
+            -3,
+            -1
           ],
-          "size": 3.5,
-          "color": "#96f2d7"
+          "size": 1.5,
+          "color": "#63e6be"
+        },
+        {
+          "item": "gift",
+          "at": [
+            -3,
+            -0.1
+          ],
+          "size": 0.8,
+          "color": "#ff6b6b",
+          "appear": true
         }
       ],
       "actors": [
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -1.2,
-            1.8
+            -1,
+            0
           ],
-          "face": 30,
-          "pose": "cheer",
-          "mood": "happy",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "rosa",
-          "at": [
-            -2.8,
-            2.6
-          ],
-          "face": 40,
+          "face": 60,
           "pose": "cheer",
           "mood": "happy"
         },
         {
-          "id": "omar",
+          "id": "pell",
           "at": [
-            0,
-            3
+            1.2,
+            -0.5
           ],
-          "face": 20,
-          "pose": "laugh",
+          "face": -60,
+          "pose": "wave",
           "mood": "happy"
         }
       ]
     },
     {
-      "say": "Then Chester stomped in. \"Watch me knock it over!\"",
-      "set": "park",
-      "cam": "close:chester",
-      "time": "day",
+      "say": "\"Fake tree, fake Christmas!\" sneered Trent next door.",
+      "set": "street",
+      "cam": "mid",
       "weather": "snow",
       "music": "tense",
       "props": [
         {
-          "item": "snowman",
+          "item": "xmastree",
           "at": [
-            1.8,
-            0.4
+            -3,
+            -1
           ],
-          "size": 3.5,
-          "color": "#96f2d7"
+          "size": 1.5,
+          "color": "#63e6be"
+        },
+        {
+          "item": "gift",
+          "at": [
+            -3,
+            -0.1
+          ],
+          "size": 0.8,
+          "color": "#ff6b6b"
         }
       ],
       "actors": [
         {
-          "id": "chester",
+          "id": "leo",
           "at": [
-            -3,
-            2
-          ],
-          "to": [
-            0,
-            1.8
-          ],
-          "face": 90,
-          "pose": "angry",
-          "mood": "angry",
-          "talk": true
-        },
-        {
-          "id": "ava",
-          "at": [
-            -1.5,
-            3
+            -1,
+            0
           ],
           "face": 60,
-          "pose": "shock",
-          "mood": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
+          "pose": "sad",
+          "mood": "sad"
+        },
+        {
+          "id": "trent",
+          "at": [
+            1.5,
+            0.2
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true,
+          "mood": "angry"
         }
       ]
     },
     {
-      "say": "He shoved it. The snowman didn't move. Chester did.",
-      "set": "park",
-      "cam": "mid",
-      "time": "day",
+      "say": "He snatched a gift. Inside was just a note: Nope.",
+      "set": "street",
+      "cam": "close:trent",
       "weather": "snow",
-      "sfx": "thud",
-      "punch": true,
-      "props": [
-        {
-          "item": "snowman",
-          "at": [
-            1.8,
-            0.4
-          ],
-          "size": 3.5,
-          "color": "#96f2d7"
-        }
-      ],
+      "sfx": "fail",
       "actors": [
         {
-          "id": "chester",
+          "id": "trent",
           "at": [
-            0.4,
-            1.8
+            1.5,
+            0.2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "note",
+          "holdColor": "#ffffff",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Trent stomped off and slipped. Thud. Snowbank.",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            4,
+            0.5
           ],
           "face": 90,
           "pose": "fall",
           "mood": "shock"
         },
         {
-          "id": "rosa",
-          "at": [
-            -2.4,
-            2.4
-          ],
-          "face": 40,
-          "pose": "laugh",
-          "mood": "happy"
-        },
-        {
-          "id": "omar",
-          "at": [
-            -1.2,
-            3
-          ],
-          "face": 30,
-          "pose": "laugh",
-          "mood": "happy"
-        }
-      ]
-    },
-    {
-      "say": "Everyone laughed. Ava helped him up anyway.",
-      "set": "park",
-      "cam": "close:ava",
-      "time": "day",
-      "weather": "snow",
-      "actors": [
-        {
-          "id": "ava",
-          "at": [
-            -0.8,
-            1.8
-          ],
-          "face": 60,
-          "pose": "hug",
-          "mood": "happy",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "chester",
-          "at": [
-            0.6,
-            1.8
-          ],
-          "face": -60,
-          "pose": "idle",
-          "mood": "shock"
-        }
-      ]
-    },
-    {
-      "say": "At sunset, Ava's heart sank. They came for the snowman.",
-      "set": "park",
-      "cam": "face:ava",
-      "time": "evening",
-      "weather": "snow",
-      "music": "sad",
-      "props": [
-        {
-          "item": "snowman",
-          "at": [
-            1.8,
-            0.4
-          ],
-          "size": 3.5,
-          "color": "#96f2d7"
-        }
-      ],
-      "actors": [
-        {
-          "id": "ava",
-          "at": [
-            -0.6,
-            2
-          ],
-          "face": 15,
-          "pose": "sad",
-          "mood": "sad",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "rosa",
-          "at": [
-            -3.5,
-            3
-          ],
-          "to": [
-            -6,
-            3
-          ],
-          "face": -90,
-          "pose": "walk",
-          "mood": "normal"
-        }
-      ]
-    },
-    {
-      "say": "At midnight, it sparkled away. The park went quiet.",
-      "set": "park",
-      "cam": "wide",
-      "time": "night",
-      "weather": "snow",
-      "sfx": "vanish",
-      "props": [
-        {
-          "item": "snowman",
-          "at": [
-            1.8,
-            0.4
-          ],
-          "size": 3.5,
-          "color": "#96f2d7",
-          "spin": true
-        }
-      ],
-      "actors": [
-        {
-          "id": "ava",
+          "id": "leo",
           "at": [
             -1,
-            2
-          ],
-          "face": 40,
-          "pose": "cry",
-          "mood": "cry",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        }
-      ]
-    },
-    {
-      "say": "Next morning, Rosa and Omar knocked. \"Build one with us?\"",
-      "set": "street",
-      "cam": "mid",
-      "time": "day",
-      "weather": "snow",
-      "music": "happy",
-      "sfx": "tada",
-      "actors": [
-        {
-          "id": "ava",
-          "at": [
-            -1.2,
-            -0.5
-          ],
-          "face": 60,
-          "pose": "shock",
-          "mood": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "rosa",
-          "at": [
-            0.6,
             0
           ],
-          "face": -60,
-          "pose": "wave",
-          "mood": "happy",
-          "talk": true
-        },
-        {
-          "id": "omar",
-          "at": [
-            1.8,
-            0.2
-          ],
-          "face": -60,
-          "pose": "idle",
-          "mood": "happy",
-          "hold": "mittens"
+          "face": 60,
+          "pose": "laugh",
+          "mood": "happy"
         }
       ]
     },
     {
-      "say": "Their lumpy snowman didn't vanish. Bix hadn't built it.",
-      "set": "street",
-      "cam": "wide",
-      "time": "day",
-      "weather": "snow",
+      "say": "By midnight the tree was full. Mom still wasn't home.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "tense",
       "props": [
         {
-          "item": "snowman",
+          "item": "xmastree",
           "at": [
-            0,
-            -1
+            2.5,
+            -0.5
           ],
-          "size": 1.5
+          "size": 1.5,
+          "color": "#63e6be"
+        },
+        {
+          "item": "gift",
+          "at": [
+            1.6,
+            0.4
+          ],
+          "size": 0.8,
+          "color": "#ff6b6b"
+        },
+        {
+          "item": "gift",
+          "at": [
+            3.3,
+            0.5
+          ],
+          "size": 0.8,
+          "color": "#ffd43b"
+        },
+        {
+          "item": "gift",
+          "at": [
+            2.5,
+            0.8
+          ],
+          "size": 0.8,
+          "color": "#74c0fc"
         }
       ],
       "actors": [
         {
-          "id": "ava",
+          "id": "leo",
           "at": [
-            -1.5,
-            -0.2
+            0,
+            1
           ],
           "face": 30,
-          "pose": "cheer",
-          "mood": "happy",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "rosa",
-          "at": [
-            1.4,
-            -0.2
-          ],
-          "face": -30,
-          "pose": "laugh",
-          "mood": "happy"
-        },
-        {
-          "id": "omar",
-          "at": [
-            2.6,
-            0.3
-          ],
-          "face": -30,
-          "pose": "cheer",
-          "mood": "happy"
+          "pose": "sad",
+          "mood": "sad",
+          "label": "12"
         }
       ]
     },
     {
-      "say": "Then Chester walked up. \"Can I help?\" he mumbled.",
-      "set": "street",
-      "cam": "close:chester",
-      "time": "day",
-      "weather": "snow",
+      "say": "Poof. The tree and every gift vanished.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "sad",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            0,
+            1
+          ],
+          "face": 0,
+          "pose": "cry",
+          "mood": "cry"
+        }
+      ]
+    },
+    {
+      "say": "Then Mom walked in. Behind her: every neighbor Leo helped, with real gifts.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "happy",
+      "sfx": "tada",
       "punch": true,
       "props": [
         {
-          "item": "snowman",
+          "item": "gift",
           "at": [
-            0,
-            -1
+            3.5,
+            1.5
           ],
-          "size": 1.5
+          "size": 0.9,
+          "color": "#ff6b6b"
+        },
+        {
+          "item": "gift",
+          "at": [
+            4.3,
+            1.8
+          ],
+          "size": 0.9,
+          "color": "#ffd43b"
+        },
+        {
+          "item": "gift",
+          "at": [
+            3.9,
+            2.4
+          ],
+          "size": 0.9,
+          "color": "#74c0fc"
         }
       ],
       "actors": [
         {
-          "id": "chester",
-          "at": [
-            -4,
-            0.3
-          ],
-          "to": [
-            -2.6,
-            0.3
-          ],
-          "face": 90,
-          "pose": "walk",
-          "mood": "sad",
-          "talk": true
-        },
-        {
-          "id": "ava",
-          "at": [
-            -1,
-            -0.2
-          ],
-          "face": -60,
-          "pose": "shock",
-          "mood": "shock",
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        }
-      ]
-    },
-    {
-      "say": "\"Only if you don't push,\" Ava said.",
-      "set": "street",
-      "cam": "face:ava",
-      "time": "day",
-      "weather": "snow",
-      "props": [
-        {
-          "item": "snowman",
+          "id": "leo",
           "at": [
             0,
-            -1
-          ],
-          "size": 1.5
-        }
-      ],
-      "actors": [
-        {
-          "id": "ava",
-          "at": [
-            -1,
-            -0.2
-          ],
-          "face": -40,
-          "pose": "laugh",
-          "mood": "happy",
-          "talk": true,
-          "wear": "scarf",
-          "wearColor": "#e03131"
-        },
-        {
-          "id": "chester",
-          "at": [
-            -2.6,
-            0.3
+            1
           ],
           "face": 60,
-          "pose": "idle",
+          "pose": "shock",
+          "mood": "shock"
+        },
+        {
+          "id": "mom",
+          "at": [
+            6,
+            1
+          ],
+          "to": [
+            2,
+            1
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy"
+        },
+        {
+          "id": "pell",
+          "at": [
+            6.5,
+            2.5
+          ],
+          "face": -60,
+          "hold": "gift",
+          "holdColor": "#e64980",
           "mood": "happy"
         }
       ]
     },
     {
-      "say": "Bix's Block Shop hasn't built Ava a snowman since. Didn't need to.",
+      "say": "\"They told me about your day,\" Mom whispered.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "leo",
+          "at": [
+            0,
+            1
+          ],
+          "face": 60,
+          "pose": "hug",
+          "mood": "happy"
+        },
+        {
+          "id": "mom",
+          "at": [
+            1.4,
+            1
+          ],
+          "face": -60,
+          "pose": "hug",
+          "talk": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Last in line: Trent. With a tiny tree, and a note: Sorry.",
+      "set": "room",
+      "cam": "close:trent",
+      "time": "night",
+      "punch": true,
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            4.2,
+            1.2
+          ],
+          "size": 0.7,
+          "color": "#2f9e44"
+        }
+      ],
+      "actors": [
+        {
+          "id": "trent",
+          "at": [
+            5,
+            1
+          ],
+          "face": -30,
+          "hold": "note",
+          "holdColor": "#ffffff",
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop has a tree waitlist now. Trent's first.",
       "set": "shop",
-      "cam": "close:bix",
-      "time": "evening",
+      "cam": "mid",
       "actors": [
         {
           "id": "bix",
@@ -679,6 +543,18 @@
           ],
           "face": 0,
           "pose": "laugh",
+          "hold": "note",
+          "holdColor": "#ffffff",
+          "mood": "happy"
+        },
+        {
+          "id": "trent",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -140,
+          "pose": "wave",
           "mood": "happy"
         }
       ]
@@ -688,5 +564,5 @@
     "google": "en-US-Chirp3-HD-Puck",
     "rate": 1
   },
-  "top": "Her snowman drew the whole town\nBut it vanishes at midnight..."
+  "top": "His tree grew a gift per good deed\nWait for midnight..."
 }
