@@ -38,8 +38,8 @@ const FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
 const onlySlots = opt('--slots', '') ? opt('--slots', '').split(',').map((x) => x.trim()) : null
 const SLOTS = [
   { slot: 'a', length: 'short', publish: process.env.PUBLISH_A || '15:00' },
-  { slot: 'b', length: 'mid', publish: process.env.PUBLISH_B || '19:00' },
-  { slot: 'c', length: 'mid', publish: process.env.PUBLISH_C || '00:00' },
+  { slot: 'b', length: 'short', publish: process.env.PUBLISH_B || '19:00' },
+  { slot: 'c', length: 'short', publish: process.env.PUBLISH_C || '00:00' },
 ].slice(0, shortsWanted).filter((x) => !onlySlots || onlySlots.includes(x.slot))
 
 // 다음 HH:MM(UTC). 30분 안쪽이면 다음 날로
