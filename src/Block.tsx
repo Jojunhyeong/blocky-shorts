@@ -41,7 +41,7 @@ const SMOOTH: PixelKind[] = ['noise', 'leaves']
 const PlasticBlock: React.FC<{ size: Vec3; color: string; position: Vec3; shadow: boolean; pixel?: PixelKind; emissive?: string }> = ({ size, color, position, shadow, pixel, emissive }) => {
   const [w, h, d] = size
   const r = Math.min(0.09, Math.min(w, h, d) * 0.18)
-  const box = useMemo(() => new RoundedBoxGeometry(w, h, d, 3, r), [w, h, d, r])
+  const box = useMemo(() => new RoundedBoxGeometry(w, h, d, 2, r), [w, h, d, r])
   const map = pixel && !SMOOTH.includes(pixel) ? smoothTexture(pixel, color, Math.max(1, Math.round(Math.max(w, d) / 2)), Math.max(1, Math.round(h / 2))) : null
   return (
     <mesh geometry={box} position={position} castShadow={shadow} receiveShadow>

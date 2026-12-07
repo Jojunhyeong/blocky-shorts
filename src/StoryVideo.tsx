@@ -1,7 +1,6 @@
 import React from 'react'
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
 import { ThreeCanvas } from '@remotion/three'
-import { Bloom, EffectComposer, Vignette } from '@react-three/postprocessing'
 import { LookCtx } from './style'
 import { Actor } from './Actor'
 import { SetScene } from './sets'
@@ -99,14 +98,9 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
           if (shot.talkSpans && a.id === shot.speaker) pose.talking = shot.talkSpans.some(([s0, s1]) => lt >= s0 && lt < s1)
           return <Actor key={a.id} who={who} pose={pose} t={t} />
         })}
-        {timeline.look === 'plastic' ? (
-          <EffectComposer multisampling={0}>
-            <Bloom luminanceThreshold={0.85} intensity={0.35} mipmapBlur />
-            <Vignette offset={0.3} darkness={0.35} />
-          </EffectComposer>
-        ) : null}
        </LookCtx.Provider>
       </ThreeCanvas>
+      {timeline.look === 'plastic' ? <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.28) 100%)' }} /> : null}
       {shot.punch && lt < 0.7 ? <SpeedLines w={width} h={height} q={lt / 0.7} /> : null}
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}
       {chunk && !timeline.clean ? <Caption key={chunk.start} text={chunk.text} s={s} age={Math.round((lt - chunk.start) * fps)} /> : null}
