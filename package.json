@@ -12,6 +12,7 @@
   "license": "UNLICENSED",
   "dependencies": {
     "@react-three/fiber": "^8.18.0",
+    "@react-three/postprocessing": "^2.16.6",
     "@remotion/bundler": "^4.0.548",
     "@remotion/cli": "^4.0.548",
     "@remotion/renderer": "^4.0.548",

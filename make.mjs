@@ -160,7 +160,7 @@ export async function buildTimeline(story, log = console.log) {
     else music.push({ mood: cur, start: sh.start, end: sh.start + sh.dur })
     if (i === shots.length - 1) music[music.length - 1].end = at + 0.6
   })
-  return { ...story, fps: FPS, total: at + 0.6, shots, music: music.filter((m) => m.mood !== 'none') }
+  return { ...story, look: story.look ?? process.env.LOOK ?? 'plastic', fps: FPS, total: at + 0.6, shots, music: music.filter((m) => m.mood !== 'none') }
 }
 
 // 번들은 한 번만 만든다. 번들을 만들 때 public/ 이 복사되므로, 그 뒤에 생긴 음성 파일(다음 편의 TTS)은

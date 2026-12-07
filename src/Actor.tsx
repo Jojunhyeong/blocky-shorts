@@ -5,15 +5,51 @@ import { Item } from './items'
 import { Block } from './Block'
 import type { CastMember, Mood, Pose } from './story'
 import { AGE_SIZE } from './story'
+import { useLook } from './style'
 
 const H = 1.1 // 머리 크기(몸보다 살짝 큰 귀여운 비율)
 
 // 머리: 앞면에만 픽셀 얼굴 텍스처, 나머지 면은 피부색
+// 앞면에 얼굴이 있는 상자(동물 머리). 플라스틱 화풍이면 둥근 상자 + 얼굴 스티커
+const FaceBox: React.FC<{ size: [number, number, number]; color: string; face: Texture }> = ({ size, color, face }) => {
+  const look = useLook()
+  if (look === 'plastic')
+    return (
+      <group>
+        <Block size={size} color={color} />
+        <mesh position={[0, 0, size[2] / 2 + 0.005]}>
+          <planeGeometry args={[size[0] * 0.86, size[1] * 0.86]} />
+          <meshStandardMaterial map={face} roughness={0.6} polygonOffset polygonOffsetFactor={-1} />
+        </mesh>
+      </group>
+    )
+  return (
+    <mesh castShadow>
+      <boxGeometry args={size} />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color })} />
+      ))}
+    </mesh>
+  )
+}
+
 const Head: React.FC<{ who: CastMember; mood: Mood; talking: boolean; t: number }> = ({ who, mood, talking, t }) => {
   const open = talking && Math.sin(t * 16) > 0
   const face = faceTexture(who.skin, mood, open, Math.floor((t * 6) % 5))
   const geo = useMemo(() => new BoxGeometry(H, H, H), [])
   const lines = useMemo(() => new EdgesGeometry(geo), [geo])
+  const look = useLook()
+  if (look === 'plastic')
+    return (
+      <group>
+        <Block size={[H, H, H]} color={who.skin} />
+        {/* 얼굴은 앞면에 붙인 스티커 */}
+        <mesh position={[0, 0, H / 2 + 0.006]}>
+          <planeGeometry args={[H * 0.86, H * 0.86]} />
+          <meshStandardMaterial map={face} roughness={0.6} polygonOffset polygonOffsetFactor={-1} />
+        </mesh>
+      </group>
+    )
   return (
     <group>
       <mesh geometry={geo} castShadow receiveShadow>
@@ -83,12 +119,7 @@ const Dog: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
         <Block size={[0.14, 0.14, 0.5]} color={fur} position={[0, 0, -0.25]} />
       </group>
       <group position={[0, 1.2, 0.72]}>
-        <mesh castShadow>
-          <boxGeometry args={[0.72, 0.72, 0.72]} />
-          {[0, 1, 2, 3, 4, 5].map((i) => (
-            <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color: fur })} />
-          ))}
-        </mesh>
+        <FaceBox size={[0.72, 0.72, 0.72]} color={fur} face={face} />
         <Block size={[0.3, 0.2, 0.2]} color={fur} position={[0, -0.16, 0.44]} />
         <Block size={[0.12, 0.08, 0.04]} color="#2b2440" position={[0, -0.1, 0.55]} edges={false} shadow={false} />
         {pose.hold ? (
@@ -124,12 +155,7 @@ const Cat: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
         <Block size={[0.13, 0.13, 0.2]} color={dark} position={[0, 0, -0.68]} edges={false} />
       </group>
       <group position={[0, 1.0, 0.52]}>
-        <mesh castShadow>
-          <boxGeometry args={[0.6, 0.55, 0.55]} />
-          {[0, 1, 2, 3, 4, 5].map((i) => (
-            <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color: fur })} />
-          ))}
-        </mesh>
+        <FaceBox size={[0.6, 0.55, 0.55]} color={fur} face={face} />
         <Block size={[0.16, 0.2, 0.1]} color={fur} position={[-0.2, 0.36, -0.05]} />
         <Block size={[0.16, 0.2, 0.1]} color={fur} position={[0.2, 0.36, -0.05]} />
         <Block size={[0.08, 0.1, 0.04]} color="#f783ac" position={[-0.2, 0.34, 0.01]} edges={false} shadow={false} />
@@ -165,12 +191,7 @@ const Bird: React.FC<{ who: CastMember; pose: Pose; t: number; sit: boolean }> =
         </group>
       ))}
       <group position={[0, 0.78, 0.18]}>
-        <mesh castShadow>
-          <boxGeometry args={[0.36, 0.36, 0.36]} />
-          {[0, 1, 2, 3, 4, 5].map((i) => (
-            <meshLambertMaterial key={i} attach={`material-${i}`} {...(i === 4 ? { map: face } : { color: who.skin })} />
-          ))}
-        </mesh>
+        <FaceBox size={[0.36, 0.36, 0.36]} color={who.skin} face={face} />
         <Block size={[0.12, 0.08, 0.16]} color="#fd7e14" position={[0, -0.04, 0.24]} edges={false} />
         {pose.hold ? (
           <group position={[0, -0.22, 0.32]}>

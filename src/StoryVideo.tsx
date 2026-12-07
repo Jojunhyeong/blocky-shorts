@@ -1,6 +1,8 @@
 import React from 'react'
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
 import { ThreeCanvas } from '@remotion/three'
+import { Bloom, EffectComposer, Vignette } from '@react-three/postprocessing'
+import { LookCtx } from './style'
 import { Actor } from './Actor'
 import { SetScene } from './sets'
 import { FloorProp } from './items'
@@ -62,6 +64,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <ThreeCanvas width={width} height={height} shadows="soft" camera={{ fov: height > width ? 50 : 38, near: 0.1, far: 120 }}>
+       <LookCtx.Provider value={timeline.look === 'plastic' ? 'plastic' : 'pixel'}>
         <CameraRig pos={cam.pos} look={cam.look} />
         <SetScene set={shot.set} time={shot.time} snow={shot.weather === 'snow'} t={t} />
         {(shot.props ?? []).map((p, i) => (
@@ -75,6 +78,13 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
           if (shot.talkSpans && a.id === shot.speaker) pose.talking = shot.talkSpans.some(([s0, s1]) => lt >= s0 && lt < s1)
           return <Actor key={a.id} who={who} pose={pose} t={t} />
         })}
+        {timeline.look === 'plastic' ? (
+          <EffectComposer multisampling={0}>
+            <Bloom luminanceThreshold={0.85} intensity={0.35} mipmapBlur />
+            <Vignette offset={0.3} darkness={0.35} />
+          </EffectComposer>
+        ) : null}
+       </LookCtx.Provider>
       </ThreeCanvas>
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}
       {chunk && !timeline.clean ? <Caption key={chunk.start} text={chunk.text} s={s} age={Math.round((lt - chunk.start) * fps)} /> : null}

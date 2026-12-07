@@ -93,6 +93,7 @@ export interface Timeline extends Omit<Story, 'shots'> {
   total: number
   shots: TimedShot[]
   music?: { mood: string; start: number; end: number }[]
+  look?: 'pixel' | 'plastic'
 }
 
 export interface Pose {
