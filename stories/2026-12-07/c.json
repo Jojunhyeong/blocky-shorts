@@ -1,0 +1,1132 @@
+{
+  "title": "Her Dad Missed Every Play. Then She Got A Magic Key!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "mila": {
+      "name": "Mila",
+      "skin": "#8d5524",
+      "shirt": "#ffd43b",
+      "pants": "#7048e8",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#7a4a2a",
+      "shirt": "#1971c2",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "voice": "Charon",
+      "age": "adult"
+    },
+    "grint": {
+      "name": "Mr. Grint",
+      "skin": "#f1c27d",
+      "shirt": "#495057",
+      "pants": "#212529",
+      "hair": "#868e96",
+      "hairStyle": "none",
+      "voice": "Algenib",
+      "age": "adult"
+    },
+    "penny": {
+      "name": "Penny",
+      "skin": "#ffdbac",
+      "shirt": "#e64980",
+      "pants": "#5c7cfa",
+      "hair": "#e8590c",
+      "hairStyle": "bun",
+      "voice": "Leda",
+      "age": "kid"
+    }
+  },
+  "shots": [
+    {
+      "say": "Mila's dad had missed every school play she'd ever been in.",
+      "set": "school",
+      "cam": "close:mila",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            -4,
+            4
+          ],
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "Tonight she was the star. Literally. And Dad worked until nine.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            0,
+            2
+          ],
+          "face": -30,
+          "pose": "idle",
+          "mood": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            -4,
+            4
+          ],
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "His boss, Mr. Grint, counted every minute. \"Late again, and you're done!\" he barked.",
+      "set": "city",
+      "cam": "mid",
+      "time": "day",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -1,
+            -1
+          ],
+          "face": 60,
+          "pose": "sad",
+          "hold": "box",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        },
+        {
+          "id": "grint",
+          "at": [
+            1,
+            -1
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "So Mila ran to Bix's Block Shop, where anything is built from blocks.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "face": 90,
+          "pose": "run"
+        }
+      ],
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            3.5,
+            -1
+          ],
+          "size": 1.5
+        }
+      ]
+    },
+    {
+      "say": "\"It vanishes at midnight,\" Bix warned. \"Every single block.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 160,
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "say": "\"I just need my dad at my play. Once,\" Mila said.",
+      "set": "shop",
+      "cam": "face:mila",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix grinned. \"Then you don't need a ticket. You need a key.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 30,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Click, clack, snap. He built a glowing orange block key.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.6,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "cheer"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "cheer"
+        }
+      ],
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            -0.3,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ff922b",
+          "spin": true,
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "\"Open any door with it, and you step out next to whoever you're thinking of.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "speaker": "bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy",
+          "talk": true,
+          "hold": "key",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 160,
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "say": "Mila tested it on the fridge door at home.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            0,
+            3
+          ],
+          "to": [
+            2,
+            2
+          ],
+          "face": 180,
+          "pose": "walk",
+          "hold": "key",
+          "holdColor": "#ff922b"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25
+        }
+      ]
+    },
+    {
+      "say": "And stepped out on a snowy street, right next to Dad, still holding her cookie.",
+      "set": "city",
+      "cam": "wide",
+      "time": "day",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            -1
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "cookie",
+          "appear": true
+        },
+        {
+          "id": "dad",
+          "at": [
+            1,
+            -1
+          ],
+          "face": -60,
+          "pose": "shock",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        }
+      ]
+    },
+    {
+      "say": "\"Mila?! Did you just climb out of my truck?\" Dad gasped.",
+      "set": "city",
+      "cam": "close:dad",
+      "time": "day",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            -1
+          ],
+          "face": 60,
+          "pose": "eat",
+          "hold": "cookie"
+        },
+        {
+          "id": "dad",
+          "at": [
+            1,
+            -1
+          ],
+          "face": -40,
+          "pose": "shock",
+          "talk": true,
+          "wear": "cap",
+          "wearColor": "#1971c2",
+          "hold": "box"
+        }
+      ]
+    },
+    {
+      "say": "Then Mr. Grint stomped around the corner. \"No kids on my route!\"",
+      "set": "city",
+      "cam": "mid",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1.2,
+            -1
+          ],
+          "face": 90,
+          "pose": "shock"
+        },
+        {
+          "id": "dad",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 90,
+          "pose": "shock",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        },
+        {
+          "id": "grint",
+          "at": [
+            4,
+            -1
+          ],
+          "to": [
+            1.8,
+            -1
+          ],
+          "face": -90,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Mila pressed the key into Dad's hand. \"Seven o'clock. Any door,\" she whispered.",
+      "set": "city",
+      "cam": "face:mila",
+      "time": "day",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -0.5,
+            -1
+          ],
+          "face": 60,
+          "pose": "hug",
+          "talk": true,
+          "hold": "key",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "dad",
+          "at": [
+            0.6,
+            -1
+          ],
+          "face": -60,
+          "pose": "idle",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        }
+      ]
+    },
+    {
+      "say": "Nobody noticed Mr. Grint squinting at that glowing key.",
+      "set": "city",
+      "cam": "close:grint",
+      "time": "day",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -1,
+            -1
+          ],
+          "face": 0,
+          "pose": "idle",
+          "wear": "cap",
+          "wearColor": "#1971c2",
+          "hold": "key",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "grint",
+          "at": [
+            1.5,
+            -1.5
+          ],
+          "face": -70,
+          "pose": "idle",
+          "mood": "angry",
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "At school, the new girl, Penny, stared at the empty chairs.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "penny",
+          "at": [
+            1,
+            2
+          ],
+          "face": -40,
+          "pose": "sad"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 40,
+          "pose": "idle",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            -4,
+            4
+          ],
+          "size": 1.4
+        },
+        {
+          "item": "chair",
+          "at": [
+            4,
+            4
+          ],
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "\"My dad never comes to anything either,\" Penny sighed.",
+      "set": "school",
+      "cam": "close:penny",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "penny",
+          "at": [
+            1,
+            2
+          ],
+          "face": -40,
+          "pose": "sad",
+          "talk": true
+        },
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 50,
+          "pose": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "Seven o'clock. The play began. Dad's chair was still empty.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b",
+          "label": "7pm"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "idle"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            -4,
+            4
+          ],
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "Mila's star wobbled in her hands.",
+      "set": "school",
+      "cam": "face:mila",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 0,
+          "pose": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "Then the closet door flew open, and in ran Dad, still in uniform!",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -6,
+            3
+          ],
+          "to": [
+            -4,
+            3.5
+          ],
+          "face": 90,
+          "pose": "run",
+          "wear": "cap",
+          "wearColor": "#1971c2",
+          "hold": "key",
+          "holdColor": "#ff922b",
+          "appear": true
+        },
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            -4,
+            4.5
+          ],
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "\"That's my dad!\" Mila squeaked, forgetting her line.",
+      "set": "school",
+      "cam": "close:mila",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -1,
+            2
+          ],
+          "face": -30,
+          "pose": "cheer",
+          "talk": true,
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "But right behind him tumbled Mr. Grint. He slipped and landed flat on the stage.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "thud",
+      "punch": true,
+      "actors": [
+        {
+          "id": "grint",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": 90,
+          "pose": "fall",
+          "appear": true
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.5,
+            2
+          ],
+          "face": -70,
+          "pose": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -70,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "The whole audience roared. They thought he was part of the show.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "grint",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": 90,
+          "pose": "fall"
+        },
+        {
+          "id": "dad",
+          "at": [
+            -4.5,
+            4
+          ],
+          "face": 40,
+          "pose": "laugh",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.5,
+            2
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"You!\" Mr. Grint growled at Dad. \"You are so fi—\"",
+      "set": "school",
+      "cam": "close:grint",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "grint",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "dad",
+          "at": [
+            -4.5,
+            4
+          ],
+          "face": 60,
+          "pose": "shock",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        }
+      ]
+    },
+    {
+      "say": "\"Dad?! You came!\" Penny shouted.",
+      "set": "school",
+      "cam": "face:penny",
+      "time": "evening",
+      "sfx": "tada",
+      "punch": true,
+      "music": "happy",
+      "actors": [
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -50,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "grint",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Mr. Grint froze. Penny was his daughter. And he'd never come to one of her plays.",
+      "set": "school",
+      "cam": "face:grint",
+      "time": "evening",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "grint",
+          "at": [
+            -1,
+            2.5
+          ],
+          "face": 40,
+          "pose": "idle",
+          "mood": "sad"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1,
+            2.5
+          ],
+          "face": -40,
+          "pose": "hug",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "He stood beside Dad. And clapped louder than anyone.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -4.5,
+            4
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "wear": "cap",
+          "wearColor": "#1971c2"
+        },
+        {
+          "id": "grint",
+          "at": [
+            -3,
+            4
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "mila",
+          "at": [
+            -0.5,
+            2
+          ],
+          "face": -30,
+          "pose": "wave",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "penny",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -30,
+          "pose": "wave"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the key crumbled into sparkles.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "mila",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            -3.2,
+            -0.4
+          ],
+          "y": 0.62,
+          "color": "#ff922b",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "The next morning, a note was taped to the front door.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -1,
+            3
+          ],
+          "face": 30,
+          "pose": "idle",
+          "hold": "note"
+        },
+        {
+          "id": "mila",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "pose": "idle"
+        }
+      ],
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            1
+          ],
+          "size": 1.5
+        }
+      ]
+    },
+    {
+      "say": "\"Christmas week off for everyone,\" Dad read. \"P.S. I'm auditioning for next year's play.\"",
+      "set": "kitchen",
+      "cam": "close:dad",
+      "time": "day",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -1,
+            3
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "note"
+        },
+        {
+          "id": "mila",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop keeps one spare key. For dads who miss plays.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ff922b",
+          "spin": true
+        },
+        {
+          "item": "xmastree",
+          "at": [
+            3.5,
+            -1
+          ],
+          "size": 1.5
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Her dad missed EVERY school play\nThen his boss showed up too..."
+}

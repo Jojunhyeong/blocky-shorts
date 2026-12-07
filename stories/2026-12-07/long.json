@@ -1,0 +1,2286 @@
+{
+  "title": "He Stole Her Robot. The Trophy Exposed Him! (Full Story)",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "nia": {
+      "name": "Nia",
+      "skin": "#8d5524",
+      "shirt": "#9775fa",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "long",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "brock": {
+      "name": "Brock",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#e0a96d",
+      "hairStyle": "short",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "msreed": {
+      "name": "Ms. Reed",
+      "skin": "#c68642",
+      "shirt": "#2f9e44",
+      "pants": "#343a40",
+      "hair": "#3b2a1a",
+      "hairStyle": "long",
+      "voice": "Sulafat",
+      "age": "adult"
+    },
+    "jojo": {
+      "name": "Jojo",
+      "skin": "#ffdbac",
+      "shirt": "#4dabf7",
+      "pants": "#2b8a3e",
+      "hair": "#c92a2a",
+      "hairStyle": "curly",
+      "voice": "Umbriel",
+      "age": "kid"
+    }
+  },
+  "shots": [
+    {
+      "say": "In one second, the golden trophy went dark in Brock's hands.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1,
+            2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        }
+      ]
+    },
+    {
+      "say": "And the whole science fair gasped.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            4,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            2
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1,
+            2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "One day earlier...",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "This is Bix's Block Shop. Ask for anything, and Bix builds it out of blocks.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            -2.5,
+            2
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "say": "\"One giant chocolate cookie, please!\" Jojo said.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "cheer",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built one. It was bigger than Jojo's head.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.4,
+          "color": "#8b5a2b",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "\"Remember,\" Bix said, \"everything I build vanishes at midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Jojo grinned. \"Then I'll save it for breakfast.\"",
+      "set": "shop",
+      "cam": "face:jojo",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "jojo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "cookie",
+          "holdColor": "#8b5a2b",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Jojo's breakfast went poof.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "jojo",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -2.5,
+            0.5
+          ],
+          "size": 2.4,
+          "color": "#8b5a2b",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "That same morning, a girl named Nia sat alone in class.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Nia was shy. She almost never talked. But she loved to build.",
+      "set": "school",
+      "cam": "close:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "idle",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "For six weeks, she built a little orange robot in her room. She named it Sprocket.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "hug",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "She built it from a box of blocks a kind boy gave her last summer.",
+      "set": "room",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            0.5
+          ],
+          "face": 40,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ],
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            1,
+            0.5
+          ],
+          "color": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "Sprocket had a crooked antenna, because Nia ran out of straight blocks.",
+      "set": "room",
+      "cam": "close:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            0.5
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "\"Tomorrow, you win the science fair,\" she whispered.",
+      "set": "room",
+      "cam": "face:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            0.5
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "But at recess, Brock spotted Sprocket peeking out of her backpack.",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "wear": "backpack",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -60,
+          "pose": "point"
+        }
+      ]
+    },
+    {
+      "say": "\"Cool robot. Mine now,\" Brock said, and grabbed it.",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2
+          ],
+          "to": [
+            3,
+            2.2
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "robot",
+          "holdColor": "#ff922b",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "shock",
+          "wear": "backpack"
+        }
+      ]
+    },
+    {
+      "say": "Then he showed the whole class. \"Look what I built!\"",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"That's mine!\" Nia said. But her voice came out tiny.",
+      "set": "school",
+      "cam": "face:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "cry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Ms. Reed frowned. \"Brock is holding it, Nia. Do you have proof?\"",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            0,
+            2.5
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "normal",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2,
+            2
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "brock",
+          "at": [
+            2,
+            2
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "She didn't. Brock just smirked.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            2,
+            2
+          ],
+          "face": -20,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Nia had one day to prove the robot was hers.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "So after school, she ran all the way down Maple Street.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -6,
+            0
+          ],
+          "to": [
+            5,
+            0
+          ],
+          "face": 90,
+          "pose": "run",
+          "wear": "backpack"
+        }
+      ]
+    },
+    {
+      "say": "Straight into Bix's Block Shop, where every build vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            1.5
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "run",
+          "wear": "backpack"
+        }
+      ]
+    },
+    {
+      "say": "\"I need proof!\" Nia cried. \"Brock stole my robot!\"",
+      "set": "shop",
+      "cam": "face:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "cry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Tell me everything,\" Bix said, leaning on the counter.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "normal",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"It's orange,\" Nia sniffed. \"With a crooked antenna.\"",
+      "set": "shop",
+      "cam": "close:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -20,
+          "pose": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix's eyebrows shot up. \"Orange blocks? Crooked antenna? Hmm. Interesting.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Then he cracked his knuckles. \"I've got just the thing.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "idle",
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "Blocks flew. Blocks spun. Blocks clicked together in a blur of gold.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "cheer"
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.8,
+          "size": 0.7,
+          "color": "#fcc419",
+          "spin": true
+        },
+        {
+          "item": "star",
+          "at": [
+            0.6,
+            -1.2
+          ],
+          "y": 2.1,
+          "size": 0.7,
+          "color": "#fcc419",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a golden trophy. \"It shines only for the true maker.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "trophy",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#fcc419",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "\"And if a liar holds it,\" Bix added, \"it gets heavy. Very heavy.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Nia picked it up. It felt light as a feather in her hands.",
+      "set": "shop",
+      "cam": "close:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "\"It's gone at midnight,\" Bix said. \"So don't wait too long.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": -150,
+          "pose": "idle",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "On the way to school, the trophy glowed every time Nia held it high.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -2,
+            0
+          ],
+          "face": 20,
+          "pose": "cheer",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -2,
+            0
+          ],
+          "y": 2.6,
+          "size": 0.6,
+          "color": "#fcc419",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Jojo tried it. It stayed plain gold. \"Huh. Guess I didn't build anything today.\"",
+      "set": "street",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "jojo",
+          "at": [
+            0.5,
+            0
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "trophy",
+          "holdColor": "#fcc419",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "At six o'clock, Nia slipped into the classroom early for the fair.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -6,
+            2
+          ],
+          "to": [
+            -2.5,
+            2
+          ],
+          "face": 90,
+          "pose": "walk",
+          "hold": "trophy",
+          "holdColor": "#fcc419",
+          "label": "6h"
+        }
+      ]
+    },
+    {
+      "say": "Brock's backpack sat on the floor, wide open. Sprocket was peeking out.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 40,
+          "pose": "shock",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            0.5,
+            2
+          ],
+          "color": "#fd7e14"
+        },
+        {
+          "item": "robot",
+          "at": [
+            1.2,
+            2
+          ],
+          "color": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Nobody was looking. She could grab Sprocket and run.",
+      "set": "school",
+      "cam": "face:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "shock",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "But then Brock could call HER the thief. And who would believe shy Nia?",
+      "set": "school",
+      "cam": "close:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 20,
+          "pose": "sad",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "She tucked Sprocket back in. \"Not like this,\" she whispered.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -0.3,
+            2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "normal",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            0.5,
+            2
+          ],
+          "color": "#fd7e14"
+        }
+      ]
+    },
+    {
+      "say": "\"Hey! Get away from my stuff!\" Brock yelled from the doorway.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            5.5,
+            2.5
+          ],
+          "face": -90,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -0.3,
+            2
+          ],
+          "face": 90,
+          "pose": "shock",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            0.5,
+            2
+          ],
+          "color": "#fd7e14"
+        }
+      ]
+    },
+    {
+      "say": "Then he saw the golden trophy, and his eyes went huge.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            5.5,
+            2.5
+          ],
+          "face": -30,
+          "pose": "idle",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "He ran to Ms. Reed. \"Nia's snooping in my bag! She's just jealous!\"",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            3,
+            2
+          ],
+          "face": 60,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "msreed",
+          "at": [
+            5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Ms. Reed sighed. \"Nia, maybe you should sit this fair out.\"",
+      "set": "school",
+      "cam": "close:msreed",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            5,
+            2
+          ],
+          "face": -30,
+          "pose": "idle",
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Nia's heart sank. She walked out into the sunset, all alone.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            3,
+            0
+          ],
+          "to": [
+            -3,
+            0
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "sad",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Six hours until midnight. Then her only proof would be gone forever.",
+      "set": "park",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad",
+          "hold": "trophy",
+          "holdColor": "#fcc419",
+          "label": "6h"
+        }
+      ]
+    },
+    {
+      "say": "\"Maybe nobody will ever believe me,\" she sniffed.",
+      "set": "park",
+      "cam": "face:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "cry",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Then the trophy got warm in her hands. Just a little. Like it was saying: go.",
+      "set": "park",
+      "cam": "close:nia",
+      "time": "evening",
+      "music": "magic",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "idle",
+          "mood": "shock",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0,
+            0.2
+          ],
+          "y": 2.4,
+          "size": 0.6,
+          "color": "#fcc419",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Nia wiped her eyes. She stood up. And she ran.",
+      "set": "park",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            0,
+            1
+          ],
+          "to": [
+            6,
+            2
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "The fair had already started. Brock stood by Sprocket with a giant grin.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2.2
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "idle"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            -4,
+            2.5
+          ],
+          "face": 40,
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "say": "\"Ms. Reed!\" Nia gasped. \"Can the prize be this trophy? Please?\"",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            1.8,
+            2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "normal",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "It was the shiniest trophy Ms. Reed had ever seen. \"Well... why not?\"",
+      "set": "school",
+      "cam": "close:msreed",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -20,
+          "pose": "idle",
+          "mood": "happy",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Four hours left. Ms. Reed raised it for best robot.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "label": "4h"
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2.2
+          ],
+          "face": 60,
+          "pose": "idle",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "\"And this goes to the kid who built this robot!\"",
+      "set": "school",
+      "cam": "close:msreed",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -20,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Brock snatched it. \"Mine! I built that robot!\"",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            0,
+            2.2
+          ],
+          "to": [
+            2.4,
+            2.2
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "trophy",
+          "holdColor": "#fcc419",
+          "talk": true
+        },
+        {
+          "id": "msreed",
+          "at": [
+            3.5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "The trophy went dark. And heavy. Really, really heavy.",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "evening",
+      "punch": true,
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            2.4,
+            2.2
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        }
+      ]
+    },
+    {
+      "say": "Brock wobbled. He wobbled more. Then he fell flat on his back.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            2.4,
+            2.2
+          ],
+          "face": 0,
+          "pose": "fall",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        },
+        {
+          "id": "msreed",
+          "at": [
+            4.5,
+            2
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Get it off me!\" Brock squeaked. \"It weighs a million pounds!\"",
+      "set": "school",
+      "cam": "close:brock",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            2.4,
+            2.2
+          ],
+          "face": 0,
+          "pose": "fall",
+          "mood": "shock",
+          "talk": true,
+          "hold": "trophy",
+          "holdColor": "#495057"
+        }
+      ]
+    },
+    {
+      "say": "The whole class burst out laughing. Even Ms. Reed bit her lip.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "jojo",
+          "at": [
+            -4,
+            2.5
+          ],
+          "face": 40,
+          "pose": "laugh"
+        },
+        {
+          "id": "msreed",
+          "at": [
+            4.5,
+            2
+          ],
+          "face": -60,
+          "pose": "laugh"
+        },
+        {
+          "id": "brock",
+          "at": [
+            2.4,
+            2.2
+          ],
+          "face": 0,
+          "pose": "fall",
+          "hold": "trophy",
+          "holdColor": "#495057"
+        }
+      ]
+    },
+    {
+      "say": "Then Nia touched it, and it blazed like a tiny sun.",
+      "set": "school",
+      "cam": "close:nia",
+      "time": "evening",
+      "music": "happy",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -1,
+            2
+          ],
+          "y": 2.6,
+          "color": "#fcc419",
+          "spin": true,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "say": "She lifted it with one finger. Light as a feather.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 30,
+          "pose": "laugh",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            2.4
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Well, that settles it,\" Ms. Reed said, smiling.",
+      "set": "school",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            1,
+            2
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        },
+        {
+          "id": "brock",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -40,
+          "pose": "sad",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "She handed Sprocket back. \"Nia, I'm sorry I didn't believe you.\"",
+      "set": "school",
+      "cam": "close:msreed",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "msreed",
+          "at": [
+            1,
+            2
+          ],
+          "face": -30,
+          "pose": "idle",
+          "mood": "sad",
+          "talk": true,
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Nia hugged Sprocket so tight, the crooked antenna wiggled.",
+      "set": "school",
+      "cam": "face:nia",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 0,
+          "pose": "hug",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Brock tiptoed toward the door, red as a tomato.",
+      "set": "school",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            3,
+            2.5
+          ],
+          "to": [
+            6,
+            2.5
+          ],
+          "face": 90,
+          "pose": "walk",
+          "mood": "sad"
+        },
+        {
+          "id": "jojo",
+          "at": [
+            -4,
+            2.5
+          ],
+          "face": 60,
+          "pose": "point"
+        }
+      ]
+    },
+    {
+      "say": "\"Dude,\" Jojo whispered. \"Even the trophy knew.\"",
+      "set": "school",
+      "cam": "close:jojo",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "jojo",
+          "at": [
+            -4,
+            2.5
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the trophy melted into sparkles. Nia hugged her robot.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "hug",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ],
+      "props": [
+        {
+          "item": "trophy",
+          "at": [
+            -1.5,
+            0.5
+          ],
+          "color": "#fcc419",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "But wait. Sprocket was made of blocks too. Why didn't it vanish?",
+      "set": "room",
+      "cam": "close:nia",
+      "time": "night",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 60,
+          "sit": true,
+          "pose": "idle",
+          "mood": "shock",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Brock stomped into the shop. \"Build ME a robot!\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix handed him a box of blocks. \"Sure. You build it.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "box",
+          "holdColor": "#4dabf7",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"No way,\" Brock groaned. \"Your stuff vanishes at midnight!\"",
+      "set": "shop",
+      "cam": "close:brock",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 0,
+          "pose": "angry",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "\"Only what I build vanishes,\" Bix said. \"What YOU build stays forever.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "brock",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "shock",
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "Just then, Nia walked in with Sprocket. Bix gave her a wink.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -2.5,
+            1.5
+          ],
+          "to": [
+            -1.8,
+            0.5
+          ],
+          "face": 180,
+          "pose": "walk",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -60,
+          "pose": "idle",
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "\"Remember that kid who gave you a box of blocks last summer?\" Bix asked.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Nia gasped. That kid was Bix! Sprocket was his blocks, but her build.",
+      "set": "shop",
+      "cam": "face:nia",
+      "time": "day",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.8,
+            0.5
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "That's why the trophy blazed so bright. It knew every single block she placed.",
+      "set": "shop",
+      "cam": "close:nia",
+      "time": "day",
+      "actors": [
+        {
+          "id": "nia",
+          "at": [
+            -1.8,
+            0.5
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ],
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            -0.6,
+            0.5
+          ],
+          "color": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "Brock stared at his box for a long time. Then he started building.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "normal",
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        },
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "His robot came out wobbly, gray, and with a crooked antenna.",
+      "set": "shop",
+      "cam": "close:brock",
+      "time": "day",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "robot",
+          "holdColor": "#adb5bd"
+        }
+      ]
+    },
+    {
+      "say": "\"It's terrible,\" Brock said. \"But it's mine.\" Nia almost smiled.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "brock",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "happy",
+          "talk": true,
+          "hold": "robot",
+          "holdColor": "#adb5bd"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        }
+      ]
+    },
+    {
+      "say": "Then the shop bell jingled. Someone outside wanted a snowman that walks.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nia",
+          "at": [
+            -1.8,
+            0.5
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "hold": "robot",
+          "holdColor": "#ff922b"
+        },
+        {
+          "id": "brock",
+          "at": [
+            1.8,
+            0.5
+          ],
+          "face": -30,
+          "pose": "shock",
+          "hold": "robot",
+          "holdColor": "#adb5bd"
+        }
+      ],
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            4,
+            0.5
+          ],
+          "size": 1.4
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He swore he built her robot\nThe trophy knew who did..."
+}

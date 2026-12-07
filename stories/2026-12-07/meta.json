@@ -1,18 +1,28 @@
 {
   "date": "2026-12-07",
   "usage": {
-    "input": 7962,
-    "output": 9913,
+    "input": 20394,
+    "output": 43877,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 7504,
-        "output": 8866
+        "input": 7613,
+        "output": 13535
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 458,
-        "output": 1047
+        "input": 939,
+        "output": 2467
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9548,
+        "output": 21734
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 2294,
+        "output": 6141
       }
     ]
   },
@@ -44,7 +54,9 @@
     },
     "length": "mid",
     "hook": "Every sneaky bite tasted WORSE\nWait for Grandma's secret...",
-    "question": "What would the cake taste like if YOU grabbed it?"
+    "question": "What would the cake taste like if YOU grabbed it?",
+    "seconds": 157.20999999999998,
+    "videoId": "xgy-2d_5TgU"
   },
   "x": {
     "title": "She Got Blamed For Stolen Cookies. Then She Hired A Detective!",
@@ -106,5 +118,64 @@
     "question": "Who would YOU call with a phone that reaches the future?",
     "seconds": 55.59000000000001,
     "videoId": "yVQBqm_u-z4"
+  },
+  "c": {
+    "title": "Her Dad Missed Every Play. Then She Got A Magic Key!",
+    "description": "Mila's dad has never made it to a single school play, because his boss won't let him. So she asks Bix for a block key that opens a door to anyone, but it vanishes at midnight.",
+    "tags": [
+      "bix block shop",
+      "magic key",
+      "blocky animation",
+      "school play",
+      "dad and daughter",
+      "funny boss",
+      "christmas story",
+      "animated short",
+      "kids stories",
+      "heartwarming"
+    ],
+    "idea": {
+      "type": "heartwarming",
+      "customer": "Mila, a kid whose dad has missed every school play because his strict boss Mr. Grint never lets him leave his delivery route early",
+      "item": "a glowing orange block key: open any door with it and you step out right next to whoever you're thinking of",
+      "twists": [
+        "Mr. Grint secretly follows Dad through the magic door and tumbles flat onto the stage in the middle of the play. The audience thinks he's part of the show.",
+        "The lonely new girl Penny, whose dad 'never comes to anything', is Mr. Grint's daughter. The next morning he gives everyone Christmas week off and signs up to audition for next year's play."
+      ]
+    },
+    "length": "mid",
+    "hook": "Her dad missed EVERY school play\nThen his boss showed up too...",
+    "question": "Where would YOUR magic key take you?",
+    "seconds": 135.66999999999996,
+    "videoId": "p_UI1wY2h84"
+  },
+  "long": {
+    "title": "He Stole Her Robot. The Trophy Exposed Him! (Full Story)",
+    "description": "Brock stole shy Nia's robot and told the whole class he built it. Bix builds her a golden trophy that only shines for the true maker, but it vanishes at midnight. Will the science fair find out the truth in time?",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "kids story",
+      "science fair",
+      "magic trophy",
+      "stolen robot",
+      "bully gets caught",
+      "karma story",
+      "animated story",
+      "full story"
+    ],
+    "thumbnail": {
+      "shot": 56,
+      "text": "IT KNEW THE TRUTH"
+    },
+    "hook": "He swore he built her robot\nThe trophy knew who did...",
+    "question": "What should Brock build with his box of blocks?",
+    "source": {
+      "date": "2026-12-05",
+      "slot": "a",
+      "videoId": "94rH1JAb4vI"
+    },
+    "seconds": 351.89,
+    "videoId": "a1QZiCW4Qzw"
   }
 }

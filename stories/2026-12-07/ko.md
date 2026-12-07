@@ -78,3 +78,127 @@
 | 13 | He'd answered every call himself. "Great voices, right?" | 그는 걸려 오는 전화를 모두 직접 받았다. "목소리가 정말 근사하지, 그렇지?" |
 | 14 | Then a third phone rang. "Bix? It's you. From tomorrow." | 그때 세 번째 전화가 울렸다. "빅스? 나야. 내일에서 온 너." |
 | 15 | And that's why Bix never calls the future anymore. | 그래서 빅스는 그 뒤로 미래에 더 이상 전화를 걸지 않는다. |
+
+## 쇼츠 c (1분 반~2분 반)
+### 메일라의 아빠는 모든 공연을 놓쳤다. 그런데 마법 열쇠를 얻었다!
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | Mila's dad had missed every school play she'd ever been in. | 메일라의 아빠는 메일라가 출연한 학교 연극을 단 한 번도 빠짐없이 놓쳤다. |
+| 2 | Tonight she was the star. Literally. And Dad worked until nine. | 오늘 밤 메일라는 주인공이었다. 말 그대로. 그런데 아빠는 아홉 시까지 일을 해야 했다. |
+| 3 | His boss, Mr. Grint, counted every minute. "Late again, and you're done!" he barked. | 아빠의 상사 그린트 씨는 분 단위로 시간을 셌다. "또 늦으면 끝이야!" 그가 호통을 쳤다. |
+| 4 | So Mila ran to Bix's Block Shop, where anything is built from blocks. | 그래서 메일라는 빅스 블록 가게로 달려갔다. 그곳에서는 무엇이든 블록으로 만들 수 있었다. |
+| 5 | "It vanishes at midnight," Bix warned. "Every single block." | "자정이 되면 사라져," 빅스가 경고했다. "블록 하나하나 전부 다." |
+| 6 | "I just need my dad at my play. Once," Mila said. | "그냥 아빠가 내 연극에 와 주기만 하면 돼. 딱 한 번만." 메일라가 말했다. |
+| 7 | Bix grinned. "Then you don't need a ticket. You need a key." | 빅스가 씩 웃었다. "그럼 표가 필요한 게 아니라 열쇠가 필요하겠네." |
+| 8 | Click, clack, snap. He built a glowing orange block key. | 딸깍, 덜컥, 찰칵. 그는 빛나는 주황색 블록 열쇠를 만들었다. |
+| 9 | "Open any door with it, and you step out next to whoever you're thinking of." | "아무 문이나 이 열쇠로 열면, 네가 떠올린 사람 바로 옆으로 나갈 수 있어." |
+| 10 | Mila tested it on the fridge door at home. | 메일라는 집에 있는 냉장고 문에 열쇠를 시험해 보았다. |
+| 11 | And stepped out on a snowy street, right next to Dad, still holding her cookie. | 그러자 눈 덮인 거리로 나왔고, 과자를 여전히 손에 든 채 아빠 바로 옆에 서 있었다. |
+| 12 | "Mila?! Did you just climb out of my truck?" Dad gasped. | "메일라?! 방금 내 트럭에서 기어 내린 거니?" 아빠가 숨을 헐떡이며 말했다. |
+| 13 | Then Mr. Grint stomped around the corner. "No kids on my route!" | 그때 그린트 씨가 모퉁이를 쿵쿵거리며 돌아왔다. "내 배송 구역에 아이들은 안 돼!" |
+| 14 | Mila pressed the key into Dad's hand. "Seven o'clock. Any door," she whispered. | 메일라는 열쇠를 아빠 손에 꼭 쥐여 주었다. "일곱 시야. 아무 문이나 돼," 메일라가 속삭였다. |
+| 15 | Nobody noticed Mr. Grint squinting at that glowing key. | 아무도 그린트 씨가 빛나는 열쇠를 눈을 가늘게 뜨고 바라보는 것을 알아채지 못했다. |
+| 16 | At school, the new girl, Penny, stared at the empty chairs. | 학교에서는 전학 온 여자아이 페니가 빈 의자들을 바라보고 있었다. |
+| 17 | "My dad never comes to anything either," Penny sighed. | "우리 아빠도 아무것도 안 와." 페니가 한숨을 쉬었다. |
+| 18 | Seven o'clock. The play began. Dad's chair was still empty. | 일곱 시. 연극이 시작되었다. 아빠의 의자는 여전히 비어 있었다. |
+| 19 | Mila's star wobbled in her hands. | 메일라의 별 모양 소품이 그녀의 손에서 흔들렸다. |
+| 20 | Then the closet door flew open, and in ran Dad, still in uniform! | 그때 벽장문이 활짝 열리더니, 제복을 입은 채로 아빠가 뛰어들어 왔다! |
+| 21 | "That's my dad!" Mila squeaked, forgetting her line. | "우리 아빠다!" 메일라가 대사를 잊은 채 찍찍거리듯 외쳤다. |
+| 22 | But right behind him tumbled Mr. Grint. He slipped and landed flat on the stage. | 그런데 바로 뒤이어 그린트 씨가 굴러들어 왔다. 그는 미끄러져 무대에 납작하게 엎어졌다. |
+| 23 | The whole audience roared. They thought he was part of the show. | 객석 전체가 환호했다. 모두 그가 공연의 일부인 줄 알았다. |
+| 24 | "You!" Mr. Grint growled at Dad. "You are so fi—" | "당신!" 그린트 씨가 아빠에게 으르렁거렸다. "당신은 정말 해고감이—" |
+| 25 | "Dad?! You came!" Penny shouted. | "아빠?! 오셨네요!" 페니가 외쳤다. |
+| 26 | Mr. Grint froze. Penny was his daughter. And he'd never come to one of her plays. | 그린트 씨가 얼어붙었다. 페니는 그의 딸이었다. 그리고 그는 딸의 연극에 한 번도 와 본 적이 없었다. |
+| 27 | He stood beside Dad. And clapped louder than anyone. | 그는 아빠 옆에 섰다. 그리고 누구보다도 크게 박수를 쳤다. |
+| 28 | At midnight, the key crumbled into sparkles. | 자정이 되자 열쇠는 반짝이는 가루가 되어 부서졌다. |
+| 29 | The next morning, a note was taped to the front door. | 다음 날 아침, 현관문에 쪽지 한 장이 붙어 있었다. |
+| 30 | "Christmas week off for everyone," Dad read. "P.S. I'm auditioning for next year's play." | "모두에게 크리스마스 주간 휴무," 아빠가 읽었다. "추신: 내년 연극 오디션에 지원할 거예요." |
+| 31 | Bix's Block Shop keeps one spare key. For dads who miss plays. | 빅스 블록 가게에는 여분의 열쇠가 하나 보관되어 있다. 공연을 놓친 아빠들을 위한 열쇠다. |
+
+## 롱폼
+### He Stole Her Robot. 트로피가 그의 정체를 드러냈다! (전체 이야기)
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | In one second, the golden trophy went dark in Brock's hands. | 순식간에 황금 트로피가 브록의 손에서 어두워졌다. |
+| 2 | And the whole science fair gasped. | 그러자 과학 박람회장 전체가 숨을 헉 들이켰다. |
+| 3 | One day earlier... | 하루 전... |
+| 4 | This is Bix's Block Shop. Ask for anything, and Bix builds it out of blocks. | 여기는 빅스의 블록 가게야. 무엇이든 부탁하면, 빅스가 블록으로 만들어 주지. |
+| 5 | "One giant chocolate cookie, please!" Jojo said. | "초콜릿 쿠키 엄청 큰 걸로 하나 주세요!" 조조가 말했다. |
+| 6 | Bix built one. It was bigger than Jojo's head. | 빅스가 쿠키를 만들었다. 조조의 머리보다 더 컸다. |
+| 7 | "Remember," Bix said, "everything I build vanishes at midnight." | "기억해," 빅스가 말했다. "내가 만든 건 모두 자정에 사라져." |
+| 8 | Jojo grinned. "Then I'll save it for breakfast." | 조조가 씨익 웃었다. "그럼 아침으로 남겨 둬야겠다." |
+| 9 | At midnight, Jojo's breakfast went poof. | 자정이 되자, 조조의 아침 식사는 펑 하고 사라졌다. |
+| 10 | That same morning, a girl named Nia sat alone in class. | 바로 그날 아침, 니아라는 소녀가 교실에서 혼자 앉아 있었다. |
+| 11 | Nia was shy. She almost never talked. But she loved to build. | 니아는 수줍음이 많아서 거의 말을 하지 않았다. 하지만 만드는 것을 무척 좋아했다. |
+| 12 | For six weeks, she built a little orange robot in her room. She named it Sprocket. | 여섯 주 동안, 니아는 방에서 작은 주황색 로봇을 만들었다. 이름은 스프라켓이라고 지었다. |
+| 13 | She built it from a box of blocks a kind boy gave her last summer. | 그 로봇은 지난여름 친절한 소년이 준 블록 상자로 만든 것이었다. |
+| 14 | Sprocket had a crooked antenna, because Nia ran out of straight blocks. | 스프라켓의 안테나는 삐뚤어져 있었다. 니아에게 곧은 블록이 다 떨어졌기 때문이다. |
+| 15 | "Tomorrow, you win the science fair," she whispered. | "내일은 네가 과학 박람회에서 이기는 거야." 니아가 속삭였다. |
+| 16 | But at recess, Brock spotted Sprocket peeking out of her backpack. | 그런데 쉬는 시간에 브록이 니아의 가방 밖으로 빼꼼 나온 스프라켓을 발견했다. |
+| 17 | "Cool robot. Mine now," Brock said, and grabbed it. | "멋진 로봇인데. 이제 내 거다," 브록이 말하며 로봇을 낚아챘다. |
+| 18 | Then he showed the whole class. "Look what I built!" | 그러고는 반 아이들 모두에게 보여 줬다. "내가 만든 거 좀 봐!" |
+| 19 | "That's mine!" Nia said. But her voice came out tiny. | "그거 내 거야!" 니아가 말했다. 하지만 목소리가 아주 작게 나왔다. |
+| 20 | Ms. Reed frowned. "Brock is holding it, Nia. Do you have proof?" | 리드 선생님이 얼굴을 찌푸렸다. "브록이 들고 있잖니, 니아. 증거 있어?" |
+| 21 | She didn't. Brock just smirked. | 니아에게는 증거가 없었다. 브록은 그저 히죽 웃었다. |
+| 22 | Nia had one day to prove the robot was hers. | 니아에게는 로봇이 자기 것임을 증명할 하루가 있었다. |
+| 23 | So after school, she ran all the way down Maple Street. | 그래서 방과 후, 니아는 메이플 거리를 끝까지 뛰어갔다. |
+| 24 | Straight into Bix's Block Shop, where every build vanishes at midnight. | 곧장 빅스의 블록 가게로 달려갔다. 그곳에서 만든 것은 모두 자정에 사라진다. |
+| 25 | "I need proof!" Nia cried. "Brock stole my robot!" | "증거가 필요해요!" 니아가 외쳤다. "브록이 제 로봇을 훔쳤어요!" |
+| 26 | "Tell me everything," Bix said, leaning on the counter. | "모두 말해 보렴," 빅스가 카운터에 기대며 말했다. |
+| 27 | "It's orange," Nia sniffed. "With a crooked antenna." | "주황색이에요," 니아가 훌쩍이며 말했다. "안테나가 삐뚤어져 있고요." |
+| 28 | Bix's eyebrows shot up. "Orange blocks? Crooked antenna? Hmm. Interesting." | 빅스의 눈썹이 번쩍 올라갔다. "주황색 블록에 삐뚤어진 안테나? 흠. 흥미롭구나." |
+| 29 | Then he cracked his knuckles. "I've got just the thing." | 그러더니 손가락 마디를 우두둑 풀었다. "딱 맞는 게 있지." |
+| 30 | Blocks flew. Blocks spun. Blocks clicked together in a blur of gold. | 블록이 날아다쳤다. 블록이 빙글빙글 돌았다. 황금빛 속에서 블록들이 딸깍딸깍 순식간에 맞물렸다. |
+| 31 | Bix built a golden trophy. "It shines only for the true maker." | 빅스가 황금 트로피를 만들었다. "이건 진짜 만든 사람에게만 빛나지." |
+| 32 | "And if a liar holds it," Bix added, "it gets heavy. Very heavy." | "그리고 거짓말쟁이가 들면," 빅스가 덧붙였다. "무거워지지. 아주 많이 무거워." |
+| 33 | Nia picked it up. It felt light as a feather in her hands. | 니아가 트로피를 집어 들었다. 손에 쥐니 깃털처럼 가벼웠다. |
+| 34 | "It's gone at midnight," Bix said. "So don't wait too long." | "자정이 되면 사라진단다," 빅스가 말했다. "그러니 너무 오래 기다리지 마." |
+| 35 | On the way to school, the trophy glowed every time Nia held it high. | 학교로 가는 길, 니아가 트로피를 높이 들 때마다 트로피가 빛났다. |
+| 36 | Jojo tried it. It stayed plain gold. "Huh. Guess I didn't build anything today." | 조조도 해 보았다. 트로피는 그냥 평범한 금빛 그대로였다. "흠. 오늘은 내가 아무것도 만들지 않았나 보네." |
+| 37 | At six o'clock, Nia slipped into the classroom early for the fair. | 여섯 시에 니아는 박람회 준비를 위해 일찍 교실에 몰래 들어갔다. |
+| 38 | Brock's backpack sat on the floor, wide open. Sprocket was peeking out. | 브록의 가방이 바닥에 활짝 열린 채 놓여 있었다. 스프라켓이 밖으로 빼꼼 나와 있었다. |
+| 39 | Nobody was looking. She could grab Sprocket and run. | 아무도 보고 있지 않았다. 스프라켓을 잡고 달아날 수도 있었다. |
+| 40 | But then Brock could call HER the thief. And who would believe shy Nia? | 하지만 그러면 브록이 오히려 니아를 도둑이라고 부를 것이다. 수줍음 많은 니아의 말을 누가 믿어 줄까? |
+| 41 | She tucked Sprocket back in. "Not like this," she whispered. | 니아는 스프라켓을 다시 가방에 넣었다. "이런 식은 안 돼." 니아가 속삭였다. |
+| 42 | "Hey! Get away from my stuff!" Brock yelled from the doorway. | "야! 내 물건에서 떨어져!" 브록이 문가에서 소리쳤다. |
+| 43 | Then he saw the golden trophy, and his eyes went huge. | 그러다 황금 트로피를 보고, 브록의 눈이 휘둥그레졌다. |
+| 44 | He ran to Ms. Reed. "Nia's snooping in my bag! She's just jealous!" | 브록은 리드 선생님에게 달려갔다. "니아가 제 가방을 뒤지고 있어요! 그냥 질투하는 거예요!" |
+| 45 | Ms. Reed sighed. "Nia, maybe you should sit this fair out." | 리드 선생님이 한숨을 쉬었다. "니아, 이번 박람회는 참가하지 않는 게 좋겠구나." |
+| 46 | Nia's heart sank. She walked out into the sunset, all alone. | 니아의 마음이 무너져 내렸다. 니아는 혼자서 노을 속으로 걸어 나갔다. |
+| 47 | Six hours until midnight. Then her only proof would be gone forever. | 자정까지 여섯 시간. 그러면 니아의 유일한 증거도 영원히 사라지고 말 것이다. |
+| 48 | "Maybe nobody will ever believe me," she sniffed. | "아무도 날 믿어 주지 않을지도 몰라," 니아가 훌쩍였다. |
+| 49 | Then the trophy got warm in her hands. Just a little. Like it was saying: go. | 그때 트로피가 손 안에서 따뜻해졌다. 아주 조금. 마치 "가!"라고 말하는 것처럼. |
+| 50 | Nia wiped her eyes. She stood up. And she ran. | 니아는 눈물을 닦았다. 일어섰다. 그리고 달렸다. |
+| 51 | The fair had already started. Brock stood by Sprocket with a giant grin. | 박람회는 이미 시작되어 있었다. 브록은 스프라켓 옆에 서서 활짝 웃고 있었다. |
+| 52 | "Ms. Reed!" Nia gasped. "Can the prize be this trophy? Please?" | "리드 선생님!" 니아가 숨을 몰아쉬며 말했다. "상을 이 트로피로 주실 수 있나요? 제발요!" |
+| 53 | It was the shiniest trophy Ms. Reed had ever seen. "Well... why not?" | 리드 선생님이 여태껏 본 중 가장 반짝이는 트로피였다. "음... 그럼 안 될 이유가 있나?" |
+| 54 | Four hours left. Ms. Reed raised it for best robot. | 남은 시간은 네 시간. 리드 선생님이 최고의 로봇상으로 트로피를 높이 들어 올렸다. |
+| 55 | "And this goes to the kid who built this robot!" | "그리고 이 상은 이 로봇을 만든 아이에게 주겠어요!" |
+| 56 | Brock snatched it. "Mine! I built that robot!" | 브록이 트로피를 낚아챘다. "내 거야! 로봇은 내가 만들었어!" |
+| 57 | The trophy went dark. And heavy. Really, really heavy. | 트로피가 어두워졌다. 그리고 무거워졌다. 정말, 정말 무거워졌다. |
+| 58 | Brock wobbled. He wobbled more. Then he fell flat on his back. | 브록이 휘청거렸다. 더 휘청거렸다. 그러다 벌러덩 뒤로 넘어졌다. |
+| 59 | "Get it off me!" Brock squeaked. "It weighs a million pounds!" | "이거 치워 줘!" 브록이 찍찍거렸다. "백만 파운드는 될 것 같아!" |
+| 60 | The whole class burst out laughing. Even Ms. Reed bit her lip. | 반 아이들 모두가 웃음을 터뜨렸다. 리드 선생님마저 입술을 깨물었다. |
+| 61 | Then Nia touched it, and it blazed like a tiny sun. | 그때 니아가 트로피를 만지자, 작은 태양처럼 환하게 타오르듯 빛났다. |
+| 62 | She lifted it with one finger. Light as a feather. | 니아는 손가락 하나로 트로피를 들어 올렸다. 깃털처럼 가벼웠다. |
+| 63 | "Well, that settles it," Ms. Reed said, smiling. | "그럼 이제 확실하네," 리드 선생님이 미소 지으며 말했다. |
+| 64 | She handed Sprocket back. "Nia, I'm sorry I didn't believe you." | 선생님은 스프라켓을 돌려주었다. "니아, 너를 믿어 주지 못해서 미안하구나." |
+| 65 | Nia hugged Sprocket so tight, the crooked antenna wiggled. | 니아는 스프라켓을 꼭 끌어안았고, 삐뚤어진 안테나가 흔들렸다. |
+| 66 | Brock tiptoed toward the door, red as a tomato. | 브록은 토마토처럼 새빨개진 얼굴로 살금살금 문 쪽으로 걸어갔다. |
+| 67 | "Dude," Jojo whispered. "Even the trophy knew." | "야," 조조가 속삭였다. "트로피도 다 알고 있었네." |
+| 68 | At midnight, the trophy melted into sparkles. Nia hugged her robot. | 자정이 되자 트로피는 반짝이는 가루가 되어 녹아 사라졌다. 니아는 로봇을 끌어안았다. |
+| 69 | But wait. Sprocket was made of blocks too. Why didn't it vanish? | 그런데 잠깐. 스프라켓도 블록으로 만들어졌잖아. 그런데 왜 사라지지 않았을까? |
+| 70 | Next morning, Brock stomped into the shop. "Build ME a robot!" | 다음 날 아침, 브록이 가게에 쿵쾅거리며 들어왔다. "나한테 로봇 만들어 줘!" |
+| 71 | Bix handed him a box of blocks. "Sure. You build it." | 빅스가 블록 상자를 건넸다. "그래. 네가 직접 만들렴." |
+| 72 | "No way," Brock groaned. "Your stuff vanishes at midnight!" | "말도 안 돼," 브록이 투덜거렸다. "여기 물건은 자정에 다 사라지잖아요!" |
+| 73 | "Only what I build vanishes," Bix said. "What YOU build stays forever." | "내가 만든 것만 사라지지," 빅스가 말했다. "네가 만든 것은 영원히 남는단다." |
+| 74 | Just then, Nia walked in with Sprocket. Bix gave her a wink. | 바로 그때, 니아가 스프라켓을 들고 들어왔다. 빅스가 니아에게 윙크를 했다. |
+| 75 | "Remember that kid who gave you a box of blocks last summer?" Bix asked. | "지난여름에 너에게 블록 상자를 준 아이 기억하니?" 빅스가 물었다. |
+| 76 | Nia gasped. That kid was Bix! Sprocket was his blocks, but her build. | 니아가 숨을 헉 들이켰다. 그 아이가 바로 빅스였구나! 스프라켓은 빅스의 블록이지만, 만든 것은 니아였다. |
+| 77 | That's why the trophy blazed so bright. It knew every single block she placed. | 그래서 트로피가 그토록 환하게 빛났던 것이다. 트로피는 니아가 놓은 블록 하나하나를 모두 알고 있었다. |
+| 78 | Brock stared at his box for a long time. Then he started building. | 브록은 자기 상자를 한참 바라보았다. 그러고 나서 만들기 시작했다. |
+| 79 | His robot came out wobbly, gray, and with a crooked antenna. | 그의 로봇은 비틀비틀하고, 회색이며, 안테나까지 삐뚤어진 채로 완성되었다. |
+| 80 | "It's terrible," Brock said. "But it's mine." Nia almost smiled. | "엉망이야," 브록이 말했다. "그래도 내 거야." 니아가 거의 웃을 뻔했다. |
+| 81 | Then the shop bell jingled. Someone outside wanted a snowman that walks. | 그때 가게 종이 딸랑거렸다. 밖에서 누군가 걸어 다니는 눈사람을 원하고 있었다. |
