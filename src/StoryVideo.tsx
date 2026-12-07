@@ -52,6 +52,27 @@ const TopText: React.FC<{ text: string; s: number }> = ({ text, s }) => {
   )
 }
 
+// 반전 컷 첫 0.7초: 가장자리에서 가운데로 몰리는 만화 집중선
+const SpeedLines: React.FC<{ w: number; h: number; q: number }> = ({ w, h, q }) => {
+  const n = 46
+  const cx = w / 2, cy = h * 0.42
+  const R = Math.hypot(w, h)
+  const lines = Array.from({ length: n }, (_, i) => {
+    const a = (i / n) * Math.PI * 2 + ((i * 37) % 7) * 0.02
+    const inner = R * (0.28 + ((i * 13) % 5) * 0.03)
+    const wd = 6 + ((i * 7) % 4) * 5
+    const x0 = cx + Math.cos(a) * inner, y0 = cy + Math.sin(a) * inner
+    const x1 = cx + Math.cos(a - 0.012 * wd / 6) * R, y1 = cy + Math.sin(a - 0.012 * wd / 6) * R
+    const x2 = cx + Math.cos(a + 0.012 * wd / 6) * R, y2 = cy + Math.sin(a + 0.012 * wd / 6) * R
+    return `M${x0},${y0} L${x1},${y1} L${x2},${y2} Z`
+  })
+  return (
+    <svg width={w} height={h} style={{ position: 'absolute', inset: 0, opacity: 0.85 * (1 - q) }}>
+      <path d={lines.join(' ')} fill="#ffffff" />
+    </svg>
+  )
+}
+
 export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
   const frame = useCurrentFrame()
   const { fps, width, height } = useVideoConfig()
@@ -63,7 +84,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
 
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <ThreeCanvas width={width} height={height} shadows="soft" camera={{ fov: height > width ? 50 : 38, near: 0.1, far: 120 }}>
+      <ThreeCanvas width={width} height={height} shadows="soft" camera={{ fov: height > width ? (timeline.look === 'plastic' ? 54 : 50) : 38, near: 0.1, far: 120 }}>
        <LookCtx.Provider value={timeline.look === 'plastic' ? 'plastic' : 'pixel'}>
         <CameraRig pos={cam.pos} look={cam.look} />
         <SetScene set={shot.set} time={shot.time} snow={shot.weather === 'snow'} t={t} />
@@ -86,6 +107,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
         ) : null}
        </LookCtx.Provider>
       </ThreeCanvas>
+      {shot.punch && lt < 0.7 ? <SpeedLines w={width} h={height} q={lt / 0.7} /> : null}
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}
       {chunk && !timeline.clean ? <Caption key={chunk.start} text={chunk.text} s={s} age={Math.round((lt - chunk.start) * fps)} /> : null}
       {(timeline.music ?? []).map((m, i) => {

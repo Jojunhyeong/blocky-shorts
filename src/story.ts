@@ -2,7 +2,7 @@
 // 렌더러는 프레임마다 이 함수들만 부른다(같은 프레임이면 언제나 같은 그림).
 import type { Vec3 } from './timeline'
 
-export type SetName = 'street' | 'room' | 'park' | 'shop' | 'school' | 'kitchen'
+export type SetName = 'street' | 'room' | 'park' | 'shop' | 'school' | 'kitchen' | 'city'
 export type Gesture = 'idle' | 'walk' | 'run' | 'cry' | 'shock' | 'point' | 'wave' | 'cheer' | 'sad' | 'hug' | 'vanish' | 'angry' | 'laugh' | 'eat' | 'sleep' | 'fall'
 export type Mood = 'normal' | 'happy' | 'sad' | 'shock' | 'cry' | 'angry' | 'sleep'
 
@@ -12,7 +12,7 @@ export interface CastMember {
   shirt: string
   pants: string
   hair?: string
-  hairStyle?: 'short' | 'long' | 'none'
+  hairStyle?: 'short' | 'long' | 'bob' | 'spiky' | 'bun' | 'curly' | 'none'
   hoodie?: boolean
   kind?: 'person' | 'dog' | 'cat' | 'bird' // 기본 person
   size?: number // 크기 배율(강아지 새끼 0.7 등)

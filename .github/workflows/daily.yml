@@ -1,13 +1,13 @@
 name: daily episode
 
-# 매일 한국 시간 낮 12시 23분(UTC 03:23)에 하루치 이야기를 만들어 올린다. 공개는 미국 시간에 맞춘 예약.
+# 하루치 이야기를 만들어 올린다. 공개는 미국 시간에 맞춘 예약(daily.mjs 의 SLOTS).
 # Actions 탭 → daily episode → Run workflow 로 손으로도 돌릴 수 있다(시험할 때는 no_upload 체크).
 on:
   schedule:
-    # GitHub 의 예약 실행은 정각에 몰려 몇 시간씩 늦는다(2026-12-06 19:00 예약이 03:35 에 돎).
-    # 정각을 피해 한낮에 돌리고, 늦거나 실패하면 오후에 한 번 더 돈다(이미 올린 편은 건너뜀).
-    - cron: '23 3 * * *'
-    - cron: '41 7 * * *'
+    # GitHub 의 예약 실행은 몇 시간씩 늦거나 통째로 건너뛴다(2026-12-06 은 8시간 반 늦음, 12-07 은 두 번 다 안 돎).
+    # 그래서 매시간 돌고, check 가 오늘 할 일이 남았는지 보고(30초) 남았을 때만 만든다.
+    # 이미 올린 편은 건너뛰므로 실패해도 다음 시간에 남은 것만 이어서 한다.
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       no_upload:
@@ -47,7 +47,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      todo: ${{ steps.todo.outputs.todo }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: todo
+        name: 오늘 할 일이 남았나
+        run: node tools/todo.mjs
+
   episode:
+    needs: check
+    if: github.event_name == 'workflow_dispatch' || needs.check.outputs.todo == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:

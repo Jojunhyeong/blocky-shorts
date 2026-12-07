@@ -3,7 +3,7 @@ import { BoxGeometry, EdgesGeometry } from 'three'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import { useLook } from './style'
 import type { Vec3 } from './timeline'
-import { blockTexture, type PixelKind } from './pixel'
+import { blockTexture, smoothTexture, type PixelKind } from './pixel'
 
 // 네모 하나: 단색 또는 픽셀 질감 + 옅은 테두리 선(블록 느낌)
 // pixel 을 주면 1칸에 16픽셀 밀도로 질감을 입힌다
@@ -42,7 +42,7 @@ const PlasticBlock: React.FC<{ size: Vec3; color: string; position: Vec3; shadow
   const [w, h, d] = size
   const r = Math.min(0.09, Math.min(w, h, d) * 0.18)
   const box = useMemo(() => new RoundedBoxGeometry(w, h, d, 3, r), [w, h, d, r])
-  const map = pixel && !SMOOTH.includes(pixel) ? blockTexture(pixel, color, Math.max(1, Math.round(Math.max(w, d))), Math.max(1, Math.round(h))) : null
+  const map = pixel && !SMOOTH.includes(pixel) ? smoothTexture(pixel, color, Math.max(1, Math.round(Math.max(w, d) / 2)), Math.max(1, Math.round(h / 2))) : null
   return (
     <mesh geometry={box} position={position} castShadow={shadow} receiveShadow>
       <meshStandardMaterial color={map ? '#ffffff' : color} map={map} roughness={0.55} metalness={0} emissive={emissive ?? '#000000'} emissiveIntensity={emissive ? 1.4 : 0} />

@@ -1,7 +1,8 @@
 import React, { createContext, useContext, useLayoutEffect, useMemo, useRef } from 'react'
-import { BoxGeometry, CanvasTexture, InstancedMesh, MeshBasicMaterial, Object3D, SRGBColorSpace } from 'three'
+import { BoxGeometry, CanvasTexture, InstancedMesh, MeshBasicMaterial, Object3D, RepeatWrapping, SRGBColorSpace } from 'three'
 import { Block } from './Block'
-import { blockTexture, type PixelKind } from './pixel'
+import { blockTexture, smoothTexture, type PixelKind } from './pixel'
+import { useLook } from './style'
 import type { SetName } from './story'
 import type { Vec3 } from './timeline'
 
@@ -17,12 +18,13 @@ const useEnv = () => useContext(EnvCtx)
 
 const Floor: React.FC<{ color: string; kind?: PixelKind; size?: number; y?: number; outdoor?: boolean }> = ({ color, kind = 'grass', size = 60, y = 0, outdoor }) => {
   const { snow } = useEnv()
+  const look = useLook()
   const c = outdoor && snow ? '#eef3f8' : color
   const k = outdoor && snow ? 'noise' : kind
   return (
     <mesh position={[0, y - 0.5, 0]} receiveShadow>
       <boxGeometry args={[size, 1, size]} />
-      <meshLambertMaterial map={blockTexture(k, c, size, size)} />
+      {look === 'plastic' ? <meshStandardMaterial map={smoothTexture(k, c, size / 2, size / 2)} roughness={0.85} /> : <meshLambertMaterial map={blockTexture(k, c, size, size)} />}
     </mesh>
   )
 }
@@ -164,6 +166,7 @@ const Street: React.FC = () => {
     <>
       <Lights sky="#8fd3ff" />
       <NightSky />
+      <Clouds />
       <Floor color="#6fcf5a" outdoor />
       <Block size={[80, 0.1, 4.5]} color="#ced4da" position={[0, 0.05, -1.5]} edges={false} shadow={false} pixel="stone" />
       <Block size={[80, 0.1, 6]} color="#5c636a" position={[0, 0.04, 4.5]} edges={false} shadow={false} pixel="noise" />
@@ -196,6 +199,7 @@ const Park: React.FC = () => (
   <>
     <Lights sky="#9fdcff" />
     <NightSky />
+    <Clouds />
     <Floor color="#7bd365" outdoor />
     <Block size={[3.4, 0.08, 60]} color="#e9c46a" position={[7.5, 0.04, 0]} edges={false} shadow={false} pixel="stone" />
     <Bench x={0} />
@@ -360,11 +364,119 @@ const Kitchen: React.FC = () => (
   </>
 )
 
+// 하늘의 구름(플라스틱 화풍, 낮·저녁만). 둥근 덩어리 몇 개를 멀리 띄운다
+const Clouds: React.FC = () => {
+  const look = useLook()
+  const { time } = useEnv()
+  if (look !== 'plastic' || time === 'night') return null
+  const puffs: [number, number, number, number][] = [[-18, 17, -34, 1.2], [-4, 20, -38, 1], [12, 16, -33, 1.4], [24, 19, -36, 0.9], [-28, 14, -30, 0.8]]
+  return (
+    <>
+      {puffs.map(([x, y, z, k], i) => (
+        <group key={i} position={[x, y, z]} scale={k}>
+          <Block size={[5, 1.6, 2]} color="#ffffff" shadow={false} />
+          <Block size={[2.6, 1.8, 2]} color="#ffffff" position={[-0.8, 0.9, 0]} shadow={false} />
+          <Block size={[2, 1.4, 2]} color="#ffffff" position={[1.3, 0.7, 0]} shadow={false} />
+        </group>
+      ))}
+    </>
+  )
+}
+
+// 유리창 격자 질감(빌딩)
+const windowTex = new Map<string, CanvasTexture>()
+function windows(color: string, lit: boolean, rx: number, ry: number) {
+  const key = `${color}|${lit}|${rx}|${ry}`
+  const hit = windowTex.get(key)
+  if (hit) return hit
+  const c = document.createElement('canvas')
+  c.width = c.height = 64
+  const g = c.getContext('2d')!
+  g.fillStyle = color
+  g.fillRect(0, 0, 64, 64)
+  g.fillStyle = lit ? '#ffe08a' : '#9fd3ff'
+  g.fillRect(8, 10, 48, 40)
+  g.fillStyle = lit ? '#fff3c4' : '#d6eeff'
+  g.fillRect(10, 12, 14, 36)
+  const t = new CanvasTexture(c)
+  t.wrapS = t.wrapT = RepeatWrapping
+  t.repeat.set(rx, ry)
+  t.colorSpace = SRGBColorSpace
+  windowTex.set(key, t)
+  return t
+}
+
+const Tower: React.FC<{ x: number; z: number; w: number; h: number; color: string }> = ({ x, z, w, h, color }) => {
+  const { time } = useEnv()
+  const lit = time === 'night'
+  const tex = windows(color, lit, Math.round(w / 1.6), Math.round(h / 1.8))
+  return (
+    <group position={[x, 0, z]}>
+      <mesh position={[0, h / 2, 0]} castShadow receiveShadow>
+        <boxGeometry args={[w, h, w * 0.8]} />
+        <meshStandardMaterial map={tex} roughness={0.35} metalness={0.1} emissive={lit ? '#ffd76a' : '#000000'} emissiveMap={lit ? tex : null} emissiveIntensity={lit ? 0.6 : 0} />
+      </mesh>
+      <Block size={[w + 0.3, 0.4, w * 0.8 + 0.3]} color="#dee2e6" position={[0, h + 0.2, 0]} />
+    </group>
+  )
+}
+
+// 블록 자동차(둥근 차체, 창문, 바퀴)
+export const Car: React.FC<{ x: number; z: number; color: string; flip?: boolean }> = ({ x, z, color, flip }) => (
+  <group position={[x, 0, z]} rotation={[0, flip ? Math.PI : 0, 0]}>
+    <Block size={[3.6, 0.9, 1.7]} color={color} position={[0, 0.75, 0]} />
+    <Block size={[2, 0.8, 1.55]} color={color} position={[-0.2, 1.55, 0]} />
+    <Block size={[1.9, 0.6, 1.6]} color="#a5d8ff" position={[-0.2, 1.55, 0]} />
+    {[[-1.15, 0.85], [1.15, 0.85], [-1.15, -0.85], [1.15, -0.85]].map(([wx, wz], i) => (
+      <Block key={i} size={[0.7, 0.7, 0.3]} color="#212529" position={[wx, 0.35, wz]} />
+    ))}
+    <Block size={[0.12, 0.25, 0.5]} color="#fff3bf" position={[1.82, 0.85, 0.5]} edges={false} />
+    <Block size={[0.12, 0.25, 0.5]} color="#fff3bf" position={[1.82, 0.85, -0.5]} edges={false} />
+  </group>
+)
+
+// 도심 거리: 뒤로 고층 빌딩, 보도(z -3.7~0.6), 노란 중앙선 도로(z 1.5~7.5), 길가에 차
+const City: React.FC = () => {
+  const towers = [
+    { w: 6, h: 18, c: '#5c7cfa' }, { w: 5, h: 12, c: '#ced4da' }, { w: 7, h: 24, c: '#4c6ef5' },
+    { w: 5, h: 14, c: '#f1f3f5' }, { w: 6, h: 20, c: '#748ffc' }, { w: 5, h: 11, c: '#e9ecef' }, { w: 6, h: 16, c: '#91a7ff' },
+  ]
+  let x = -24
+  return (
+    <>
+      <Lights sky="#8ecbff" />
+      <NightSky />
+      <Clouds />
+      <Floor color="#7bd365" outdoor />
+      <Block size={[80, 0.12, 4.3]} color="#dee2e6" position={[0, 0.06, -1.55]} edges={false} shadow={false} pixel="stone" />
+      <Block size={[80, 0.2, 0.25]} color="#adb5bd" position={[0, 0.1, 0.62]} edges={false} shadow={false} />
+      <Block size={[80, 0.1, 6.8]} color="#495057" position={[0, 0.05, 4.5]} edges={false} shadow={false} />
+      <Block size={[80, 0.11, 0.12]} color="#fcc419" position={[0, 0.06, 4.38]} edges={false} shadow={false} />
+      <Block size={[80, 0.11, 0.12]} color="#fcc419" position={[0, 0.06, 4.62]} edges={false} shadow={false} />
+      {[-30, -20, -10, 0, 10, 20, 30].map((lx) => (
+        <Block key={lx} size={[3, 0.11, 0.15]} color="#f8f9fa" position={[lx, 0.06, 2.6]} edges={false} shadow={false} />
+      ))}
+      {towers.map((t, i) => {
+        const tx = x + t.w / 2
+        x += t.w + 1.2
+        return <Tower key={i} x={tx} z={-9 - (i % 2) * 2} w={t.w} h={t.h} color={t.c} />
+      })}
+      <Lamp x={-6} z={-3.4} />
+      <Lamp x={7} z={-3.4} />
+      <Tree at={[-13, 0, -3.6]} s={0.7} />
+      <Tree at={[14, 0, -3.6]} s={0.7} />
+      <Car x={-9} z={2.0} color="#e03131" />
+      <Car x={10} z={2.0} color="#1c7ed6" flip />
+      <Car x={3} z={6.6} color="#fab005" flip />
+    </>
+  )
+}
+
 export const SetScene: React.FC<{ set: SetName; time?: TimeOfDay; snow?: boolean; t: number }> = ({ set, time = 'day', snow = false, t }) => {
   const indoor = set === 'room' || set === 'shop' || set === 'school' || set === 'kitchen'
   return (
     <EnvCtx.Provider value={{ time, snow: snow && !indoor, t }}>
-      {set === 'room' ? <Room /> : set === 'park' ? <Park /> : set === 'shop' ? <Shop /> : set === 'school' ? <School /> : set === 'kitchen' ? <Kitchen /> : <Street />}
+      {set === 'room' ? <Room /> : set === 'park' ? <Park /> : set === 'city' ? <City /> : set === 'shop' ? <Shop /> : set === 'school' ? <School /> : set === 'kitchen' ? <Kitchen /> : <Street />}
       <Snowfall />
     </EnvCtx.Provider>
   )

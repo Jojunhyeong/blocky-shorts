@@ -180,3 +180,74 @@ export function faceTexture(skin: string, mood: Mood, talkOpen: boolean, tearSte
   cache.set(key, t)
   return t
 }
+
+// 플라스틱 화풍용 매끈한 질감: 칸 하나에 128픽셀, 부드러운 필터. 대비는 낮게, 줄눈만 또렷하게
+const smoothCache = new Map<string, Texture>()
+export function smoothTexture(kind: PixelKind, color: string, rx = 1, ry = 1): Texture {
+  const key = `${kind}|${color}|${rx.toFixed(2)}|${ry.toFixed(2)}`
+  const hit = smoothCache.get(key)
+  if (hit) return hit
+  const S = 128
+  const c = document.createElement('canvas')
+  c.width = c.height = S
+  const g = c.getContext('2d')!
+  const r = rng(kind.length * 131 + parseInt(color.slice(1), 16))
+  g.fillStyle = color
+  g.fillRect(0, 0, S, S)
+  const line = (x0: number, y0: number, x1: number, y1: number, col: string, w = 2) => {
+    g.strokeStyle = col
+    g.lineWidth = w
+    g.beginPath()
+    g.moveTo(x0, y0)
+    g.lineTo(x1, y1)
+    g.stroke()
+  }
+  if (kind === 'planks') {
+    for (let i = 0; i < 4; i++) {
+      g.fillStyle = shade(color, 0.94 + r() * 0.12)
+      g.fillRect(0, i * 32, S, 32)
+      line(0, i * 32 + 1, S, i * 32 + 1, shade(color, 0.7), 2)
+      const x = ((i * 53) % S) + 20
+      line(x, i * 32, x, i * 32 + 32, shade(color, 0.78), 2)
+    }
+  } else if (kind === 'brick') {
+    for (let row = 0; row < 4; row++) {
+      for (let k = -1; k < 3; k++) {
+        g.fillStyle = shade(color, 0.92 + r() * 0.14)
+        g.fillRect(k * 64 + (row % 2) * 32 + 2, row * 32 + 2, 60, 28)
+      }
+    }
+    g.globalCompositeOperation = 'destination-over'
+    g.fillStyle = shade(color, 1.35)
+    g.fillRect(0, 0, S, S)
+    g.globalCompositeOperation = 'source-over'
+  } else if (kind === 'stone') {
+    for (let y = 0; y < 2; y++)
+      for (let x = 0; x < 2; x++) {
+        g.fillStyle = shade(color, 0.95 + r() * 0.1)
+        g.fillRect(x * 64 + 1, y * 64 + 1, 62, 62)
+      }
+    line(0, 0, S, 0, shade(color, 0.8), 2)
+    line(0, 64, S, 64, shade(color, 0.8), 2)
+    line(0, 0, 0, S, shade(color, 0.8), 2)
+    line(64, 0, 64, S, shade(color, 0.8), 2)
+  } else if (kind === 'grass') {
+    for (let i = 0; i < 18; i++) {
+      g.fillStyle = shade(color, 0.94 + r() * 0.1)
+      g.globalAlpha = 0.5
+      g.beginPath()
+      g.arc(r() * S, r() * S, 10 + r() * 22, 0, Math.PI * 2)
+      g.fill()
+    }
+    g.globalAlpha = 1
+  } else if (kind === 'log') {
+    for (let x = 0; x < S; x += 16) line(x, 0, x, S, shade(color, 0.85), 3)
+  }
+  const t = new CanvasTexture(c)
+  t.wrapS = t.wrapT = RepeatWrapping
+  t.repeat.set(rx, ry)
+  t.colorSpace = SRGBColorSpace
+  t.anisotropy = 8
+  smoothCache.set(key, t)
+  return t
+}

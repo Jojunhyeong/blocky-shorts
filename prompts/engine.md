@@ -39,6 +39,7 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 - `shop` — Bix's Block Shop. Bix stands behind the counter at `[0, -2.3]` (x between -1 and 1). Customers stand in front of the counter at z 0 to 0.6, x -2.5 to 2.5. **Never place anyone at z -1.9 to -0.5** (that is the counter). Good for: opening, the ask, building, the ending.
 - `street` — a town street with houses. Sidewalk z -3 to 0.8, road z 1.5 to 7. Walk along x.
 - `park` — grass, trees and a bench. Sit on the bench with `"sit": true` at z -0.25, x -2 to 2. Open grass at z 0 to 4.
+- `city` — a busy downtown street: tall glass towers behind, a sidewalk (people stand at z -3 to 0), a road with yellow center lines (z 1.5 to 7.5) and parked cars. Great for chases, big crowds and giant-sized chaos. Same positions as `street`.
 - `school` — a classroom with a chalkboard and four student desks facing the camera. Sit at a desk with `"sit": true` at z -0.6 and x -4.5, -1.5, 1.5 or 4.5, `"face": 0`. The teacher stands at x 4 to 6, z -2 (near the teacher's desk) or walks in front at z 1.5 to 3.
 - `kitchen` — a kitchen with counter, oven and fridge along the back wall and a table in the middle. Sit at the table with `"sit": true` at `[-2.2, 0.5]` `"face": 90` or `[2.2, 0.5]` `"face": -90`. Free floor x -6 to 6, z 2 to 4. Table top 1.25 high at z 0.5 (props there: `"y": 1.25`, x -1.3 to 1.3).
 - `room` — a bedroom. Sit on the bed edge at `[-4.4, -0.4]` with `"face": 90`. Free floor x -3 to 7, z -1 to 3. Use for night and morning scenes.
@@ -52,7 +53,7 @@ Every episode is a JSON list of **shots**. Each shot has exactly one narration l
 }
 ```
 - Always include **bix exactly as above**. At most 6 cast members.
-- People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long` or `none`; `hoodie` true/false. Use a natural variety of skin tones.
+- People: `skin`, `shirt`, `pants`, `hair` are #rrggbb colors; `hairStyle` is `short`, `long`, `bob`, `spiky`, `bun`, `curly` or `none` (mix them so characters are easy to tell apart); `hoodie` true/false. Use a natural variety of skin tones.
 - `voice` (optional, people only): the character's voice. Boys: `Fenrir` (excitable), `Achird` (friendly), `Umbriel` (easygoing). Girls: `Leda` (youthful), `Zephyr` (bright), `Laomedeia` (upbeat), `Aoede` (breezy). Men: `Charon` (deep), `Orus` (firm), `Algenib` (gravelly — good villain dad). Women: `Kore` (firm), `Sulafat` (warm), `Despina` (smooth). Grandpa: `Schedar`. Grandma: `Gacrux`. Bix always has his own voice; give two characters in the same shot different voices.
 - `age`: `kid` (smaller; most customers), `teen`, `adult` (taller: parents, teachers, neighbors), `elder` (grey hair unless `hair` is given). Always set `age` for non-kids so heights look right.
 - Cats: `"kind": "cat"`, `skin` = fur, `pants` = back patch and tail tip. Birds: `"kind": "bird"`, `skin` = head, `shirt` = body, `pants` = wings; a bird flies (hovers about 2 high) unless `"sit": true` puts it on the ground. Cats and birds can `hold` small items in the mouth or beak.

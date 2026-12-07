@@ -6,6 +6,7 @@ import { Block } from './Block'
 import type { CastMember, Mood, Pose } from './story'
 import { AGE_SIZE } from './story'
 import { useLook } from './style'
+import { hdFace } from './face'
 
 const H = 1.1 // 머리 크기(몸보다 살짝 큰 귀여운 비율)
 
@@ -19,7 +20,7 @@ const FaceBox: React.FC<{ size: [number, number, number]; color: string; face: T
         <Block size={size} color={color} />
         <mesh position={[0, 0, size[2] / 2 + 0.005]}>
           <planeGeometry args={[size[0] * 0.86, size[1] * 0.86]} />
-          <meshStandardMaterial map={face} roughness={0.6} polygonOffset polygonOffsetFactor={-1} />
+          <meshStandardMaterial map={face} transparent alphaTest={0.05} roughness={0.6} polygonOffset polygonOffsetFactor={-1} />
         </mesh>
       </group>
     )
@@ -104,7 +105,8 @@ const Dog: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
   const wag = Math.sin(t * 14) * 0.5
   const fur = who.skin
   const dark = who.pants
-  const face = faceTexture(fur, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
+  const look = useLook()
+  const face = look === 'plastic' ? hdFace(pose.mood, pose.talking && Math.sin(t * 16) > 0, 0) : faceTexture(fur, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
   const legs: [number, number, number][] = [[-0.22, 0, 0.42], [0.22, 0, 0.42], [-0.22, 0, -0.42], [0.22, 0, -0.42]]
   return (
     <group position={[0, pose.mood === 'happy' ? Math.abs(Math.sin(t * 8)) * 0.12 : 0, 0]}>
@@ -139,7 +141,8 @@ const Cat: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
   const s = pose.legL
   const fur = who.skin
   const dark = who.pants
-  const face = faceTexture(fur, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
+  const look = useLook()
+  const face = look === 'plastic' ? hdFace(pose.mood, pose.talking && Math.sin(t * 16) > 0, 0) : faceTexture(fur, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
   const legs: [number, number][] = [[-0.17, 0.3], [0.17, 0.3], [-0.17, -0.3], [0.17, -0.3]]
   return (
     <group>
@@ -176,7 +179,8 @@ const Cat: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ who, pose, 
 // 새: 평소엔 날갯짓하며 떠 있고, sit 이면 땅에 앉는다
 const Bird: React.FC<{ who: CastMember; pose: Pose; t: number; sit: boolean }> = ({ who, pose, t, sit }) => {
   const flap = sit ? 0.15 : 0.25 + Math.sin(t * 22) * 0.6
-  const face = faceTexture(who.skin, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
+  const look = useLook()
+  const face = look === 'plastic' ? hdFace(pose.mood, pose.talking && Math.sin(t * 16) > 0, 0) : faceTexture(who.skin, pose.mood, pose.talking && Math.sin(t * 16) > 0, 0)
   const lift = sit ? 0 : 2.0 + Math.sin(t * 3) * 0.15
   return (
     <group position={[0, lift, 0]}>
@@ -249,9 +253,11 @@ export const Actor: React.FC<{ who: CastMember; pose: Pose; t: number }> = ({ wh
         {fx}
       </>
     )
+  const look = useLook()
+  const Body = look === 'plastic' ? ToyPerson : Person
   return (
     <>
-      <Person who={w} pose={pose} t={t} k={k} />
+      <Body who={w} pose={pose} t={t} k={k} />
       {fx}
     </>
   )
@@ -323,3 +329,145 @@ const Person: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = 
    </group>
   </group>
 )
+
+// ── 플라스틱 화풍의 사람: 무릎·팔꿈치가 굽고 손·신발이 있는 장난감 비율, 덩어리 머리카락, 매끈한 얼굴 ──
+const HS = 1.0 // 머리 크기
+const Rot: React.FC<{ p: [number, number, number]; r?: [number, number, number]; children: React.ReactNode }> = ({ p, r = [0, 0, 0], children }) => (
+  <group position={p} rotation={r}>
+    {children}
+  </group>
+)
+
+const ToyHair: React.FC<{ color: string; style: string }> = ({ color, style }) => {
+  const c = color
+  const top = HS / 2
+  const cap = <Block size={[HS + 0.1, 0.32, HS + 0.1]} color={c} position={[0, top + 0.04, 0]} />
+  const back = (h: number) => <Block size={[HS + 0.1, h, 0.26]} color={c} position={[0, top - h / 2 + 0.12, -HS / 2 - 0.02]} />
+  const fringe = (
+    <>
+      {[-0.32, 0, 0.32].map((x, i) => (
+        <Rot key={x} p={[x, top - 0.06, HS / 2 + 0.02]} r={[0.25, 0, (i - 1) * -0.25]}>
+          <Block size={[0.4, 0.3, 0.16]} color={c} />
+        </Rot>
+      ))}
+    </>
+  )
+  const sides = (h: number) => (
+    <>
+      <Block size={[0.18, h, HS * 0.8]} color={c} position={[-HS / 2 - 0.04, top - h / 2 + 0.1, -0.06]} />
+      <Block size={[0.18, h, HS * 0.8]} color={c} position={[HS / 2 + 0.04, top - h / 2 + 0.1, -0.06]} />
+    </>
+  )
+  switch (style) {
+    case 'long':
+      return <>{cap}{back(1.5)}{sides(1.1)}{fringe}</>
+    case 'bob':
+      return <>{cap}{back(0.95)}{sides(0.85)}<Block size={[HS + 0.06, 0.2, 0.16]} color={c} position={[0, top - 0.06, HS / 2 + 0.02]} /></>
+    case 'spiky':
+      return (
+        <>
+          {cap}
+          {back(0.6)}
+          {[[-0.32, 0.4], [0, 0.0], [0.32, -0.4], [-0.16, 0.2], [0.16, -0.2]].map(([x, z], i) => (
+            <Rot key={i} p={[x, top + 0.22, (i % 2 ? 0.15 : -0.1)]} r={[i % 2 ? 0.45 : -0.3, 0, z]}>
+              <Block size={[0.26, 0.5, 0.26]} color={c} position={[0, 0.2, 0]} />
+            </Rot>
+          ))}
+          {fringe}
+        </>
+      )
+    case 'bun':
+      return <>{cap}{back(0.7)}{fringe}<Block size={[0.5, 0.45, 0.5]} color={c} position={[0, top + 0.38, -0.2]} /></>
+    case 'curly':
+      return (
+        <>
+          {cap}
+          {[[-0.45, 0.25, 0.3], [0.45, 0.25, 0.3], [-0.5, 0.1, -0.2], [0.5, 0.1, -0.2], [0, 0.3, -0.5], [-0.3, 0.4, 0.4], [0.3, 0.4, 0.4], [0, 0.48, 0.1], [-0.3, 0.1, -0.5], [0.3, 0.1, -0.5]].map(([x, y, z], i) => (
+            <Block key={i} size={[0.38, 0.38, 0.38]} color={c} position={[x, top + y - 0.1, z]} />
+          ))}
+        </>
+      )
+    default:
+      return <>{cap}{back(0.7)}{fringe}</>
+  }
+}
+
+const ToyPerson: React.FC<{ who: CastMember; pose: Pose; t: number; k: number }> = ({ who, pose, t, k }) => {
+  const knee = (leg: number) => (leg < -1.2 ? -leg : Math.abs(leg) * 0.6)
+  const sleeve = who.hoodie ? who.shirt : who.shirt
+  const fore = who.hoodie ? who.shirt : who.skin
+  const shoe = '#2b2b33'
+  const open = pose.talking && Math.sin(t * 16) > 0
+  const face = hdFace(pose.mood, open, Math.floor((t * 6) % 5))
+  const Leg = ({ x, rot }: { x: number; rot: number }) => (
+    <group position={[x, 1, 0]} rotation={[rot, 0, 0]}>
+      <Block size={[0.46, 0.52, 0.48]} color={who.pants} position={[0, -0.26, 0]} />
+      <group position={[0, -0.5, 0]} rotation={[knee(rot), 0, 0]}>
+        <Block size={[0.42, 0.36, 0.44]} color={who.pants} position={[0, -0.16, 0]} />
+        <Block size={[0.46, 0.16, 0.56]} color={shoe} position={[0, -0.42, 0.05]} />
+      </group>
+    </group>
+  )
+  const Arm = ({ x, rx, rz, hold }: { x: number; rx: number; rz: number; hold?: boolean }) => (
+    <group position={[x, 0.95, 0]} rotation={[rx, 0, rz]}>
+      <Block size={[0.42, 0.5, 0.42]} color={sleeve} position={[0, -0.22, 0]} />
+      <group position={[0, -0.46, 0]} rotation={[rx < -1.2 ? -0.1 : -0.25, 0, 0]}>
+        <Block size={[0.36, 0.36, 0.36]} color={fore} position={[0, -0.18, 0]} />
+        <Block size={[0.36, 0.3, 0.36]} color={who.skin} position={[0, -0.48, 0]} />
+        {hold && pose.hold ? (
+          <group position={[0, -0.62, 0.18]} rotation={[Math.PI / 2 - 0.45, 0, 0]}>
+            <Item name={pose.hold.item} color={pose.hold.color} scale={1.2} />
+          </group>
+        ) : null}
+      </group>
+    </group>
+  )
+  return (
+    <group position={pose.pos} rotation={[0, pose.yaw, 0]} scale={k}>
+      <group rotation={[pose.tilt, 0, 0]}>
+        <Leg x={-0.25} rot={pose.legL} />
+        <Leg x={0.25} rot={pose.legR} />
+        <group position={[0, 1, 0]} rotation={[pose.lean, 0, 0]}>
+          {/* 허리(바지색 띠) + 넓은 가슴 */}
+          <Block size={[0.96, 0.22, 0.5]} color={who.pants} position={[0, 0.1, 0]} />
+          <Block size={[0.96, 0.32, 0.5]} color={who.shirt} position={[0, 0.36, 0]} />
+          <Block size={[1.06, 0.48, 0.54]} color={who.shirt} position={[0, 0.74, 0]} />
+          {who.hoodie ? (
+            <>
+              <Block size={[0.86, 0.42, 0.3]} color={who.shirt} position={[0, 1.0, -0.38]} />
+              <Block size={[0.5, 0.2, 0.04]} color={who.pants} position={[0, 0.34, 0.27]} />
+            </>
+          ) : (
+            <Block size={[0.4, 0.1, 0.05]} color={who.skin} position={[0, 0.95, 0.27]} />
+          )}
+          <Arm x={-0.74} rx={pose.armLX} rz={pose.armLZ} />
+          <Arm x={0.74} rx={pose.armRX} rz={pose.armRZ} hold />
+          {pose.wear?.item === 'scarf' ? (
+            <group position={[0, 0.86, 0]}>
+              <Item name="scarf" color={pose.wear.color} scale={1.55} />
+            </group>
+          ) : null}
+          {pose.wear?.item === 'backpack' ? (
+            <group position={[0, 0.2, -0.62]}>
+              <Item name="backpack" color={pose.wear.color} scale={1.25} />
+            </group>
+          ) : null}
+          <group position={[0, 1.54, 0]} rotation={[pose.headX, 0, pose.headZ]}>
+            <Block size={[HS, HS, HS]} color={who.skin} />
+            <mesh position={[0, -0.02, HS / 2 + 0.006]}>
+              <planeGeometry args={[HS * 0.92, HS * 0.92]} />
+              <meshStandardMaterial map={face} transparent alphaTest={0.05} roughness={0.6} polygonOffset polygonOffsetFactor={-1} />
+            </mesh>
+            {who.hair && who.hairStyle !== 'none' ? <ToyHair color={who.hair} style={who.hairStyle ?? 'short'} /> : null}
+            {pose.wear && ['beanie', 'cap', 'crown', 'santahat'].includes(pose.wear.item) ? (
+              <group position={[0, pose.wear.item === 'crown' ? 0.5 : 0.3, 0]}>
+                <Item name={pose.wear.item} color={pose.wear.color} scale={2.1} />
+              </group>
+            ) : null}
+          </group>
+        </group>
+        {pose.label !== undefined ? <Label text={pose.label} /> : null}
+      </group>
+    </group>
+  )
+}

@@ -22,11 +22,11 @@ export const VOICES = {
   oldwoman: ['Gacrux'],
 }
 export const VOICE_NAMES = [...new Set(Object.values(VOICES).flat())]
-export const SETS = ['shop', 'street', 'park', 'room', 'school', 'kitchen']
+export const SETS = ['shop', 'street', 'park', 'room', 'school', 'kitchen', 'city']
 export const GESTURES = ['idle', 'walk', 'run', 'cry', 'sad', 'shock', 'point', 'wave', 'cheer', 'hug', 'vanish', 'angry', 'laugh', 'eat', 'sleep', 'fall']
 export const MOODS = ['normal', 'happy', 'sad', 'shock', 'cry', 'angry', 'sleep']
 export const AGES = ['kid', 'teen', 'adult', 'elder']
-export const HAIR = ['short', 'long', 'none']
+export const HAIR = ['short', 'long', 'bob', 'spiky', 'bun', 'curly', 'none']
 
 // short = 45~58초 쇼츠, mid = 1분 반~2분 반 쇼츠, long = 4~8분 롱폼(인기 쇼츠를 확장)
 export const LIMITS = {
