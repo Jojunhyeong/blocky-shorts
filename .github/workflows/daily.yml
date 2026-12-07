@@ -58,6 +58,9 @@ jobs:
       todo: ${{ steps.todo.outputs.todo }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 대기열에서 기다린 실행도 앞 실행이 남긴 기록을 보도록, 부른 시점이 아니라 지금의 main 을 받는다(2026-12-08 중복 업로드)
+          ref: main
       - id: todo
         name: 오늘 할 일이 남았나
         run: node tools/todo.mjs
@@ -69,6 +72,9 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 대기열에서 기다린 실행도 앞 실행이 남긴 기록을 보도록, 부른 시점이 아니라 지금의 main 을 받는다(2026-12-08 중복 업로드)
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -124,7 +130,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stories
           git diff --cached --quiet && exit 0
-          git commit -q -m "episode: $(date -u +%F)"
+          git commit -q -m "episode: $(TZ=Asia/Seoul date +%F)"
           # 이번 실행이 바꾼 파일을 따로 둔다(충돌 때 저장소 최신 위에 다시 얹으려고)
           mkdir -p /tmp/ours
           git diff --name-only HEAD~1 HEAD -- stories > /tmp/ours/files.txt
@@ -147,7 +153,7 @@ jobs:
                 cp /tmp/ours/merged.json stories/history.json
               fi
               git add stories
-              git diff --cached --quiet || git commit -q -m "episode: $(date -u +%F) (기록 합침)"
+              git diff --cached --quiet || git commit -q -m "episode: $(TZ=Asia/Seoul date +%F) (기록 합침)"
               git push -q origin HEAD:main && exit 0
             fi
             sleep 5
