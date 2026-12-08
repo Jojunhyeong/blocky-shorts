@@ -1,0 +1,605 @@
+{
+  "title": "He Stole Her Christmas Gift. Then The Box Got Revenge!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "nora": {
+      "name": "Nora",
+      "skin": "#8d5524",
+      "shirt": "#e64980",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Leda"
+    },
+    "brody": {
+      "name": "Brody",
+      "skin": "#f1c27d",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#a5401a",
+      "hairStyle": "spiky",
+      "age": "teen",
+      "voice": "Fenrir"
+    },
+    "grandma": {
+      "name": "Grandma",
+      "skin": "#c68642",
+      "shirt": "#7048e8",
+      "pants": "#5c3d2e",
+      "hairStyle": "bun",
+      "age": "elder",
+      "voice": "Gacrux"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every Christmas, cousin Brody switched name tags to steal the biggest present.",
+      "set": "kitchen",
+      "cam": "wide",
+      "music": "tense",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            1
+          ],
+          "size": 1.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "brody",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "hold": "gift",
+          "holdColor": "#e03131"
+        },
+        {
+          "id": "nora",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 40,
+          "mood": "sad",
+          "hold": "gift",
+          "holdColor": "#adb5bd"
+        }
+      ]
+    },
+    {
+      "say": "Nora always got his tiny one.",
+      "set": "kitchen",
+      "cam": "close:nora",
+      "actors": [
+        {
+          "id": "nora",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 0,
+          "pose": "sad",
+          "hold": "gift",
+          "holdColor": "#adb5bd"
+        }
+      ]
+    },
+    {
+      "say": "So she visited Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "nora",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "face": 90,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "say": "\"I need a present Brody can't steal,\" Nora said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "nora",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime gift. \"Whoever opens it gets what they deserve.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#94d82d",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "nora",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": 180,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At Grandma's party, Brody swapped its tag for his own.",
+      "set": "kitchen",
+      "cam": "close:brody",
+      "time": "evening",
+      "music": "tense",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            1
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "note",
+          "at": [
+            1.2,
+            2.6
+          ],
+          "size": 0.6,
+          "color": "#ffffff"
+        }
+      ],
+      "actors": [
+        {
+          "id": "brody",
+          "at": [
+            0.5,
+            3
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "hold": "gift",
+          "holdColor": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "\"Mine!\" He ripped it open. A box. Another box!",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "music": "happy",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            1.5,
+            3.2
+          ],
+          "size": 1,
+          "color": "#94d82d",
+          "appear": true
+        },
+        {
+          "item": "box",
+          "at": [
+            -0.5,
+            3.4
+          ],
+          "size": 0.9,
+          "color": "#94d82d",
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "brody",
+          "at": [
+            0.5,
+            3
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "mood": "happy",
+          "talk": true,
+          "hold": "gift",
+          "holdColor": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "Boxes piled up until Brody was buried to his chin.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "evening",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            0,
+            3.6
+          ],
+          "size": 1.2,
+          "color": "#94d82d"
+        },
+        {
+          "item": "box",
+          "at": [
+            1,
+            3.4
+          ],
+          "size": 1.2,
+          "color": "#94d82d"
+        },
+        {
+          "item": "box",
+          "at": [
+            -1,
+            3.4
+          ],
+          "size": 1.2,
+          "color": "#94d82d"
+        },
+        {
+          "item": "box",
+          "at": [
+            0.5,
+            3.9
+          ],
+          "size": 1.1,
+          "color": "#94d82d"
+        },
+        {
+          "item": "box",
+          "at": [
+            -0.5,
+            3.9
+          ],
+          "size": 1.1,
+          "color": "#94d82d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "brody",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "fall"
+        },
+        {
+          "id": "nora",
+          "at": [
+            -4,
+            2.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        },
+        {
+          "id": "grandma",
+          "at": [
+            4,
+            2.5
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "The last box held a list of every tag he'd switched.",
+      "set": "kitchen",
+      "cam": "close:grandma",
+      "time": "evening",
+      "punch": true,
+      "sfx": "fail",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            3,
+            3
+          ],
+          "size": 0.8,
+          "color": "#94d82d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            4,
+            2.5
+          ],
+          "face": 0,
+          "mood": "shock",
+          "hold": "note",
+          "holdColor": "#ffe066"
+        }
+      ]
+    },
+    {
+      "say": "\"Brody,\" Grandma said. \"Explain.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            1.5,
+            2.8
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true,
+          "hold": "note",
+          "holdColor": "#ffe066"
+        },
+        {
+          "id": "brody",
+          "at": [
+            -1,
+            3
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At 11:59, Nora opened the box. Inside was one tag: Nora.",
+      "set": "kitchen",
+      "cam": "face:nora",
+      "time": "night",
+      "music": "magic",
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            -0.8,
+            3.2
+          ],
+          "size": 1.2,
+          "color": "#94d82d"
+        },
+        {
+          "item": "note",
+          "at": [
+            -0.3,
+            2.8
+          ],
+          "y": 1,
+          "size": 0.6,
+          "color": "#ffffff",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "nora",
+          "at": [
+            -0.5,
+            2.5
+          ],
+          "face": 0,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. The gift vanished. Nora stuck the tag on the biggest present.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            1
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            1.5,
+            3
+          ],
+          "size": 2.6,
+          "color": "#e03131"
+        }
+      ],
+      "actors": [
+        {
+          "id": "nora",
+          "at": [
+            -1,
+            3
+          ],
+          "to": [
+            0.5,
+            3
+          ],
+          "face": 90,
+          "pose": "walk",
+          "hold": "note",
+          "holdColor": "#ffffff"
+        },
+        {
+          "id": "grandma",
+          "at": [
+            3.5,
+            2.5
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Finally!\" Grandma laughed. \"I wrapped that for you six years straight.\"",
+      "set": "kitchen",
+      "cam": "close:grandma",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            1.5,
+            3
+          ],
+          "size": 2.6,
+          "color": "#e03131"
+        }
+      ],
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "nora",
+          "at": [
+            0.3,
+            3
+          ],
+          "face": 60,
+          "pose": "cheer",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "That's why Brody never touches a tag at Bix's Block Shop.",
+      "set": "shop",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#94d82d",
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "brody",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -120,
+          "pose": "shock"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "His sneaky trick worked 6 years\nThen he opened THIS box..."
+}

@@ -40,3 +40,23 @@
 | 13 | Next morning, he gave her a new diary with a lock. | 다음 날 아침, 그는 자물쇠가 달린 새 일기장을 루비에게 주었다. |
 | 14 | And he gave her both keys. | 그리고 열쇠도 두 개 모두 건네주었다. |
 | 15 | Now Duncan wants his own diary from Bix's Block Shop. | 이제 던컨은 빅스 블록 가게에서 자기만의 일기장을 갖고 싶어 한다. |
+
+## 쇼츠 c (1분 이내)
+### 그는 그녀의 크리스마스 선물을 훔쳤다. 그러자 상자가 복수했다!
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | Every Christmas, cousin Brody switched name tags to steal the biggest present. | 매년 크리스마스마다 사촌 브로디는 이름표를 바꿔 달아 가장 큰 선물을 훔쳐 갔다. |
+| 2 | Nora always got his tiny one. | 노라는 늘 그의 작은 선물을 받았다. |
+| 3 | So she visited Bix's Block Shop, where everything vanishes at midnight. | 그래서 노라는 자정이 되면 모든 것이 사라지는 빅스의 블록 가게를 찾아갔다. |
+| 4 | "I need a present Brody can't steal," Nora said. | "브로디가 훔칠 수 없는 선물이 필요해요." 노라가 말했다. |
+| 5 | Bix built a lime gift. "Whoever opens it gets what they deserve." | 빅스는 라임색 선물을 만들었다. "이걸 여는 사람은 자기가 받아 마땅한 것을 받게 될 거야." |
+| 6 | At Grandma's party, Brody swapped its tag for his own. | 할머니의 파티에서 브로디는 그 선물의 이름표를 자기 것으로 바꿔 달았다. |
+| 7 | "Mine!" He ripped it open. A box. Another box! | "내 거다!" 그는 선물을 찢어 열었다. 상자였다. 또 다른 상자가 나왔다! |
+| 8 | Boxes piled up until Brody was buried to his chin. | 상자는 계속 쌓였고, 결국 브로디는 턱까지 상자에 파묻혔다. |
+| 9 | The last box held a list of every tag he'd switched. | 마지막 상자에는 그가 바꿔 달았던 모든 이름표의 목록이 들어 있었다. |
+| 10 | "Brody," Grandma said. "Explain." | "브로디." 할머니가 말했다. "설명해 보렴." |
+| 11 | At 11:59, Nora opened the box. Inside was one tag: Nora. | 11시 59분, 노라가 상자를 열었다. 안에는 이름표 하나뿐이었다. 노라라고 적혀 있었다. |
+| 12 | Midnight. The gift vanished. Nora stuck the tag on the biggest present. | 자정이 되자 선물이 사라졌다. 노라는 그 이름표를 가장 큰 선물에 붙였다. |
+| 13 | "Finally!" Grandma laughed. "I wrapped that for you six years straight." | "드디어!" 할머니가 웃으며 말했다. "그 선물은 여섯 해 연속으로 너를 위해 내가 포장해 둔 거란다." |
+| 14 | That's why Brody never touches a tag at Bix's Block Shop. | 그래서 브로디는 그 뒤로 빅스의 블록 가게에서 절대 이름표에 손대지 않는다. |

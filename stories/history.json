@@ -83,7 +83,7 @@
     "item": "a sky-blue block phone that can call anyone, even your future self",
     "file": "stories/2026-12-07/a.json",
     "videoId": "yVQBqm_u-z4",
-    "views": 274,
+    "views": 275,
     "viewsAge": 2
   },
   {
@@ -123,7 +123,7 @@
     "item": "a golden block crown that makes the king's orders come true, but it hates mean orders",
     "file": "stories/2026-12-08/a.json",
     "videoId": "GEr5oU56OxU",
-    "views": 0,
+    "views": 8,
     "viewsAge": 1
   },
   {
@@ -161,7 +161,9 @@
     "customer": "Priya, a kid whose snowman gets smashed every night right before the big neighborhood snowman contest, while show-off neighbor Rex wants to win",
     "item": "Snowy, a sky-blue block kid who can freeze still as stone and pose as a snowman",
     "file": "stories/2026-12-09/a.json",
-    "videoId": "__WsVo9-Oyc"
+    "videoId": "__WsVo9-Oyc",
+    "views": 0,
+    "viewsAge": 0
   },
   {
     "date": "2026-12-09",
@@ -172,6 +174,19 @@
     "customer": "Ruby, a kid whose big brother Duncan sneaks into her room and reads her diary out loud at breakfast every day",
     "item": "a hot-pink block diary that won't show its pages to a snoop. Instead it reads the snoop's own secrets out loud",
     "file": "stories/2026-12-09/b.json",
-    "videoId": "ySuNQ_TqJN0"
+    "videoId": "ySuNQ_TqJN0",
+    "views": 0,
+    "viewsAge": 0
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "c",
+    "length": "short",
+    "title": "He Stole Her Christmas Gift. Then The Box Got Revenge!",
+    "type": "comedy",
+    "customer": "Nora, a kid whose big cousin Brody secretly switches the name tags on Grandma's presents every Christmas, so he always gets the biggest gift and Nora always gets his tiny one",
+    "item": "a lime-green block gift box: whoever opens it gets exactly what they deserve",
+    "file": "stories/2026-12-09/c.json",
+    "videoId": "ZKzrQ0gEd-Q"
   }
 ]
