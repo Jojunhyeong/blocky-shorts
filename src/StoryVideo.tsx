@@ -72,6 +72,21 @@ const SpeedLines: React.FC<{ w: number; h: number; q: number }> = ({ w, h, q }) 
   )
 }
 
+// 끝부분 구독 버튼 스티커(소리 없음): 쇼츠는 마지막 1.8초, 롱폼은 마지막 4초.
+// 톡 튀어나와(살짝 넘쳤다가) 제자리, 종이 흔들린다
+const SubscribeSticker: React.FC<{ s: number; q: number; vertical: boolean }> = ({ s, q, vertical }) => {
+  const pop = q < 0.18 ? Math.sin((q / 0.18) * Math.PI * 0.62) / Math.sin(Math.PI * 0.62) * (1 + 0.18 * Math.sin((q / 0.18) * Math.PI)) : 1
+  const ring = Math.sin(q * 40) * 14 * Math.max(0, 1 - q * 1.5)
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: vertical ? '74%' : '70%', display: 'flex', justifyContent: 'center' }}>
+      <div style={{ transform: `scale(${pop})`, display: 'flex', alignItems: 'center', gap: 18 * s, background: '#ff2d2d', color: '#fff', fontFamily: FONT, fontWeight: 900, fontSize: 54 * s, padding: `${18 * s}px ${40 * s}px`, borderRadius: 22 * s, boxShadow: `0 ${10 * s}px 0 #a3121b, 0 ${18 * s}px ${30 * s}px rgba(0,0,0,0.35)`, border: `${6 * s}px solid #fff`, letterSpacing: 1 }}>
+        <span>SUBSCRIBE</span>
+        <span style={{ display: 'inline-block', transform: `rotate(${ring}deg)` }}>🔔</span>
+      </div>
+    </div>
+  )
+}
+
 export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
   const frame = useCurrentFrame()
   const { fps, width, height } = useVideoConfig()
@@ -102,6 +117,11 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
       </ThreeCanvas>
       {timeline.look === 'plastic' ? <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.28) 100%)' }} /> : null}
       {shot.punch && lt < 0.7 ? <SpeedLines w={width} h={height} q={lt / 0.7} /> : null}
+      {(() => {
+        const tail = height > width ? 1.8 : 4
+        const q = (t - (timeline.total - tail)) / tail
+        return !timeline.clean && q >= 0 ? <SubscribeSticker s={s} q={q} vertical={height > width} /> : null
+      })()}
       {timeline.top && !timeline.clean ? <TopText text={timeline.top} s={s} /> : null}
       {chunk && !timeline.clean ? <Caption key={chunk.start} text={chunk.text} s={s} age={Math.round((lt - chunk.start) * fps)} /> : null}
       {(timeline.music ?? []).map((m, i) => {

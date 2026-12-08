@@ -36,6 +36,7 @@ Same hook-first shape as the short, with room to breathe: a little backstory for
 - **Act 1**: optional comic gag with another customer that shows the rule; the protagonist's backstory; the ask; Bix building it. Plant **foreshadowing clues**.
 - **Act 2**: fun montage; a new problem with a moral choice; a **midpoint crisis** with a countdown ("Six hours left...").
 - **Act 3**: midnight; the original twists; one **new bonus twist** that pays off the foreshadowing; final line teases the next customer.
+- **Like and subscribe (long only)**: right after the midpoint crisis, one shot where Bix turns to the camera (`"face": 0`, `"talk": true`) and says one short quoted line asking for a like, in character (e.g. "Hit like if you think she can fix this!"). The very last shot: Bix at the counter, quoted line inviting viewers to subscribe so they don't miss tomorrow's customer (e.g. "Subscribe, so you're here when the next customer walks in!"). Never anywhere else, and never in a Short (Shorts get an on-screen button instead).
 - Vary story types across days: heartwarming, comedy, mystery, lesson, adventure.
 
 ## Variety (important)
