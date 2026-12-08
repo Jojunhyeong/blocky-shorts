@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-09",
+  "a": {
+    "title": "Someone Smashed Her Snowman Every Night. Then It Moved!",
+    "description": "Every night, someone smashed Priya's snowman, and the big contest was tomorrow. So Bix built her a guard who never sleeps... and never blinks.",
+    "tags": [
+      "bix's block shop",
+      "snowman",
+      "snowman contest",
+      "mystery story",
+      "funny story",
+      "karma",
+      "christmas story",
+      "block animation",
+      "kids story",
+      "winter"
+    ],
+    "idea": {
+      "type": "mystery",
+      "customer": "Priya, a kid whose snowman gets smashed every night right before the big neighborhood snowman contest, while show-off neighbor Rex wants to win",
+      "item": "Snowy, a sky-blue block kid who can freeze still as stone and pose as a snowman",
+      "twists": [
+        "The 'snowman' talks back. Rex flops into the snow right under his mom's window, and she kicks him out of the contest.",
+        "Snowy vanishes at midnight, but at sunrise a giant real snowman wearing Priya's red scarf stands in the yard. Snowy, who said he'd never built anything, spent his last hour building it, and it wins first prize."
+      ]
+    },
+    "length": "short",
+    "hook": "Someone smashed her snowman\nThen the snowman talked back",
+    "question": "What would YOU have Bix build to guard your stuff?",
+    "seconds": 57.55,
+    "videoId": "__WsVo9-Oyc"
+  },
+  "usage": {
+    "input": 28075,
+    "output": 31913,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 8905,
+        "output": 9388
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 477,
+        "output": 1104
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9033,
+        "output": 8310
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 477,
+        "output": 1111
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9183,
+        "output": 12000
+      }
+    ]
+  },
+  "b": {
+    "title": "Her Brother Read Her Diary. Then It Read HIM!",
+    "description": "Ruby's big brother reads her diary out loud every morning, so she asks Bix for one he can't snoop in. But this diary has a secret of its own, and it lasts only until midnight.",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "funny story",
+      "big brother",
+      "diary",
+      "karma",
+      "sibling story",
+      "animated short",
+      "kids stories",
+      "comedy"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Ruby, a kid whose big brother Duncan sneaks into her room and reads her diary out loud at breakfast every day",
+      "item": "a hot-pink block diary that won't show its pages to a snoop. Instead it reads the snoop's own secrets out loud",
+      "twists": [
+        "At dinner the diary blurts out Duncan's most embarrassing secrets to the whole family, and he trips over his own feet trying to stop it",
+        "Right before midnight it reveals Duncan only snooped to find Ruby's Christmas wish. Next morning he gives her a new diary with a lock, and hands over BOTH keys"
+      ]
+    },
+    "length": "short",
+    "hook": "Never read your sister's diary\nWait for the last secret...",
+    "question": "What secret would the diary spill about YOU?",
+    "seconds": 55.03000000000001,
+    "videoId": "ySuNQ_TqJN0"
+  }
+}

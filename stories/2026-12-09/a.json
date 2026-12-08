@@ -1,0 +1,567 @@
+{
+  "title": "Someone Smashed Her Snowman Every Night. Then It Moved!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "priya": {
+      "name": "Priya",
+      "skin": "#a0663f",
+      "shirt": "#ae3ec9",
+      "pants": "#343a40",
+      "hair": "#1a120d",
+      "hairStyle": "long",
+      "hoodie": true,
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "snowy": {
+      "name": "Snowy",
+      "skin": "#a5d8ff",
+      "shirt": "#f8f9fa",
+      "pants": "#74c0fc",
+      "hair": "#ffffff",
+      "hairStyle": "spiky",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "rex": {
+      "name": "Rex",
+      "skin": "#f1c27d",
+      "shirt": "#f08c00",
+      "pants": "#495057",
+      "hair": "#c92a2a",
+      "hairStyle": "curly",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "rexmom": {
+      "name": "Rex's Mom",
+      "skin": "#f1c27d",
+      "shirt": "#5c940d",
+      "pants": "#212529",
+      "hair": "#a61e4d",
+      "hairStyle": "bun",
+      "voice": "Kore",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every night, someone smashed Priya's snowman.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "priya",
+          "at": [
+            -1.2,
+            0.2
+          ],
+          "face": 30,
+          "pose": "cry",
+          "mood": "cry"
+        }
+      ],
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0.8,
+            -0.4
+          ],
+          "color": "#ffffff",
+          "size": 1.2
+        },
+        {
+          "item": "ball",
+          "at": [
+            1.5,
+            -0.1
+          ],
+          "color": "#ffffff",
+          "size": 0.9
+        },
+        {
+          "item": "ball",
+          "at": [
+            1.1,
+            0.4
+          ],
+          "color": "#ffffff",
+          "size": 0.7
+        },
+        {
+          "item": "ball",
+          "at": [
+            2,
+            -0.6
+          ],
+          "color": "#ffffff",
+          "size": 0.6
+        }
+      ]
+    },
+    {
+      "say": "So she ran to Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "priya",
+          "at": [
+            -3,
+            0.5
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "pose": "run",
+          "face": 60
+        }
+      ]
+    },
+    {
+      "say": "\"I need a guard!\" she begged.",
+      "set": "shop",
+      "cam": "close:priya",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "priya",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built Snowy, a block kid who freezes still as stone.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "priya",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "snowy",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -30,
+          "appear": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "She gave him her red scarf. \"I've never built anything,\" he sighed.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "priya",
+          "at": [
+            -0.9,
+            0
+          ],
+          "face": 60,
+          "pose": "hug",
+          "mood": "happy"
+        },
+        {
+          "id": "snowy",
+          "at": [
+            0.9,
+            0
+          ],
+          "face": -60,
+          "mood": "sad",
+          "talk": true,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "At night, Snowy froze in the yard, posing as her snowman.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "snowy",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "mood": "normal",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Then Rex, the show-off next door, crept in.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "snowy",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rex",
+          "at": [
+            -5,
+            0
+          ],
+          "to": [
+            -1.5,
+            -0.8
+          ],
+          "pose": "walk",
+          "face": 90,
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "\"Bye-bye, snowman!\" Rex snickered.",
+      "set": "street",
+      "cam": "close:rex",
+      "time": "night",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "rex",
+          "at": [
+            -1.5,
+            -0.8
+          ],
+          "face": 50,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "snowy",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"Nice try, Rex,\" said the snowman.",
+      "set": "street",
+      "cam": "face:snowy",
+      "time": "night",
+      "weather": "snow",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "snowy",
+          "at": [
+            0,
+            -1
+          ],
+          "face": -30,
+          "mood": "happy",
+          "talk": true,
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rex",
+          "at": [
+            -1.5,
+            -0.8
+          ],
+          "face": 50,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Rex shrieked and flopped into the snow, right under his mom's window.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "rex",
+          "at": [
+            -1.5,
+            -0.4
+          ],
+          "face": 0,
+          "pose": "fall"
+        },
+        {
+          "id": "snowy",
+          "at": [
+            0.3,
+            -1
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "rexmom",
+          "at": [
+            -3.5,
+            -2.2
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"You're out of the contest, Rex!\" his mom yelled.",
+      "set": "street",
+      "cam": "close:rexmom",
+      "time": "night",
+      "weather": "snow",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "rexmom",
+          "at": [
+            -3.5,
+            -2.2
+          ],
+          "face": 40,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "rex",
+          "at": [
+            -1.5,
+            -0.4
+          ],
+          "face": -60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Snowy sparkled away, leaving the red scarf.",
+      "set": "street",
+      "cam": "close:snowy",
+      "time": "night",
+      "weather": "snow",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "snowy",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "pose": "vanish",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "scarf",
+          "at": [
+            0,
+            -0.6
+          ],
+          "color": "#e03131",
+          "size": 1.2
+        }
+      ]
+    },
+    {
+      "say": "At sunrise, a giant snowman stood there, wearing that red scarf!",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "priya",
+          "at": [
+            -1.8,
+            0.4
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1,
+            -1.5
+          ],
+          "size": 3
+        },
+        {
+          "item": "scarf",
+          "at": [
+            1,
+            -1.1
+          ],
+          "y": 1.6,
+          "color": "#e03131",
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "Snowy built it in his last hour. It won first prize.",
+      "set": "street",
+      "cam": "close:priya",
+      "time": "day",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "priya",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 20,
+          "pose": "cheer",
+          "hold": "trophy",
+          "holdColor": "#fcc419"
+        }
+      ],
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1,
+            -1.5
+          ],
+          "size": 3
+        },
+        {
+          "item": "scarf",
+          "at": [
+            1,
+            -1.1
+          ],
+          "y": 1.6,
+          "color": "#e03131",
+          "size": 1.4
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop keeps a spare snowman now. Just in case.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            2.5,
+            -2.6
+          ],
+          "size": 2
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Someone smashed her snowman\nThen the snowman talked back"
+}
