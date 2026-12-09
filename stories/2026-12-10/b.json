@@ -1,0 +1,571 @@
+{
+  "title": "He Hogged The Whole Park. Then The Ball Fought Back!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "eli": {
+      "name": "Eli",
+      "skin": "#8d5a3b",
+      "shirt": "#fd7e14",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "june": {
+      "name": "June",
+      "skin": "#f1c27d",
+      "shirt": "#be4bdb",
+      "pants": "#495057",
+      "hair": "#111111",
+      "hairStyle": "bob",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "vince": {
+      "name": "Vince",
+      "skin": "#e0ac8a",
+      "shirt": "#e03131",
+      "pants": "#212529",
+      "hair": "#c92a2a",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    }
+  },
+  "shots": [
+    {
+      "say": "Vince said the whole park belonged to him.",
+      "set": "park",
+      "cam": "wide",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            0.5,
+            1
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "hold": "ball",
+          "holdColor": "#339af0"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -3,
+            2
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "june",
+          "at": [
+            -4.2,
+            1.6
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Every day, he kicked Eli and June off the grass.",
+      "set": "park",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry",
+          "hold": "ball",
+          "holdColor": "#339af0"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -1.2,
+            1.4
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "june",
+          "at": [
+            -2.6,
+            1.1
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Eli ran to Bix's Block Shop, where builds vanish at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -3,
+            0.4
+          ],
+          "to": [
+            -0.5,
+            0.4
+          ],
+          "face": 90,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"I just want one game,\" Eli said. \"Just one.\"",
+      "set": "shop",
+      "cam": "close:eli",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -0.5,
+            0.4
+          ],
+          "face": -20,
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime ball. \"It only plays fair,\" Bix said.",
+      "set": "shop",
+      "cam": "mid",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#82c91e",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "eli",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": -20,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "At the park, the ball zipped straight to June. Goal!",
+      "set": "park",
+      "cam": "wide",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            1.4,
+            1.8
+          ],
+          "color": "#82c91e"
+        }
+      ],
+      "actors": [
+        {
+          "id": "eli",
+          "at": [
+            -2.5,
+            2
+          ],
+          "face": 60,
+          "pose": "cheer"
+        },
+        {
+          "id": "june",
+          "at": [
+            2.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Then Vince stomped over. \"My park, my ball!\" he yelled.",
+      "set": "park",
+      "cam": "close:vince",
+      "music": "tense",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0,
+            2
+          ],
+          "color": "#82c91e"
+        }
+      ],
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            4,
+            1
+          ],
+          "to": [
+            1.5,
+            1
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "eli",
+          "at": [
+            -2,
+            1.5
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "He kicked hard. The ball spun back and bonked him.",
+      "set": "park",
+      "cam": "mid",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0.3,
+            1.4
+          ],
+          "color": "#82c91e",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            1.2,
+            1
+          ],
+          "face": -60,
+          "pose": "fall"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -2,
+            1.2
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "june",
+          "at": [
+            -3.2,
+            1
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "He tried six more times. Six more faceplants.",
+      "set": "park",
+      "cam": "face:vince",
+      "sfx": "fail",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            -0.5,
+            1.6
+          ],
+          "color": "#82c91e"
+        }
+      ],
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            1,
+            1
+          ],
+          "face": -30,
+          "pose": "fall",
+          "label": 1,
+          "labelTo": 6
+        },
+        {
+          "id": "eli",
+          "at": [
+            -2.5,
+            1.2
+          ],
+          "face": 60,
+          "pose": "laugh"
+        },
+        {
+          "id": "june",
+          "at": [
+            -3.6,
+            1
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "At sunset, Vince sat alone.",
+      "set": "park",
+      "cam": "wide",
+      "time": "evening",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            0.5,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "sad"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -4,
+            2
+          ],
+          "face": 60,
+          "mood": "normal",
+          "hold": "ball",
+          "holdColor": "#82c91e"
+        }
+      ]
+    },
+    {
+      "say": "\"Nobody plays with me,\" Vince mumbled.",
+      "set": "park",
+      "cam": "close:vince",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            0.5,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Eli passed him the ball. This time, it let him kick.",
+      "set": "park",
+      "cam": "mid",
+      "time": "evening",
+      "music": "magic",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0.4,
+            1.3
+          ],
+          "color": "#82c91e",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "eli",
+          "at": [
+            -1.8,
+            1.2
+          ],
+          "face": 60,
+          "pose": "cheer"
+        },
+        {
+          "id": "vince",
+          "at": [
+            1.8,
+            1
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the ball vanished into sparkles.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#82c91e",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Next day, Vince brought his own ball. And picked Eli first.",
+      "set": "park",
+      "cam": "mid",
+      "time": "day",
+      "music": "happy",
+      "sfx": "tada",
+      "punch": true,
+      "actors": [
+        {
+          "id": "vince",
+          "at": [
+            1.6,
+            1
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "happy",
+          "hold": "ball",
+          "holdColor": "#339af0"
+        },
+        {
+          "id": "eli",
+          "at": [
+            -1.2,
+            1.3
+          ],
+          "face": 60,
+          "pose": "cheer"
+        },
+        {
+          "id": "june",
+          "at": [
+            -2.6,
+            1
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Back at Bix's Block Shop, Bix remembers when...",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He hogged the WHOLE park\nThen the ball fought back..."
+}

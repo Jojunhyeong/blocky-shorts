@@ -1,0 +1,502 @@
+{
+  "title": "He Blamed A Kid For His Window. Then He Wore The Cap!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "ben": {
+      "name": "Ben",
+      "skin": "#8d5524",
+      "shirt": "#fab005",
+      "pants": "#495057",
+      "hair": "#1b1b1b",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "grubb": {
+      "name": "Mr. Grubb",
+      "skin": "#f1c27d",
+      "shirt": "#5c940d",
+      "pants": "#6b4f3a",
+      "hairStyle": "none",
+      "age": "elder",
+      "voice": "Algenib"
+    },
+    "mom": {
+      "name": "Ben's Mom",
+      "skin": "#8d5524",
+      "shirt": "#e64980",
+      "pants": "#343a40",
+      "hair": "#1b1b1b",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    }
+  },
+  "shots": [
+    {
+      "say": "Mr. Grubb told the whole street that Ben broke his window.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.5,
+            0
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "mom",
+          "at": [
+            -2.6,
+            0
+          ],
+          "face": 60,
+          "mood": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            -0.4,
+            0.6
+          ],
+          "size": 0.8,
+          "color": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "\"Fifty dollars, or you rake my leaves all winter!\" Grubb yelled.",
+      "set": "street",
+      "cam": "close:grubb",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.5,
+            0
+          ],
+          "face": -40,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "ben",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "face": 60,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Ben never touched it. But Grubb watched him play from it daily.",
+      "set": "street",
+      "cam": "close:ben",
+      "actors": [
+        {
+          "id": "ben",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "face": 20,
+          "pose": "sad",
+          "hold": "ball",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "So Ben ran to Bix's Block Shop, where builds vanish at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.6,
+            0.4
+          ],
+          "face": 90,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"I need him to tell the truth,\" Ben said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "mood": "normal"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -0.6,
+            0.4
+          ],
+          "face": -30,
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a red block cap. \"Whoever wears it can't lie.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "item": "cap",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#e03131",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Ben left it on Grubb's steps with a sign: FREE CAP. Grubb grabbed it.",
+      "set": "street",
+      "cam": "mid",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            3,
+            -1.5
+          ],
+          "to": [
+            1.4,
+            -0.8
+          ],
+          "face": -90,
+          "pose": "walk",
+          "hold": "cap",
+          "holdColor": "#e03131",
+          "mood": "happy"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -2.8,
+            0.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            2,
+            -1
+          ],
+          "size": 1
+        }
+      ]
+    },
+    {
+      "say": "\"So, who broke your window?\" Ben's mom asked.",
+      "set": "street",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 60,
+          "mood": "normal",
+          "talk": true
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -60,
+          "wear": "cap",
+          "wearColor": "#e03131",
+          "mood": "happy"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -2.6,
+            0.5
+          ],
+          "face": 60,
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "\"I did! Golf practice in my living room!\" Grubb blurted.",
+      "set": "street",
+      "cam": "face:grubb",
+      "punch": true,
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -30,
+          "pose": "shock",
+          "wear": "cap",
+          "wearColor": "#e03131",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "He covered his mouth. Too late.",
+      "set": "street",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -60,
+          "pose": "shock",
+          "wear": "cap",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "mom",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 60,
+          "mood": "shock"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -2.6,
+            0.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"I blamed Ben because I miss kids playing here,\" he mumbled.",
+      "set": "street",
+      "cam": "close:grubb",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -20,
+          "pose": "sad",
+          "wear": "cap",
+          "wearColor": "#e03131",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "So Ben brought his ball back. Mr. Grubb played goalie. Badly.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "ben",
+          "at": [
+            -2,
+            0.4
+          ],
+          "face": 90,
+          "pose": "cheer"
+        },
+        {
+          "id": "grubb",
+          "at": [
+            1.8,
+            0
+          ],
+          "face": -90,
+          "pose": "fall",
+          "wear": "cap",
+          "wearColor": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "size": 0.8,
+          "color": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the cap vanished. Grubb kept smiling anyway.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "grubb",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -40,
+          "mood": "happy"
+        },
+        {
+          "id": "ben",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "face": 40,
+          "pose": "wave",
+          "hold": "ball",
+          "holdColor": "#4dabf7"
+        }
+      ],
+      "props": [
+        {
+          "item": "cap",
+          "at": [
+            1.2,
+            0
+          ],
+          "y": 2.8,
+          "color": "#e03131",
+          "spin": true,
+          "size": 1.2
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop still has the cap's blueprint. Grubb knows.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            0.4,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1,
+          "color": "#4dabf7"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He swore the kid broke it\nThen he put on the cap..."
+}

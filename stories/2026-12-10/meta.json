@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-10",
+  "a": {
+    "title": "He Stole From The Bake Sale. Then The Coins Hopped Home!",
+    "description": "Money keeps vanishing from Jayden's bake-sale box, and everyone blames him. So Bix builds ten golden coins that always hop back home... and they never come home alone.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "animated story",
+      "magic coins",
+      "bake sale",
+      "mystery story",
+      "thief caught",
+      "funny karma",
+      "kids stories",
+      "midnight magic"
+    ],
+    "idea": {
+      "type": "mystery",
+      "customer": "Jayden, a kid whose class bake-sale money box keeps getting lighter every day, and everyone blames him while show-off classmate Colby brags about his giant piggy bank",
+      "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
+      "twists": [
+        "In math class Colby's pockets start jumping, and the block coins hop back to the box dragging today's stolen coins with them",
+        "By morning the box is overflowing: the coins' 'friends' came home too. Every coin Colby ever stole, his whole bragged-about piggy bank"
+      ]
+    },
+    "length": "short",
+    "hook": "Someone kept stealing his money\nWatch where the coins go...",
+    "question": "If YOUR stuff could hop back home, what would come back first?",
+    "seconds": 61.66999999999999,
+    "videoId": "ayBkK6PfNHE"
+  },
+  "usage": {
+    "input": 43083,
+    "output": 37175,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 9355,
+        "output": 11242
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 486,
+        "output": 1117
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9497,
+        "output": 8729
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13166,
+        "output": 3757
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 449,
+        "output": 1268
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9635,
+        "output": 9917
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 495,
+        "output": 1145
+      }
+    ]
+  },
+  "b": {
+    "title": "He Hogged The Whole Park. Then The Ball Fought Back!",
+    "description": "Vince says the whole park is his, so Eli asks Bix for a ball that only plays fair. It bonks Vince seven times, and then something nobody expected happens at sunset.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "kids story",
+      "funny story",
+      "magic ball",
+      "park bully",
+      "karma",
+      "animated short",
+      "stories for kids",
+      "comedy"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Eli, a kid who gets kicked off the park grass every day by show-off big kid Vince, who claims the whole park belongs to him",
+      "item": "a lime-green block ball that only plays with fair players: kick it unfairly and it spins back and bonks you",
+      "twists": [
+        "Vince is a ball hog because nobody ever plays with him. When Eli passes him the ball, the ball finally lets Vince kick it, because a pass is fair play",
+        "The next day Vince shows up with his own ball, builds two teams, and picks Eli first"
+      ]
+    },
+    "length": "short",
+    "hook": "He hogged the WHOLE park\nThen the ball fought back...",
+    "question": "Would YOU have passed the ball to Vince?",
+    "seconds": 60.51,
+    "videoId": "MOlh6RfF3P8"
+  },
+  "c": {
+    "title": "He Blamed A Kid For His Window. Then He Wore The Cap!",
+    "description": "Grumpy Mr. Grubb swore Ben broke his window and wanted fifty dollars. So Ben asked Bix for a cap that makes you tell the truth, and left it out as a free gift.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "animated story",
+      "truth cap",
+      "grumpy neighbor",
+      "kids story",
+      "funny story",
+      "magic shop",
+      "story time",
+      "twist ending"
+    ],
+    "idea": {
+      "type": "lesson",
+      "customer": "Ben, a kid blamed by grumpy neighbor Mr. Grubb for breaking his window, who demands fifty dollars or a whole winter of leaf raking",
+      "item": "a cherry-red block cap: whoever wears it can't tell a lie",
+      "twists": [
+        "Mr. Grubb grabs the free cap, and when Ben's mom asks who broke the window, he blurts that he did it himself with golf practice in his living room",
+        "The cap keeps going: Grubb admits he only blamed Ben because he misses kids playing outside his window, which pays off the clue that he watched Ben's games every day. Ben brings the ball back and Grubb plays goalie, badly"
+      ]
+    },
+    "length": "short",
+    "hook": "He swore the kid broke it\nThen he put on the cap...",
+    "question": "Who would YOU give the truth cap to for one day?",
+    "seconds": 58.14,
+    "videoId": "adVSlhtCkHw"
+  }
+}

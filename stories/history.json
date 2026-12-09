@@ -136,7 +136,7 @@
     "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
     "file": "stories/2026-12-08/b.json",
     "videoId": "cjr18Ew4ows",
-    "views": 359,
+    "views": 367,
     "viewsAge": 2
   },
   {
@@ -190,5 +190,38 @@
     "videoId": "ZKzrQ0gEd-Q",
     "views": 0,
     "viewsAge": 1
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "a",
+    "length": "short",
+    "title": "He Stole From The Bake Sale. Then The Coins Hopped Home!",
+    "type": "mystery",
+    "customer": "Jayden, a kid whose class bake-sale money box keeps getting lighter every day, and everyone blames him while show-off classmate Colby brags about his giant piggy bank",
+    "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
+    "file": "stories/2026-12-10/a.json",
+    "videoId": "ayBkK6PfNHE"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "b",
+    "length": "short",
+    "title": "He Hogged The Whole Park. Then The Ball Fought Back!",
+    "type": "comedy",
+    "customer": "Eli, a kid who gets kicked off the park grass every day by show-off big kid Vince, who claims the whole park belongs to him",
+    "item": "a lime-green block ball that only plays with fair players: kick it unfairly and it spins back and bonks you",
+    "file": "stories/2026-12-10/b.json",
+    "videoId": "MOlh6RfF3P8"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "c",
+    "length": "short",
+    "title": "He Blamed A Kid For His Window. Then He Wore The Cap!",
+    "type": "lesson",
+    "customer": "Ben, a kid blamed by grumpy neighbor Mr. Grubb for breaking his window, who demands fifty dollars or a whole winter of leaf raking",
+    "item": "a cherry-red block cap: whoever wears it can't tell a lie",
+    "file": "stories/2026-12-10/c.json",
+    "videoId": "adVSlhtCkHw"
   }
 ]
