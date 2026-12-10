@@ -123,7 +123,7 @@
     "item": "a golden block crown that makes the king's orders come true, but it hates mean orders",
     "file": "stories/2026-12-08/a.json",
     "videoId": "GEr5oU56OxU",
-    "views": 109,
+    "views": 108,
     "viewsAge": 3
   },
   {
@@ -136,7 +136,7 @@
     "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
     "file": "stories/2026-12-08/b.json",
     "videoId": "cjr18Ew4ows",
-    "views": 409,
+    "views": 411,
     "viewsAge": 3
   },
   {
@@ -149,7 +149,7 @@
     "item": "a lime-and-pink block parrot that repeats every word it hears, in the exact voice of whoever said it",
     "file": "stories/2026-12-08/c.json",
     "videoId": "cfTyHt5x-6w",
-    "views": 514,
+    "views": 515,
     "viewsAge": 3
   },
   {
@@ -162,7 +162,7 @@
     "item": "Snowy, a sky-blue block kid who can freeze still as stone and pose as a snowman",
     "file": "stories/2026-12-09/a.json",
     "videoId": "__WsVo9-Oyc",
-    "views": 1186,
+    "views": 1188,
     "viewsAge": 2
   },
   {
@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 0,
+    "views": 6,
     "viewsAge": 1
   },
   {
@@ -239,7 +239,9 @@
     "customer": "Owen, a kid whose cap, toy robot and other stuff keep vanishing, so Mom calls him careless while his big sister Tessa smirks",
     "item": "a golden block star that glows brighter the closer it gets to anything hidden",
     "file": "stories/2026-12-11/a.json",
-    "videoId": "kTIFAGN7iDk"
+    "videoId": "kTIFAGN7iDk",
+    "views": 0,
+    "viewsAge": 0
   },
   {
     "date": "2026-12-11",
@@ -250,6 +252,19 @@
     "customer": "Mateo, a kid whose big brother Rudy has snatched his candy cane every single Christmas for six years",
     "item": "a giant hot-pink striped block candy cane that sticks to anyone who grabs it, and only lets go when they give it away",
     "file": "stories/2026-12-11/c.json",
-    "videoId": "EdccIqzk21w"
+    "videoId": "EdccIqzk21w",
+    "views": 0,
+    "viewsAge": 0
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "b",
+    "length": "short",
+    "title": "He Cut In Line Every Day. Then His Twin Cut HIM!",
+    "type": "comedy",
+    "customer": "Hana, a kid whose show-off classmate Brett cuts in front of her in every single line, every single day",
+    "item": "Block Brett, a sky-blue block copy of Brett who copies everything Brett does, and cuts in front of Brett in every line",
+    "file": "stories/2026-12-11/b.json",
+    "videoId": "NahQWWJkBFs"
   }
 ]

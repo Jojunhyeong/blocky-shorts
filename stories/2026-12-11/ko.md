@@ -40,3 +40,23 @@
 | 13 | Then Rudy dragged out a box. Six years of stolen canes! | 그러더니 루디가 상자를 끌어냈다. 6년 동안 훔친 사탕 지팡이들이었다! |
 | 14 | At midnight, the block cane vanished. The real ones stayed. | 자정이 되자 블록 지팡이는 사라졌다. 진짜 지팡이들은 그대로 남았다. |
 | 15 | Bix's Block Shop keeps one sticky spare. Just in case. | 빅스의 블록 가게에는 끈적이는 여분이 하나 남아 있다. 만약을 위해서. |
+
+## 쇼츠 b (1분 이내)
+### 그는 매일 새치기를 했다. 그러다 쌍둥이가 그를 새치기했다!
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | Brett cut in front of Hana every single day. | 브렛은 매일 하나 앞으로 새치기를 했다. |
+| 2 | "Move it, slowpoke!" he laughed, cutting right in front. | "좀 비켜, 느림보야!" 그는 웃으면서 바로 앞으로 끼어들었다. |
+| 3 | Hana went to Bix's Block Shop, where everything vanishes at midnight. | 하나는 빅스의 블록 가게에 갔다. 그곳에서는 모든 것이 자정에 사라진다. |
+| 4 | "Build me someone who cuts better than Brett," she said. | "브렛보다 새치기를 더 잘하는 사람을 만들어 주세요." 그녀가 말했다. |
+| 5 | Bix clicked blocks together. Block Brett! Same spiky hair, same smirk. | 빅스가 블록을 딸깍딸깍 맞췄다. 블록 브렛이다! 삐죽삐죽한 머리, 똑같은 비웃는 표정이다. |
+| 6 | "He copies everything Brett does," Bix winked. "Everything." | "이 아이는 브렛이 하는 건 뭐든지 따라 해요," 빅스가 윙크하며 말했다. "뭐든지요." |
+| 7 | At the bus stop, Brett shoved ahead. Block Brett cut past him! | 버스 정류장에서 브렛이 앞으로 밀치고 나갔다. 그런데 블록 브렛이 그를 제치고 앞으로 끼어들었다! |
+| 8 | Water fountain? Cut. Pencil sharpener? Cut. | 정수기? 새치기. 연필깎이? 새치기. |
+| 9 | "Hey! No cutting! That's so unfair!" Brett yelled. | "야! 새치기 하지 마! 너무 불공평해!" 브렛이 소리쳤다. |
+| 10 | The whole class went quiet. Brett had just heard himself. | 교실 전체가 조용해졌다. 브렛은 방금 자기 목소리를 들은 것이다. |
+| 11 | Brett stepped back. "You go first, Hana." Block Brett stepped back too. | 브렛이 뒤로 물러섰다. "하나, 먼저 가." 블록 브렛도 뒤로 물러났다. |
+| 12 | At midnight, Block Brett waved goodbye and crumbled into sparkles. | 자정이 되자 블록 브렛은 작별 인사를 하듯 손을 흔들더니 반짝이는 가루가 되어 부서졌다. |
+| 13 | Next morning, Brett wanted a twin too. "Line's back there," Bix said. | 다음 날 아침, 브렛도 쌍둥이를 갖고 싶어 했다. "줄은 저쪽 뒤에 있어요," 빅스가 말했다. |
+| 14 | Now Brett waits his turn at Bix's Block Shop. Every day. | 이제 브렛은 빅스의 블록 가게에서 자기 차례를 기다린다. 매일 매일. |

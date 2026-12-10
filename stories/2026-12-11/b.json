@@ -1,0 +1,536 @@
+{
+  "title": "He Cut In Line Every Day. Then His Twin Cut HIM!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "hana": {
+      "name": "Hana",
+      "skin": "#f1c9a5",
+      "shirt": "#be4bdb",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "bob",
+      "age": "kid",
+      "voice": "Zephyr"
+    },
+    "brett": {
+      "name": "Brett",
+      "skin": "#e0ac7e",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#e8c547",
+      "hairStyle": "spiky",
+      "age": "kid",
+      "voice": "Fenrir"
+    },
+    "twin": {
+      "name": "Block Brett",
+      "skin": "#74c0fc",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#1c7ed6",
+      "hairStyle": "spiky",
+      "age": "kid",
+      "voice": "Umbriel"
+    },
+    "teacher": {
+      "name": "Ms. Park",
+      "skin": "#8d5a3b",
+      "shirt": "#4dabf7",
+      "pants": "#212529",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    }
+  },
+  "shots": [
+    {
+      "say": "Brett cut in front of Hana every single day.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "teacher",
+          "at": [
+            5.2,
+            -1.6
+          ],
+          "face": -90,
+          "hold": "book"
+        },
+        {
+          "id": "hana",
+          "at": [
+            1.5,
+            1.5
+          ],
+          "face": 90,
+          "mood": "sad"
+        },
+        {
+          "id": "brett",
+          "at": [
+            -3,
+            2
+          ],
+          "to": [
+            3.4,
+            1.5
+          ],
+          "pose": "run",
+          "face": 90,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Move it, slowpoke!\" he laughed, cutting right in front.",
+      "set": "school",
+      "cam": "close:brett",
+      "actors": [
+        {
+          "id": "brett",
+          "at": [
+            3.4,
+            1.5
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "hana",
+          "at": [
+            1.5,
+            1.5
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Hana went to Bix's Block Shop, where everything vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "hana",
+          "at": [
+            -3,
+            0.5
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "pose": "walk",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "\"Build me someone who cuts better than Brett,\" she said.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": -20,
+          "mood": "happy"
+        },
+        {
+          "id": "hana",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 30,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix clicked blocks together. Block Brett! Same spiky hair, same smirk.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "pose": "cheer"
+        },
+        {
+          "id": "hana",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": -40,
+          "mood": "happy",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "\"He copies everything Brett does,\" Bix winked. \"Everything.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": -40,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At the bus stop, Brett shoved ahead. Block Brett cut past him!",
+      "set": "street",
+      "cam": "wide",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "hana",
+          "at": [
+            -4,
+            -1.2
+          ],
+          "face": 90,
+          "pose": "laugh"
+        },
+        {
+          "id": "brett",
+          "at": [
+            -2.5,
+            -1
+          ],
+          "to": [
+            1,
+            -1
+          ],
+          "pose": "run",
+          "face": 90
+        },
+        {
+          "id": "twin",
+          "at": [
+            -5,
+            -0.4
+          ],
+          "to": [
+            2.4,
+            -1
+          ],
+          "pose": "run",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "Water fountain? Cut. Pencil sharpener? Cut.",
+      "set": "school",
+      "cam": "mid",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "hana",
+          "at": [
+            -2,
+            1.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        },
+        {
+          "id": "brett",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 90,
+          "pose": "angry"
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.6,
+            1.5
+          ],
+          "face": -40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "\"Hey! No cutting! That's so unfair!\" Brett yelled.",
+      "set": "school",
+      "cam": "face:brett",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "brett",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 0,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.6,
+            1.5
+          ],
+          "face": -40,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "The whole class went quiet. Brett had just heard himself.",
+      "set": "school",
+      "cam": "wide",
+      "punch": true,
+      "actors": [
+        {
+          "id": "teacher",
+          "at": [
+            5,
+            -1.6
+          ],
+          "face": -90,
+          "pose": "shock",
+          "hold": "book"
+        },
+        {
+          "id": "hana",
+          "at": [
+            -2,
+            1.5
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "brett",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 0,
+          "pose": "shock"
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.6,
+            1.5
+          ],
+          "face": -40,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Brett stepped back. \"You go first, Hana.\" Block Brett stepped back too.",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "hana",
+          "at": [
+            -1.5,
+            1.5
+          ],
+          "face": 60,
+          "mood": "happy"
+        },
+        {
+          "id": "brett",
+          "at": [
+            0.3,
+            1.5
+          ],
+          "to": [
+            1,
+            2.2
+          ],
+          "pose": "walk",
+          "face": -60,
+          "mood": "sad",
+          "talk": true
+        },
+        {
+          "id": "twin",
+          "at": [
+            1.8,
+            1.5
+          ],
+          "to": [
+            2.6,
+            2.2
+          ],
+          "pose": "walk",
+          "face": -60,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Block Brett waved goodbye and crumbled into sparkles.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "hana",
+          "at": [
+            -1,
+            -0.8
+          ],
+          "face": 60,
+          "pose": "wave",
+          "mood": "sad"
+        },
+        {
+          "id": "twin",
+          "at": [
+            1,
+            -0.8
+          ],
+          "face": -60,
+          "pose": "vanish"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Brett wanted a twin too. \"Line's back there,\" Bix said.",
+      "set": "shop",
+      "cam": "mid",
+      "sfx": "fail",
+      "punch": true,
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 30,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "brett",
+          "at": [
+            0.6,
+            0.4
+          ],
+          "face": -20,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Now Brett waits his turn at Bix's Block Shop. Every day.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "hana",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 30,
+          "mood": "happy"
+        },
+        {
+          "id": "brett",
+          "at": [
+            2.4,
+            0.6
+          ],
+          "face": -90,
+          "pose": "sad"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "He cut EVERY line at school\nThen his twin showed up..."
+}

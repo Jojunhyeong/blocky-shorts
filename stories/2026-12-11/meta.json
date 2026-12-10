@@ -31,33 +31,18 @@
     "videoId": "kTIFAGN7iDk"
   },
   "usage": {
-    "input": 30579,
-    "output": 32644,
+    "input": 10561,
+    "output": 10794,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 9796,
-        "output": 8980
+        "input": 10061,
+        "output": 9644
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 489,
-        "output": 1116
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 9907,
-        "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 9907,
-        "output": 9470
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 480,
-        "output": 1078
+        "input": 500,
+        "output": 1150
       }
     ]
   },
@@ -90,5 +75,35 @@
     "question": "What would YOU want stuck to your sibling's hand for one day?",
     "seconds": 56.190000000000005,
     "videoId": "EdccIqzk21w"
+  },
+  "b": {
+    "title": "He Cut In Line Every Day. Then His Twin Cut HIM!",
+    "description": "Brett cut in front of Hana in every line, every day. So Bix built a block copy of Brett who does everything Brett does, including the cutting. But Brett wasn't ready for what happened next!",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "animated story",
+      "line cutter",
+      "karma story",
+      "funny story for kids",
+      "magic shop",
+      "block twin",
+      "school story",
+      "midnight magic"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Hana, a kid whose show-off classmate Brett cuts in front of her in every single line, every single day",
+      "item": "Block Brett, a sky-blue block copy of Brett who copies everything Brett does, and cuts in front of Brett in every line",
+      "twists": [
+        "Fed up, Brett yells 'No cutting! That's so unfair!', hears himself in front of the whole class, and lets Hana go first. Block Brett copies that too",
+        "Next morning Brett comes to Bix's shop wanting a twin of his own, and Bix sends him to the very back of the line"
+      ]
+    },
+    "length": "short",
+    "hook": "He cut EVERY line at school\nThen his twin showed up...",
+    "question": "Who cuts in line at YOUR school, and what would Bix build for them?",
+    "seconds": 62.18000000000001,
+    "videoId": "NahQWWJkBFs"
   }
 }
