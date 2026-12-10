@@ -1,0 +1,569 @@
+{
+  "title": "He Stole His Brother's Candy Cane. Then It Stuck!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "mateo": {
+      "name": "Mateo",
+      "skin": "#d9a066",
+      "shirt": "#4dabf7",
+      "pants": "#343a40",
+      "hair": "#3b2314",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "rudy": {
+      "name": "Rudy",
+      "skin": "#c68642",
+      "shirt": "#f08c00",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "spiky",
+      "age": "teen",
+      "voice": "Umbriel"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#d9a066",
+      "shirt": "#ae3ec9",
+      "pants": "#212529",
+      "hair": "#3b2314",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every Christmas, big brother Rudy snatched Mateo's candy cane.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "mateo",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "sad"
+        },
+        {
+          "id": "rudy",
+          "at": [
+            1.2,
+            2.5
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "candycane"
+        }
+      ]
+    },
+    {
+      "say": "So Mateo visited Bix's Block Shop, where builds vanish at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            -1.5,
+            0.5
+          ],
+          "to": [
+            0,
+            0.4
+          ],
+          "pose": "walk",
+          "face": 0
+        }
+      ]
+    },
+    {
+      "say": "\"Make a candy cane he can't steal,\" Mateo begged.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a giant striped block candy cane.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "candycane",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#ff4d8d",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.8,
+            -2.3
+          ],
+          "face": -30,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 180,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Grab it, it sticks. Give it away, it lets go,\" Bix winked.",
+      "set": "shop",
+      "cam": "close:bix",
+      "props": [
+        {
+          "item": "candycane",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#ff4d8d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Outside, Rudy snatched it right out of Mateo's hand.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "weather": "snow",
+      "music": "tense",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "mateo",
+          "at": [
+            1.5,
+            0
+          ],
+          "face": -90,
+          "pose": "shock"
+        },
+        {
+          "id": "rudy",
+          "at": [
+            -5,
+            0
+          ],
+          "to": [
+            0.3,
+            0
+          ],
+          "pose": "run",
+          "face": 90,
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        }
+      ]
+    },
+    {
+      "say": "He tried to let go. He couldn't.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "weather": "snow",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            -0.6,
+            0
+          ],
+          "face": 30,
+          "pose": "shock",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Why is your brother's candy cane glued to you?\" Mom asked.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "mateo",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "rudy",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "shock",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        },
+        {
+          "id": "mom",
+          "at": [
+            0,
+            3
+          ],
+          "face": 30,
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Rudy turned red. Mateo tried very hard not to laugh.",
+      "set": "kitchen",
+      "cam": "face:rudy",
+      "time": "evening",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "shock",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Soap. Butter. A nap. Still stuck.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sad",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        }
+      ]
+    },
+    {
+      "say": "\"Just give it back,\" Mateo said.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "sad",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            -1.5,
+            1
+          ],
+          "face": -60,
+          "mood": "normal",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Rudy held it out. Pop! It came right off.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            -2.5,
+            1
+          ],
+          "face": 60,
+          "pose": "hug",
+          "mood": "happy"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            -0.5,
+            1
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        }
+      ]
+    },
+    {
+      "say": "Then Rudy dragged out a box. Six years of stolen canes!",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            0,
+            1.5
+          ],
+          "size": 1.4
+        },
+        {
+          "item": "candycane",
+          "at": [
+            -0.8,
+            2.2
+          ]
+        },
+        {
+          "item": "candycane",
+          "at": [
+            0.8,
+            2.2
+          ]
+        },
+        {
+          "item": "candycane",
+          "at": [
+            -0.4,
+            2.6
+          ]
+        },
+        {
+          "item": "candycane",
+          "at": [
+            0.4,
+            2.6
+          ]
+        },
+        {
+          "item": "candycane",
+          "at": [
+            0,
+            2.3
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "rudy",
+          "at": [
+            -1.8,
+            1.2
+          ],
+          "face": 60,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "mateo",
+          "at": [
+            1.8,
+            1.2
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "candycane",
+          "holdColor": "#ff4d8d"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the block cane vanished. The real ones stayed.",
+      "set": "room",
+      "cam": "close:mateo",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "candycane",
+          "at": [
+            -0.6,
+            1.8
+          ]
+        },
+        {
+          "item": "candycane",
+          "at": [
+            0.6,
+            1.8
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "mateo",
+          "at": [
+            0,
+            1
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "hold": "candycane"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop keeps one sticky spare. Just in case.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "props": [
+        {
+          "item": "candycane",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.2,
+          "color": "#ff4d8d",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "His brother stole it 6 years\nThis time it STUCK..."
+}

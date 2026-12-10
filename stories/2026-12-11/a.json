@@ -1,0 +1,571 @@
+{
+  "title": "Everyone Called Him Careless. Then The Star Glowed!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "owen": {
+      "name": "Owen",
+      "skin": "#8d5524",
+      "shirt": "#f08c00",
+      "pants": "#343a40",
+      "hair": "#1b1b1b",
+      "hairStyle": "curly",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "tessa": {
+      "name": "Tessa",
+      "skin": "#a0662f",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#2b1d14",
+      "hairStyle": "long",
+      "voice": "Laomedeia",
+      "age": "teen"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#8d5524",
+      "shirt": "#3bc9db",
+      "pants": "#5c3d2e",
+      "hair": "#1b1b1b",
+      "hairStyle": "bun",
+      "voice": "Kore",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Owen's things kept vanishing. Everyone blamed him.",
+      "set": "room",
+      "cam": "mid",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "owen",
+          "at": [
+            0.5,
+            1
+          ],
+          "face": 20,
+          "pose": "sad",
+          "mood": "sad",
+          "label": "?"
+        },
+        {
+          "id": "mom",
+          "at": [
+            3,
+            1
+          ],
+          "face": -60,
+          "pose": "point",
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, anything gets built. It vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "owen",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 150,
+          "pose": "walk",
+          "to": [
+            -0.5,
+            0.3
+          ],
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"My cap, my robot, all gone! Mom says I'm careless,\" Owen said.",
+      "set": "shop",
+      "cam": "close:owen",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "owen",
+          "at": [
+            -0.5,
+            0.3
+          ],
+          "face": 30,
+          "pose": "sad",
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a golden star that glows near anything hidden.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.6,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "point",
+          "mood": "happy"
+        },
+        {
+          "id": "owen",
+          "at": [
+            -0.8,
+            0.3
+          ],
+          "face": 20,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At home, Mom groaned. \"Now my phone's missing too!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 50,
+          "pose": "shock",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "owen",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "hold": "star",
+          "holdColor": "#ffd43b",
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "Big sister Tessa just smirked.",
+      "set": "kitchen",
+      "cam": "face:tessa",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "tessa",
+          "at": [
+            3.5,
+            3
+          ],
+          "face": -20,
+          "wear": "backpack",
+          "wearColor": "#7048e8",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Then the star blazed and dragged Owen toward Tessa's room.",
+      "set": "room",
+      "cam": "wide",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "owen",
+          "at": [
+            6,
+            2
+          ],
+          "to": [
+            1.5,
+            1
+          ],
+          "face": -90,
+          "pose": "run",
+          "hold": "star",
+          "holdColor": "#ffd43b",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Stay out, loser!\" Tessa snapped.",
+      "set": "room",
+      "cam": "close:tessa",
+      "actors": [
+        {
+          "id": "tessa",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 50,
+          "pose": "angry",
+          "wear": "backpack",
+          "wearColor": "#7048e8",
+          "talk": true
+        },
+        {
+          "id": "owen",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -60,
+          "hold": "star",
+          "holdColor": "#ffd43b",
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "The star zoomed under her bed. His cap! His robot! Everything!",
+      "set": "room",
+      "cam": "high",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -2.6,
+            0.4
+          ],
+          "y": 1,
+          "color": "#ffd43b",
+          "spin": true
+        },
+        {
+          "item": "pile",
+          "at": [
+            -2.8,
+            0.9
+          ]
+        },
+        {
+          "item": "robot",
+          "at": [
+            -1.9,
+            1.3
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "item": "cap",
+          "at": [
+            -3.4,
+            1.4
+          ],
+          "color": "#fa5252"
+        }
+      ],
+      "actors": [
+        {
+          "id": "owen",
+          "at": [
+            0.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "tessa",
+          "at": [
+            2.5,
+            1
+          ],
+          "face": -60,
+          "pose": "shock",
+          "wear": "backpack",
+          "wearColor": "#7048e8"
+        }
+      ]
+    },
+    {
+      "say": "Tessa shouted, \"He put it there himself!\"",
+      "set": "room",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.8,
+            0.9
+          ]
+        },
+        {
+          "item": "robot",
+          "at": [
+            -1.9,
+            1.3
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "item": "cap",
+          "at": [
+            -3.4,
+            1.4
+          ],
+          "color": "#fa5252"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            4,
+            1.5
+          ],
+          "face": -60,
+          "pose": "shock",
+          "mood": "shock"
+        },
+        {
+          "id": "tessa",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": 60,
+          "pose": "point",
+          "mood": "angry",
+          "wear": "backpack",
+          "wearColor": "#7048e8",
+          "talk": true
+        },
+        {
+          "id": "owen",
+          "at": [
+            -0.8,
+            1.5
+          ],
+          "face": 40,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "But the star glowed even brighter at Tessa's backpack.",
+      "set": "room",
+      "cam": "close:tessa",
+      "time": "evening",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0.4,
+            1.6
+          ],
+          "y": 1.6,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "tessa",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -30,
+          "pose": "shock",
+          "mood": "shock",
+          "wear": "backpack",
+          "wearColor": "#7048e8"
+        }
+      ]
+    },
+    {
+      "say": "Inside: Mom's missing phone. Tessa had been playing on it all week!",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "punch": true,
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            3.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "phone",
+          "holdColor": "#e64980"
+        },
+        {
+          "id": "tessa",
+          "at": [
+            1,
+            1.2
+          ],
+          "face": 60,
+          "pose": "fall",
+          "wear": "backpack",
+          "wearColor": "#7048e8"
+        },
+        {
+          "id": "owen",
+          "at": [
+            -1.5,
+            1.5
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"You're grounded,\" Mom said. \"From BOTH phones.\"",
+      "set": "room",
+      "cam": "face:mom",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            3.5,
+            1.5
+          ],
+          "face": -20,
+          "pose": "angry",
+          "hold": "phone",
+          "holdColor": "#e64980",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the star sparkled away. Owen hugged his robot.",
+      "set": "room",
+      "cam": "close:owen",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -3.6,
+            0.6
+          ],
+          "y": 1.6,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "owen",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "hug",
+          "hold": "robot",
+          "holdColor": "#4dabf7",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Thanks to Bix's Block Shop, Owen hasn't lost anything since.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "owen",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "wave",
+          "hold": "robot",
+          "holdColor": "#4dabf7",
+          "wear": "cap",
+          "wearColor": "#fa5252",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "His stuff kept DISAPPEARING\nFollow the glowing star..."
+}

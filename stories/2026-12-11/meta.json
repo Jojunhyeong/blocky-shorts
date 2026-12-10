@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "a": {
+    "title": "Everyone Called Him Careless. Then The Star Glowed!",
+    "description": "Owen's stuff keeps disappearing, and everyone says it's his own fault. Bix builds him a golden star that glows near anything hidden, and it leads straight to a sneaky surprise.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "mystery story",
+      "magic star",
+      "sneaky sister",
+      "kids story",
+      "animated short",
+      "funny story",
+      "justice story",
+      "midnight magic"
+    ],
+    "idea": {
+      "type": "mystery",
+      "customer": "Owen, a kid whose cap, toy robot and other stuff keep vanishing, so Mom calls him careless while his big sister Tessa smirks",
+      "item": "a golden block star that glows brighter the closer it gets to anything hidden",
+      "twists": [
+        "The star drags Owen under Tessa's bed, where all his missing stuff is piled up. She was hiding it all along.",
+        "The star keeps glowing at Tessa's backpack. Inside is Mom's missing phone (planted when Mom complains it's gone). Tessa had been playing on it all week, and she gets grounded from both phones."
+      ]
+    },
+    "length": "short",
+    "hook": "His stuff kept DISAPPEARING\nFollow the glowing star...",
+    "question": "What would YOU want the magic star to find?",
+    "seconds": 61.19000000000001,
+    "videoId": "kTIFAGN7iDk"
+  },
+  "usage": {
+    "input": 30579,
+    "output": 32644,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 9796,
+        "output": 8980
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 489,
+        "output": 1116
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9907,
+        "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 9907,
+        "output": 9470
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 480,
+        "output": 1078
+      }
+    ]
+  },
+  "c": {
+    "title": "He Stole His Brother's Candy Cane. Then It Stuck!",
+    "description": "Every Christmas, big brother Rudy snatched Mateo's candy cane. So Bix built one that grabs back. Watch what happens when Rudy can't let go!",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "christmas story",
+      "candy cane",
+      "big brother",
+      "funny short",
+      "kids story",
+      "karma",
+      "magic shop",
+      "animated story"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Mateo, a kid whose big brother Rudy has snatched his candy cane every single Christmas for six years",
+      "item": "a giant hot-pink striped block candy cane that sticks to anyone who grabs it, and only lets go when they give it away",
+      "twists": [
+        "Rudy grabs the cane and gets stuck to it all day. The only way to unstick it is to give it back to Mateo, and it pops right off.",
+        "Rudy drags out a box from under his bed: every candy cane he stole from Mateo in six years. Mateo gets them all back. When the block cane vanishes at midnight, the real ones stay."
+      ]
+    },
+    "length": "short",
+    "hook": "His brother stole it 6 years\nThis time it STUCK...",
+    "question": "What would YOU want stuck to your sibling's hand for one day?",
+    "seconds": 56.190000000000005,
+    "videoId": "EdccIqzk21w"
+  }
+}

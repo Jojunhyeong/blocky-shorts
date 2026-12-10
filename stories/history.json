@@ -32,7 +32,7 @@
     "file": "stories/2026-12-05/a.json",
     "videoId": "94rH1JAb4vI",
     "views": 637,
-    "viewsAge": 5,
+    "viewsAge": 6,
     "expanded": "2026-12-07"
   },
   {
@@ -45,7 +45,7 @@
     "videoId": "XlVoXuRR6J8",
     "note": "대본 파일은 기록 충돌로 유실(2026-12-07). 제목·줄거리는 YouTube 설명에서 복원",
     "views": 42,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-07",
@@ -57,8 +57,8 @@
     "item": "Detective Dot, a pink block detective girl with a nose for crumbs",
     "file": "stories/2026-12-07/x.json",
     "videoId": "2vqZFc_fEfQ",
-    "views": 1362,
-    "viewsAge": 3
+    "views": 1363,
+    "viewsAge": 4
   },
   {
     "date": "2026-12-07",
@@ -70,8 +70,8 @@
     "item": "a giant pink block cake that tastes perfect to the right person and like pickles and socks to anyone who grabs it",
     "file": "stories/2026-12-07/b.json",
     "videoId": "xgy-2d_5TgU",
-    "views": 40,
-    "viewsAge": 3
+    "views": 46,
+    "viewsAge": 4
   },
   {
     "date": "2026-12-07",
@@ -83,8 +83,8 @@
     "item": "a sky-blue block phone that can call anyone, even your future self",
     "file": "stories/2026-12-07/a.json",
     "videoId": "yVQBqm_u-z4",
-    "views": 286,
-    "viewsAge": 3
+    "views": 290,
+    "viewsAge": 4
   },
   {
     "date": "2026-12-07",
@@ -96,8 +96,8 @@
     "item": "a glowing orange block key: open any door with it and you step out right next to whoever you're thinking of",
     "file": "stories/2026-12-07/c.json",
     "videoId": "p_UI1wY2h84",
-    "views": 124,
-    "viewsAge": 3
+    "views": 133,
+    "viewsAge": 4
   },
   {
     "date": "2026-12-07",
@@ -110,8 +110,8 @@
     "file": "stories/2026-12-07/long.json",
     "from": "stories/2026-12-05/a.json",
     "videoId": "a1QZiCW4Qzw",
-    "views": 1,
-    "viewsAge": 3
+    "views": 2,
+    "viewsAge": 4
   },
   {
     "date": "2026-12-08",
@@ -123,8 +123,8 @@
     "item": "a golden block crown that makes the king's orders come true, but it hates mean orders",
     "file": "stories/2026-12-08/a.json",
     "videoId": "GEr5oU56OxU",
-    "views": 56,
-    "viewsAge": 2
+    "views": 109,
+    "viewsAge": 3
   },
   {
     "date": "2026-12-08",
@@ -136,8 +136,8 @@
     "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
     "file": "stories/2026-12-08/b.json",
     "videoId": "cjr18Ew4ows",
-    "views": 367,
-    "viewsAge": 2
+    "views": 409,
+    "viewsAge": 3
   },
   {
     "date": "2026-12-08",
@@ -149,8 +149,8 @@
     "item": "a lime-and-pink block parrot that repeats every word it hears, in the exact voice of whoever said it",
     "file": "stories/2026-12-08/c.json",
     "videoId": "cfTyHt5x-6w",
-    "views": 334,
-    "viewsAge": 2
+    "views": 514,
+    "viewsAge": 3
   },
   {
     "date": "2026-12-09",
@@ -162,8 +162,8 @@
     "item": "Snowy, a sky-blue block kid who can freeze still as stone and pose as a snowman",
     "file": "stories/2026-12-09/a.json",
     "videoId": "__WsVo9-Oyc",
-    "views": 0,
-    "viewsAge": 1
+    "views": 1186,
+    "viewsAge": 2
   },
   {
     "date": "2026-12-09",
@@ -175,8 +175,8 @@
     "item": "a hot-pink block diary that won't show its pages to a snoop. Instead it reads the snoop's own secrets out loud",
     "file": "stories/2026-12-09/b.json",
     "videoId": "ySuNQ_TqJN0",
-    "views": 0,
-    "viewsAge": 1
+    "views": 1257,
+    "viewsAge": 2
   },
   {
     "date": "2026-12-09",
@@ -189,7 +189,7 @@
     "file": "stories/2026-12-09/c.json",
     "videoId": "ZKzrQ0gEd-Q",
     "views": 0,
-    "viewsAge": 1
+    "viewsAge": 2
   },
   {
     "date": "2026-12-10",
@@ -200,7 +200,9 @@
     "customer": "Jayden, a kid whose class bake-sale money box keeps getting lighter every day, and everyone blames him while show-off classmate Colby brags about his giant piggy bank",
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
-    "videoId": "ayBkK6PfNHE"
+    "videoId": "ayBkK6PfNHE",
+    "views": 0,
+    "viewsAge": 1
   },
   {
     "date": "2026-12-10",
@@ -211,7 +213,9 @@
     "customer": "Eli, a kid who gets kicked off the park grass every day by show-off big kid Vince, who claims the whole park belongs to him",
     "item": "a lime-green block ball that only plays with fair players: kick it unfairly and it spins back and bonks you",
     "file": "stories/2026-12-10/b.json",
-    "videoId": "MOlh6RfF3P8"
+    "videoId": "MOlh6RfF3P8",
+    "views": 0,
+    "viewsAge": 1
   },
   {
     "date": "2026-12-10",
@@ -222,6 +226,30 @@
     "customer": "Ben, a kid blamed by grumpy neighbor Mr. Grubb for breaking his window, who demands fifty dollars or a whole winter of leaf raking",
     "item": "a cherry-red block cap: whoever wears it can't tell a lie",
     "file": "stories/2026-12-10/c.json",
-    "videoId": "adVSlhtCkHw"
+    "videoId": "adVSlhtCkHw",
+    "views": 0,
+    "viewsAge": 1
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "a",
+    "length": "short",
+    "title": "Everyone Called Him Careless. Then The Star Glowed!",
+    "type": "mystery",
+    "customer": "Owen, a kid whose cap, toy robot and other stuff keep vanishing, so Mom calls him careless while his big sister Tessa smirks",
+    "item": "a golden block star that glows brighter the closer it gets to anything hidden",
+    "file": "stories/2026-12-11/a.json",
+    "videoId": "kTIFAGN7iDk"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "c",
+    "length": "short",
+    "title": "He Stole His Brother's Candy Cane. Then It Stuck!",
+    "type": "comedy",
+    "customer": "Mateo, a kid whose big brother Rudy has snatched his candy cane every single Christmas for six years",
+    "item": "a giant hot-pink striped block candy cane that sticks to anyone who grabs it, and only lets go when they give it away",
+    "file": "stories/2026-12-11/c.json",
+    "videoId": "EdccIqzk21w"
   }
 ]
