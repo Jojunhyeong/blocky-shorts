@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 6,
+    "views": 128,
     "viewsAge": 1
   },
   {
@@ -265,6 +265,8 @@
     "customer": "Hana, a kid whose show-off classmate Brett cuts in front of her in every single line, every single day",
     "item": "Block Brett, a sky-blue block copy of Brett who copies everything Brett does, and cuts in front of Brett in every line",
     "file": "stories/2026-12-11/b.json",
-    "videoId": "NahQWWJkBFs"
+    "videoId": "NahQWWJkBFs",
+    "views": 0,
+    "viewsAge": 0
   }
 ]
