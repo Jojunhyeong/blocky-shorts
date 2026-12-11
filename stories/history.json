@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 213,
+    "views": 216,
     "viewsAge": 2
   },
   {
@@ -240,7 +240,7 @@
     "item": "a golden block star that glows brighter the closer it gets to anything hidden",
     "file": "stories/2026-12-11/a.json",
     "videoId": "kTIFAGN7iDk",
-    "views": 0,
+    "views": 16,
     "viewsAge": 1
   },
   {
@@ -278,7 +278,9 @@
     "customer": "Tia, a kid whose babysitter Rhonda eats every snack in the house every Friday night, then tells Mom that Tia did it",
     "item": "Pixel, a lavender block cat that builds a block copy of anything she sees someone eat",
     "file": "stories/2026-12-12/a.json",
-    "videoId": "pq7aWaxBQ2M"
+    "videoId": "pq7aWaxBQ2M",
+    "views": 0,
+    "viewsAge": 0
   },
   {
     "date": "2026-12-12",
@@ -289,6 +291,8 @@
     "customer": "Sofia, a kid blamed by her dad for peeking at the Christmas presents every night, while her big sister June smirks",
     "item": "a sky-blue block sticky note that writes the name of anyone who touches whatever it's stuck on",
     "file": "stories/2026-12-12/b.json",
-    "videoId": "fnWzhKpvfWY"
+    "videoId": "fnWzhKpvfWY",
+    "views": 0,
+    "viewsAge": 0
   }
 ]
