@@ -32,7 +32,7 @@
     "file": "stories/2026-12-05/a.json",
     "videoId": "94rH1JAb4vI",
     "views": 637,
-    "viewsAge": 6,
+    "viewsAge": 7,
     "expanded": "2026-12-07"
   },
   {
@@ -45,7 +45,7 @@
     "videoId": "XlVoXuRR6J8",
     "note": "대본 파일은 기록 충돌로 유실(2026-12-07). 제목·줄거리는 YouTube 설명에서 복원",
     "views": 42,
-    "viewsAge": 5
+    "viewsAge": 6
   },
   {
     "date": "2026-12-07",
@@ -58,7 +58,7 @@
     "file": "stories/2026-12-07/x.json",
     "videoId": "2vqZFc_fEfQ",
     "views": 1363,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-07",
@@ -71,7 +71,7 @@
     "file": "stories/2026-12-07/b.json",
     "videoId": "xgy-2d_5TgU",
     "views": 46,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-07",
@@ -84,7 +84,7 @@
     "file": "stories/2026-12-07/a.json",
     "videoId": "yVQBqm_u-z4",
     "views": 290,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-07",
@@ -97,7 +97,7 @@
     "file": "stories/2026-12-07/c.json",
     "videoId": "p_UI1wY2h84",
     "views": 133,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-07",
@@ -111,7 +111,7 @@
     "from": "stories/2026-12-05/a.json",
     "videoId": "a1QZiCW4Qzw",
     "views": 2,
-    "viewsAge": 4
+    "viewsAge": 5
   },
   {
     "date": "2026-12-08",
@@ -124,7 +124,7 @@
     "file": "stories/2026-12-08/a.json",
     "videoId": "GEr5oU56OxU",
     "views": 111,
-    "viewsAge": 3
+    "viewsAge": 4
   },
   {
     "date": "2026-12-08",
@@ -137,7 +137,7 @@
     "file": "stories/2026-12-08/b.json",
     "videoId": "cjr18Ew4ows",
     "views": 420,
-    "viewsAge": 3
+    "viewsAge": 4
   },
   {
     "date": "2026-12-08",
@@ -150,7 +150,7 @@
     "file": "stories/2026-12-08/c.json",
     "videoId": "cfTyHt5x-6w",
     "views": 529,
-    "viewsAge": 3
+    "viewsAge": 4
   },
   {
     "date": "2026-12-09",
@@ -163,7 +163,7 @@
     "file": "stories/2026-12-09/a.json",
     "videoId": "__WsVo9-Oyc",
     "views": 1185,
-    "viewsAge": 2
+    "viewsAge": 3
   },
   {
     "date": "2026-12-09",
@@ -176,7 +176,7 @@
     "file": "stories/2026-12-09/b.json",
     "videoId": "ySuNQ_TqJN0",
     "views": 1255,
-    "viewsAge": 2
+    "viewsAge": 3
   },
   {
     "date": "2026-12-09",
@@ -189,7 +189,7 @@
     "file": "stories/2026-12-09/c.json",
     "videoId": "ZKzrQ0gEd-Q",
     "views": 0,
-    "viewsAge": 2
+    "viewsAge": 3
   },
   {
     "date": "2026-12-10",
@@ -201,8 +201,8 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 192,
-    "viewsAge": 1
+    "views": 200,
+    "viewsAge": 2
   },
   {
     "date": "2026-12-10",
@@ -215,7 +215,7 @@
     "file": "stories/2026-12-10/b.json",
     "videoId": "MOlh6RfF3P8",
     "views": 0,
-    "viewsAge": 1
+    "viewsAge": 2
   },
   {
     "date": "2026-12-10",
@@ -227,8 +227,8 @@
     "item": "a cherry-red block cap: whoever wears it can't tell a lie",
     "file": "stories/2026-12-10/c.json",
     "videoId": "adVSlhtCkHw",
-    "views": 434,
-    "viewsAge": 1
+    "views": 652,
+    "viewsAge": 2
   },
   {
     "date": "2026-12-11",
@@ -241,7 +241,7 @@
     "file": "stories/2026-12-11/a.json",
     "videoId": "kTIFAGN7iDk",
     "views": 0,
-    "viewsAge": 0
+    "viewsAge": 1
   },
   {
     "date": "2026-12-11",
@@ -254,7 +254,7 @@
     "file": "stories/2026-12-11/c.json",
     "videoId": "EdccIqzk21w",
     "views": 0,
-    "viewsAge": 0
+    "viewsAge": 1
   },
   {
     "date": "2026-12-11",
@@ -267,6 +267,6 @@
     "file": "stories/2026-12-11/b.json",
     "videoId": "NahQWWJkBFs",
     "views": 0,
-    "viewsAge": 0
+    "viewsAge": 1
   }
 ]
