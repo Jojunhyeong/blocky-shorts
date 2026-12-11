@@ -162,7 +162,7 @@
     "item": "Snowy, a sky-blue block kid who can freeze still as stone and pose as a snowman",
     "file": "stories/2026-12-09/a.json",
     "videoId": "__WsVo9-Oyc",
-    "views": 1236,
+    "views": 1237,
     "viewsAge": 3
   },
   {
@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 218,
+    "views": 219,
     "viewsAge": 2
   },
   {
@@ -227,7 +227,7 @@
     "item": "a cherry-red block cap: whoever wears it can't tell a lie",
     "file": "stories/2026-12-10/c.json",
     "videoId": "adVSlhtCkHw",
-    "views": 905,
+    "views": 901,
     "viewsAge": 2
   },
   {
@@ -240,7 +240,7 @@
     "item": "a golden block star that glows brighter the closer it gets to anything hidden",
     "file": "stories/2026-12-11/a.json",
     "videoId": "kTIFAGN7iDk",
-    "views": 106,
+    "views": 142,
     "viewsAge": 1
   },
   {
@@ -294,5 +294,16 @@
     "videoId": "fnWzhKpvfWY",
     "views": 0,
     "viewsAge": 0
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "c",
+    "length": "short",
+    "title": "Her Sister Made Unfair Rules. Then The Book Got HER!",
+    "type": "lesson",
+    "customer": "Kenzie, a kid whose big sister Paige babysits every Saturday, bans TV, cookies and phones for Kenzie, then breaks every one of those rules herself",
+    "item": "a tangerine block rule book: every rule written in it, EVERYBODY must follow, even whoever wrote it",
+    "file": "stories/2026-12-12/c.json",
+    "videoId": "H5NX9C7n-tU"
   }
 ]

@@ -1,0 +1,525 @@
+{
+  "title": "Her Sister Made Unfair Rules. Then The Book Got HER!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "kenzie": {
+      "name": "Kenzie",
+      "skin": "#8d5524",
+      "shirt": "#ffd43b",
+      "pants": "#7048e8",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Laomedeia"
+    },
+    "paige": {
+      "name": "Paige",
+      "skin": "#8d5524",
+      "shirt": "#e64980",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "long",
+      "voice": "Aoede",
+      "age": "teen"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#7a4a2a",
+      "shirt": "#4dabf7",
+      "pants": "#495057",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "voice": "Sulafat",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Paige wrote all the rules. Then the rules got her.",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "paige",
+          "at": [
+            1.2,
+            2.6
+          ],
+          "face": -60,
+          "pose": "point",
+          "hold": "note",
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop builds anything. It vanishes at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "kenzie",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": 160,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"No TV, no cookies, bed at seven. Then my sister breaks every rule!\"",
+      "set": "shop",
+      "cam": "close:kenzie",
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": 20,
+          "pose": "sad",
+          "talk": true
+        },
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        }
+      ]
+    },
+    {
+      "say": "Babysitter Paige munched cookies on her phone.",
+      "set": "kitchen",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#e64980"
+        }
+      ],
+      "actors": [
+        {
+          "id": "paige",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "pose": "eat",
+          "hold": "cookie",
+          "mood": "happy"
+        },
+        {
+          "id": "kenzie",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a rule book. \"Everybody follows it. Everybody.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ff922b",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "kenzie",
+          "at": [
+            0.6,
+            0.4
+          ],
+          "face": 160,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Kenzie wrote a secret rule on page one.",
+      "set": "shop",
+      "cam": "close:kenzie",
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": 0,
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "mood": "happy",
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "Paige snatched it. \"My rules!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "paige",
+          "at": [
+            1.2,
+            2.8
+          ],
+          "face": -60,
+          "pose": "point",
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "talk": true,
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "She wrote \"No cookies!\" Her own cookie flew away.",
+      "set": "kitchen",
+      "cam": "close:paige",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            3,
+            2.5
+          ],
+          "y": 1.5,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "paige",
+          "at": [
+            1.2,
+            2.8
+          ],
+          "face": 20,
+          "pose": "shock",
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"No phones!\" Her phone flew too.",
+      "set": "kitchen",
+      "cam": "wide",
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            5,
+            3
+          ],
+          "y": 1.5,
+          "color": "#e64980",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "paige",
+          "at": [
+            1.2,
+            2.8
+          ],
+          "face": 60,
+          "pose": "angry",
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "talk": true
+        },
+        {
+          "id": "kenzie",
+          "at": [
+            -2,
+            3
+          ],
+          "face": 30,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"Bedtime at seven!\" At seven, Paige snored on the table.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "thud",
+      "speaker": "paige",
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            0.8,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#ff922b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "paige",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "pose": "sleep"
+        },
+        {
+          "id": "kenzie",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "Mom came home and read Paige's rules.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "time": "night",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -3,
+            3
+          ],
+          "to": [
+            -0.5,
+            3
+          ],
+          "face": 30,
+          "pose": "walk",
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "mood": "shock"
+        },
+        {
+          "id": "paige",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "\"Great rules, Paige. You'll follow them all week.\"",
+      "set": "kitchen",
+      "cam": "face:mom",
+      "time": "night",
+      "punch": true,
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -0.5,
+            3
+          ],
+          "face": 40,
+          "hold": "book",
+          "holdColor": "#ff922b",
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "paige",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the book vanished, with Kenzie's secret rule: bedtime stories from Paige.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            -3.2,
+            -0.4
+          ],
+          "y": 0.62,
+          "color": "#ff922b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Then Paige knocked, holding a storybook. \"Rule's gone. I'm reading anyway.\"",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "kenzie",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "paige",
+          "at": [
+            4,
+            1.5
+          ],
+          "to": [
+            -2.5,
+            0
+          ],
+          "face": -90,
+          "pose": "walk",
+          "hold": "book",
+          "holdColor": "#4dabf7",
+          "talk": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Paige still writes the rules. Bix's Block Shop approves the new one.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "She wrote one secret rule\nWait for midnight..."
+}

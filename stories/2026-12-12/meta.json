@@ -31,13 +31,18 @@
     "videoId": "pq7aWaxBQ2M"
   },
   "usage": {
-    "input": 10476,
-    "output": 12000,
+    "input": 10968,
+    "output": 14514,
     "calls": [
       {
         "model": "claude-opus-5-5",
         "input": 10476,
-        "output": 12000
+        "output": 11806
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 492,
+        "output": 2708
       }
     ]
   },
@@ -70,5 +75,36 @@
     "question": "Have YOU ever peeked at a present before Christmas?",
     "seconds": 64.58000000000001,
     "videoId": "fnWzhKpvfWY"
+  },
+  "c": {
+    "title": "Her Sister Made Unfair Rules. Then The Book Got HER!",
+    "description": "Every Saturday, big sister Paige makes the rules and breaks them all. So Kenzie asks Bix for a rule book that EVERYBODY has to follow. Wait until you see what Kenzie wrote on page one...",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "magic rule book",
+      "big sister",
+      "babysitter",
+      "karma story",
+      "funny story",
+      "animated story",
+      "kids story",
+      "sibling story",
+      "midnight magic"
+    ],
+    "idea": {
+      "type": "lesson",
+      "customer": "Kenzie, a kid whose big sister Paige babysits every Saturday, bans TV, cookies and phones for Kenzie, then breaks every one of those rules herself",
+      "item": "a tangerine block rule book: every rule written in it, EVERYBODY must follow, even whoever wrote it",
+      "twists": [
+        "Paige grabs the book to boss Kenzie around, but her own rules hit her: her cookie flies away, her phone flies off, and she falls asleep at seven. Mom reads Paige's rules and makes her follow them all week",
+        "At midnight the book vanishes with Kenzie's secret page-one rule (bedtime stories from Paige), but Paige knocks with a storybook anyway"
+      ]
+    },
+    "length": "short",
+    "hook": "She wrote one secret rule\nWait for midnight...",
+    "question": "What rule would YOU write in the magic book?",
+    "seconds": 56.74999999999999,
+    "videoId": "H5NX9C7n-tU"
   }
 }
