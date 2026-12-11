@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 212,
+    "views": 213,
     "viewsAge": 2
   },
   {
@@ -227,7 +227,7 @@
     "item": "a cherry-red block cap: whoever wears it can't tell a lie",
     "file": "stories/2026-12-10/c.json",
     "videoId": "adVSlhtCkHw",
-    "views": 900,
+    "views": 905,
     "viewsAge": 2
   },
   {
@@ -268,5 +268,27 @@
     "videoId": "NahQWWJkBFs",
     "views": 0,
     "viewsAge": 1
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "a",
+    "length": "short",
+    "title": "The Babysitter Ate Everything. Then The Cat Snitched!",
+    "type": "comedy",
+    "customer": "Tia, a kid whose babysitter Rhonda eats every snack in the house every Friday night, then tells Mom that Tia did it",
+    "item": "Pixel, a lavender block cat that builds a block copy of anything she sees someone eat",
+    "file": "stories/2026-12-12/a.json",
+    "videoId": "pq7aWaxBQ2M"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "b",
+    "length": "short",
+    "title": "Someone Peeked At Every Gift. Then The Note Named Them!",
+    "type": "mystery",
+    "customer": "Sofia, a kid blamed by her dad for peeking at the Christmas presents every night, while her big sister June smirks",
+    "item": "a sky-blue block sticky note that writes the name of anyone who touches whatever it's stuck on",
+    "file": "stories/2026-12-12/b.json",
+    "videoId": "fnWzhKpvfWY"
   }
 ]

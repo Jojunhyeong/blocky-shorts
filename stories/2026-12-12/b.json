@@ -1,0 +1,628 @@
+{
+  "title": "Someone Peeked At Every Gift. Then The Note Named Them!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "sofia": {
+      "name": "Sofia",
+      "skin": "#c68642",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#2b1d14",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "june": {
+      "name": "June",
+      "skin": "#c68642",
+      "shirt": "#845ef7",
+      "pants": "#212529",
+      "hair": "#2b1d14",
+      "hairStyle": "long",
+      "voice": "Laomedeia",
+      "age": "teen"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#c68642",
+      "shirt": "#2f9e44",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "short",
+      "voice": "Orus",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every night, someone peeked at the presents. And Sofia got blamed.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "sad",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "gift",
+          "at": [
+            5.8,
+            0.7
+          ],
+          "color": "#1c7ed6",
+          "size": 1.1
+        }
+      ],
+      "actors": [
+        {
+          "id": "sofia",
+          "at": [
+            1,
+            1
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"Sofia, stop peeking!\" Dad snapped. Big sister June just smirked.",
+      "set": "room",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -1.5,
+            0.8
+          ],
+          "face": 60,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "sofia",
+          "at": [
+            1,
+            1
+          ],
+          "face": -60,
+          "pose": "sad"
+        },
+        {
+          "id": "june",
+          "at": [
+            2.8,
+            0.4
+          ],
+          "face": -40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "So Sofia ran to Bix's Block Shop, where everything lasts until midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "sofia",
+          "at": [
+            -3,
+            1.5
+          ],
+          "to": [
+            -0.8,
+            0.4
+          ],
+          "face": 40,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "\"I need proof,\" Sofia said. \"Real proof.\"",
+      "set": "shop",
+      "cam": "close:sofia",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "sofia",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a sky-blue block note that names anyone who touches what it's stuck on.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "sofia",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Sofia stuck it on the biggest gift. \"Who keeps peeking?\" Dad asked, a little too fast.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "note",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "y": 0.6,
+          "color": "#74c0fc",
+          "size": 0.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "sofia",
+          "at": [
+            3.2,
+            1
+          ],
+          "face": 60,
+          "mood": "happy"
+        },
+        {
+          "id": "dad",
+          "at": [
+            0.5,
+            1.2
+          ],
+          "face": 60,
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At eleven, June tiptoed in and tugged the ribbon.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "tense",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "note",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "y": 0.6,
+          "color": "#74c0fc",
+          "size": 0.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "june",
+          "at": [
+            -1,
+            1.5
+          ],
+          "to": [
+            3.3,
+            0.9
+          ],
+          "face": 90,
+          "pose": "walk",
+          "mood": "happy"
+        },
+        {
+          "id": "sofia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "The note wrote one word: JUNE.",
+      "set": "room",
+      "cam": "close:june",
+      "time": "night",
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "note",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "y": 1,
+          "color": "#74c0fc",
+          "size": 1.2,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "june",
+          "at": [
+            3.3,
+            0.9
+          ],
+          "face": 60,
+          "pose": "shock",
+          "label": "JUNE"
+        }
+      ]
+    },
+    {
+      "say": "Sofia flipped on the lamp. \"Caught you!\"",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "sofia",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": 60,
+          "pose": "point",
+          "hold": "note",
+          "holdColor": "#74c0fc",
+          "talk": true
+        },
+        {
+          "id": "june",
+          "at": [
+            3.5,
+            0.9
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Notes can lie!\" June yelled. Dad rushed in.",
+      "set": "room",
+      "cam": "face:june",
+      "time": "night",
+      "actors": [
+        {
+          "id": "june",
+          "at": [
+            3.5,
+            0.9
+          ],
+          "face": -40,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "dad",
+          "at": [
+            -3,
+            1.5
+          ],
+          "to": [
+            0,
+            1.3
+          ],
+          "face": 90,
+          "pose": "run"
+        }
+      ]
+    },
+    {
+      "say": "Then the note kept writing. DAD. DAD. DAD.",
+      "set": "room",
+      "cam": "face:dad",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "fail",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            1,
+            1.5
+          ],
+          "y": 1.6,
+          "color": "#74c0fc",
+          "size": 1.2,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            0,
+            1.3
+          ],
+          "face": 20,
+          "pose": "shock",
+          "label": "DAD"
+        },
+        {
+          "id": "sofia",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -60,
+          "hold": "note",
+          "holdColor": "#74c0fc",
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Dad had peeked every single night. \"Just the small ones,\" he squeaked.",
+      "set": "room",
+      "cam": "close:dad",
+      "time": "night",
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            -0.8,
+            1.6
+          ],
+          "color": "#1c7ed6",
+          "size": 1.1
+        }
+      ],
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            0,
+            1.3
+          ],
+          "face": 20,
+          "mood": "sad",
+          "talk": true
+        },
+        {
+          "id": "june",
+          "at": [
+            2.5,
+            0.9
+          ],
+          "face": -60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the note vanished. Dad taped the gift back. Badly.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            5,
+            -0.5
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            4.2,
+            0.6
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "gift",
+          "at": [
+            5.8,
+            0.7
+          ],
+          "color": "#1c7ed6",
+          "size": 1.1
+        }
+      ],
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            3.2,
+            1.2
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "sofia",
+          "at": [
+            0.5,
+            1.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        },
+        {
+          "id": "june",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Now Bix's Block Shop sells tape. Mostly to dads.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "Someone peeks at gifts nightly\nWait for the second name..."
+}

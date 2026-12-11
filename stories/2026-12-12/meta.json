@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "a": {
+    "title": "The Babysitter Ate Everything. Then The Cat Snitched!",
+    "description": "Every Friday, babysitter Rhonda eats every snack in the house and blames Tia. So Tia asks Bix for proof, and gets a lavender block cat that copies everything it sees eaten. What did YOU think of the ending?",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "babysitter",
+      "funny story",
+      "kids story",
+      "blocky cartoon",
+      "justice story",
+      "magic shop",
+      "animated short",
+      "block cat"
+    ],
+    "idea": {
+      "type": "comedy",
+      "customer": "Tia, a kid whose babysitter Rhonda eats every snack in the house every Friday night, then tells Mom that Tia did it",
+      "item": "Pixel, a lavender block cat that builds a block copy of anything she sees someone eat",
+      "twists": [
+        "Rhonda falls asleep surrounded by a tower of block snacks. When she blames Tia, Pixel drops a block cookie with Rhonda's exact bite mark in it.",
+        "Mom needs a new babysitter next Friday, and the one who walks in is Bix himself, with a brand-new Pixel."
+      ]
+    },
+    "length": "short",
+    "hook": "The babysitter blamed HER\nWatch the cookie...",
+    "question": "Who in YOUR house secretly eats all the snacks?",
+    "seconds": 58.55,
+    "videoId": "pq7aWaxBQ2M"
+  },
+  "usage": {
+    "input": 46684,
+    "output": 38538,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 10198,
+        "output": 10595
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 14691,
+        "output": 4682
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 513,
+        "output": 1925
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 10326,
+        "output": 8187
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 500,
+        "output": 1149
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 10456,
+        "output": 12000
+      }
+    ]
+  },
+  "b": {
+    "title": "Someone Peeked At Every Gift. Then The Note Named Them!",
+    "description": "Every night someone peeks at the Christmas presents, and Sofia gets the blame. Bix builds a sticky note that names anyone who touches the gift, but it has more than one name to write.",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "christmas story",
+      "mystery for kids",
+      "funny family story",
+      "blamed for something",
+      "magic note",
+      "christmas presents",
+      "animated short",
+      "kids story"
+    ],
+    "idea": {
+      "type": "mystery",
+      "customer": "Sofia, a kid blamed by her dad for peeking at the Christmas presents every night, while her big sister June smirks",
+      "item": "a sky-blue block sticky note that writes the name of anyone who touches whatever it's stuck on",
+      "twists": [
+        "The note catches June tugging the ribbon at eleven at night",
+        "The note keeps writing: DAD, DAD, DAD. Dad, who asked 'Who keeps peeking?' a little too fast, has been peeking every night too"
+      ]
+    },
+    "length": "short",
+    "hook": "Someone peeks at gifts nightly\nWait for the second name...",
+    "question": "Have YOU ever peeked at a present before Christmas?",
+    "seconds": 64.58000000000001,
+    "videoId": "fnWzhKpvfWY"
+  }
+}

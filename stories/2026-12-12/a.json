@@ -1,0 +1,706 @@
+{
+  "title": "The Babysitter Ate Everything. Then The Cat Snitched!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "tia": {
+      "name": "Tia",
+      "skin": "#8d5a3b",
+      "shirt": "#ffd43b",
+      "pants": "#7048e8",
+      "hair": "#1a120c",
+      "hairStyle": "curly",
+      "voice": "Leda"
+    },
+    "rhonda": {
+      "name": "Rhonda",
+      "skin": "#f1c7a3",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#e8590c",
+      "hairStyle": "bun",
+      "age": "teen",
+      "voice": "Despina"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#7a4a2e",
+      "shirt": "#1c7ed6",
+      "pants": "#343a40",
+      "hair": "#20140c",
+      "hairStyle": "long",
+      "age": "adult",
+      "voice": "Sulafat"
+    },
+    "pixel": {
+      "name": "Pixel",
+      "kind": "cat",
+      "skin": "#b197fc",
+      "shirt": "#b197fc",
+      "pants": "#f783ac"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every Friday, the babysitter ate everything. And Tia got blamed.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#ffc9c9",
+          "mood": "happy"
+        },
+        {
+          "id": "tia",
+          "at": [
+            2,
+            3
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -0.6,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 0.8
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0.2,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "say": "\"She ate it all again!\" Rhonda said, wiping her mouth.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": 60,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "tia",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "sad"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.6,
+            2.5
+          ],
+          "face": -70,
+          "pose": "angry"
+        }
+      ]
+    },
+    {
+      "say": "So Tia ran to Bix's Block Shop, where builds vanish at midnight.",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "tia",
+          "at": [
+            -2.4,
+            0.6
+          ],
+          "to": [
+            -0.6,
+            0.3
+          ],
+          "pose": "run",
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "\"I need proof,\" Tia said.",
+      "set": "shop",
+      "cam": "close:tia",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "tia",
+          "at": [
+            -0.6,
+            0.3
+          ],
+          "face": -20,
+          "mood": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built Pixel, a lavender cat. \"She copies anything she sees eaten,\" Bix said.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.3,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "tia",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 40,
+          "pose": "shock"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            1,
+            0.5
+          ],
+          "face": -30,
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "Friday night, Rhonda raided the fridge. Pixel watched.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "evening",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            4,
+            2.2
+          ],
+          "to": [
+            2.5,
+            2.5
+          ],
+          "pose": "walk",
+          "hold": "cookie",
+          "face": -90
+        },
+        {
+          "id": "pixel",
+          "at": [
+            -2,
+            3
+          ],
+          "face": 60
+        },
+        {
+          "id": "tia",
+          "at": [
+            -4,
+            2.4
+          ],
+          "face": 60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Rhonda gobbled a cookie. Pop! A block cookie appeared.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            1.5,
+            2.6
+          ],
+          "face": -45,
+          "pose": "eat",
+          "hold": "cookie"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 60
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -0.4,
+            3.2
+          ],
+          "size": 1,
+          "color": "#b197fc",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "Then cake. Pop! Pop! Pop!",
+      "set": "kitchen",
+      "cam": "high",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "eat",
+          "hold": "cake",
+          "holdColor": "#ffc9c9"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -0.6,
+            3.2
+          ],
+          "size": 1,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cake",
+          "at": [
+            0.8,
+            3.3
+          ],
+          "size": 1.2,
+          "color": "#b197fc",
+          "appear": true
+        },
+        {
+          "item": "cookie",
+          "at": [
+            1.5,
+            2.8
+          ],
+          "size": 1,
+          "color": "#b197fc",
+          "appear": true
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -1.4,
+            2.8
+          ],
+          "size": 1,
+          "color": "#b197fc",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "Then Rhonda fell asleep, totally stuffed.",
+      "set": "kitchen",
+      "cam": "close:rhonda",
+      "time": "night",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            -0.6,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 1,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0.3,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 0.8,
+          "color": "#b197fc"
+        }
+      ]
+    },
+    {
+      "say": "Mom came home to a tower of block snacks.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "music": "tense",
+      "punch": true,
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            5,
+            3
+          ],
+          "to": [
+            3,
+            3
+          ],
+          "pose": "walk",
+          "face": -90
+        },
+        {
+          "id": "rhonda",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            0.5,
+            3.2
+          ],
+          "face": 30
+        }
+      ],
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            -0.8,
+            2.6
+          ],
+          "size": 1.4,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -1.6,
+            2.8
+          ],
+          "size": 1,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -0.2,
+            2.2
+          ],
+          "size": 1,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cake",
+          "at": [
+            -1.2,
+            2
+          ],
+          "size": 1.2,
+          "color": "#b197fc"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -0.9,
+            3.4
+          ],
+          "size": 1,
+          "color": "#b197fc"
+        }
+      ]
+    },
+    {
+      "say": "\"The kid did it!\" Rhonda cried. Pixel dropped a cookie with Rhonda's bite mark.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "rhonda",
+          "at": [
+            -2.2,
+            2.6
+          ],
+          "face": 45,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "pixel",
+          "at": [
+            0,
+            3.2
+          ],
+          "face": -40,
+          "hold": "cookie",
+          "holdColor": "#b197fc"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.2,
+            2.6
+          ],
+          "face": -60,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Rhonda, you're fired,\" Mom said.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.2,
+            2.6
+          ],
+          "face": -45,
+          "pose": "hug",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "tia",
+          "at": [
+            0,
+            3
+          ],
+          "face": 45,
+          "pose": "hug",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Pixel and every block snack vanished.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "tia",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            -2.4,
+            0.4
+          ],
+          "face": -60,
+          "pose": "vanish"
+        }
+      ]
+    },
+    {
+      "say": "Next Friday, the new babysitter walked in. Bix. With a new Pixel.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "evening",
+      "punch": true,
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            5,
+            2.8
+          ],
+          "to": [
+            2.5,
+            2.8
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            3.6,
+            3.4
+          ],
+          "face": -60,
+          "appear": true
+        },
+        {
+          "id": "tia",
+          "at": [
+            -1.5,
+            2.8
+          ],
+          "face": 60,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "That's why Bix's Block Shop counts every snack on Fridays.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pixel",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -30
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 0.8
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 0.8
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 0.8
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1
+  },
+  "top": "The babysitter blamed HER\nWatch the cookie..."
+}
