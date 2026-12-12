@@ -37,16 +37,16 @@ const Caption: React.FC<{ text: string; s: number; age: number }> = ({ text, s, 
 )
 
 // 맨 위 작은 설명 글
-// 상단 훅 문구: 첫 줄은 노랗고 크게, 둘째 줄은 흰색
+// 상단 배너: 검은 띠 위에 이번 회 마법의 규칙(1줄 흰색, 2줄 노란색). 이 장르 상위 채널의 형식
 const TopText: React.FC<{ text: string; s: number }> = ({ text, s }) => {
   const [first, ...rest] = text.split('\n')
-  const line = (t: string, color: string, size: number) => (
-    <div style={{ color, fontSize: size * s, WebkitTextStroke: `${10 * s}px #000`, paintOrder: 'stroke fill', lineHeight: 1.15 }}>{t}</div>
+  const line = (t: string, color: string) => (
+    <div style={{ color, fontSize: 60 * s, lineHeight: 1.18, WebkitTextStroke: `${3 * s}px #000`, paintOrder: 'stroke fill' }}>{t}</div>
   )
   return (
-    <div style={{ position: 'absolute', top: 150 * s, left: 40 * s, right: 40 * s, textAlign: 'center', fontFamily: FONT, fontWeight: 900 }}>
-      {line(first, '#ffe066', 64)}
-      {rest.length ? line(rest.join(' '), '#ffffff', 50) : null}
+    <div style={{ position: 'absolute', top: 0, left: 0, right: 0, paddingTop: 120 * s, paddingBottom: 26 * s, background: '#000', textAlign: 'center', fontFamily: FONT, fontWeight: 900 }}>
+      {line(first, '#ffffff')}
+      {rest.length ? line(rest.join(' '), '#ffd43b') : null}
     </div>
   )
 }
@@ -135,7 +135,7 @@ export const StoryVideo: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
         )
       })}
       {timeline.shots.map((sh, i) => sh.sfx ? (
-        <Sequence key={`s${i}`} from={Math.round(sh.start * fps)} durationInFrames={Math.round(1.2 * fps)} layout="none">
+        <Sequence key={`s${i}`} from={Math.round(sh.start * fps)} durationInFrames={Math.round(3 * fps)} layout="none">
           <Audio src={staticFile(`audio/sfx-${sh.sfx}.wav`)} volume={0.55} />
         </Sequence>
       ) : null)}

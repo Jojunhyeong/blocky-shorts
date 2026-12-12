@@ -11,7 +11,7 @@ export const ITEMS = ['ball', 'beanie', 'cap', 'crown', 'trophy', 'scarf', 'mitt
 export const WEARABLE = ['beanie', 'cap', 'crown', 'scarf', 'backpack', 'santahat']
 
 export const MUSIC = ['happy', 'tense', 'sad', 'magic']
-export const SFX = ['pop', 'sparkle', 'boing', 'whoosh', 'thud', 'ding', 'fail', 'tada', 'vanish']
+export const SFX = ['pop', 'sparkle', 'boing', 'whoosh', 'thud', 'ding', 'fail', 'tada', 'vanish', 'midnight']
 // 캐릭터 목소리(Google Chirp 3 HD 이름). 나레이터 Puck 은 뺀다
 export const VOICES = {
   boy: ['Fenrir', 'Achird', 'Umbriel'],

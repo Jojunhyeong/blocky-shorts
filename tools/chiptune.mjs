@@ -92,8 +92,10 @@ const SFX = {
   fail: (b) => [67, 66, 65, 61].forEach((n, i) => note(b, i * 0.2, i === 3 ? 0.5 : 0.18, n, { duty: 0.5, vol: 0.25 })),
   tada: (b) => [72, 76, 79, 84].forEach((n, i) => note(b, i * 0.08, i === 3 ? 0.5 : 0.1, n, { duty: 0.25, vol: 0.25 })),
   vanish: (b) => note(b, 0, 0.7, 96, { duty: 0.125, vol: 0.25, slide: -36, decay: 3 }),
+  // 자정 종: 낮은 종이 빠르게 여섯 번(시그니처)
+  midnight: (b) => [0, 0.32, 0.64, 0.96, 1.28, 1.6].forEach((t, i) => { note(b, t, 0.9, 57, { wave: 'tri', vol: 0.45, decay: 3.5 }); note(b, t, 0.9, 69 + (i === 5 ? 7 : 0), { duty: 0.5, vol: 0.08, decay: 4 }) }),
 }
-const SFX_LEN = { whoosh: 0.5, fail: 1.1, tada: 0.9, vanish: 0.8, ding: 0.7, boing: 0.5, sparkle: 0.6 }
+const SFX_LEN = { midnight: 2.6, whoosh: 0.5, fail: 1.1, tada: 0.9, vanish: 0.8, ding: 0.7, boing: 0.5, sparkle: 0.6 }
 
 for (const [name, s] of Object.entries(SONGS)) {
   writeFileSync(new URL(`music-${name}.wav`, OUT), wav(song(name, s)))

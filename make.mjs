@@ -150,6 +150,10 @@ export async function buildTimeline(story, log = console.log) {
     shots.push({ ...shot, start: at, dur: seconds + GAP, audio: `tts/${file}`, chunks, ...(speaker ? { speaker, talkSpans } : {}) })
     at += seconds + GAP
   }
+  // 시그니처: 사라지는(vanish) 첫 컷에 자정 종소리. 대본이 효과음을 따로 정했으면 그대로 둔다
+  const firstVanish = shots.find((sh) => (sh.actors ?? []).some((a) => a.pose === 'vanish'))
+  if (firstVanish && !firstVanish.sfx) firstVanish.sfx = 'midnight'
+
   // 배경음악 구간: 컷의 music 이 바뀔 때까지 이어진다(처음 값이 없으면 story.music, 그것도 없으면 happy)
   const music = []
   let cur = MUSIC.includes(story.music) || story.music === 'none' ? story.music : 'happy'

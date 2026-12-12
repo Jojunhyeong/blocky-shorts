@@ -12,9 +12,15 @@ import { validate, wordCount } from './validate.mjs'
 const ROOT = dirname(fileURLToPath(import.meta.url))
 const STORY_MODEL = process.env.STORY_MODEL || 'claude-opus-5-5'
 const SMALL_MODEL = process.env.SMALL_MODEL || 'claude-haiku-5-5'
-const VOICE = { google: process.env.TTS_VOICE || 'en-US-Chirp3-HD-Puck', rate: 1.0 }
+const VOICE = { google: process.env.TTS_VOICE || 'en-US-Chirp3-HD-Puck', rate: Number(process.env.TTS_RATE || 1.1) } // 1.1: 조금 빠르게, 긴장감
 const TOP = "Bix's Block Shop\nAnything you want... for one day"
 const BIX = { name: 'Bix', skin: '#f6cfa6', shirt: '#12b886', pants: '#1c3d5a', hair: '#2b1d14', hairStyle: 'short', hoodie: true }
+// 단골: 생김새·목소리를 고정해 시청자가 얼굴을 알아보게 한다(prompts/bible.md 「Regulars」)
+const REGULARS = {
+  crabb: { name: 'Mr. Crabb', skin: '#e8b48a', shirt: '#6c757d', pants: '#343a40', hair: '#d9d9d9', hairStyle: 'short', age: 'elder', voice: 'Schedar' },
+  pip: { name: 'Pip', skin: '#f6cfa6', shirt: '#f783ac', pants: '#7048e8', hair: '#2b1d14', hairStyle: 'bun', age: 'kid', size: 0.72, voice: 'Leda' },
+  dot: { name: 'Officer Dot', skin: '#8d5524', shirt: '#1c7ed6', pants: '#1b3a6b', hair: '#1a1a1a', hairStyle: 'bob', age: 'adult', voice: 'Kore' },
+}
 
 export function todayKST() {
   return new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10)
@@ -129,6 +135,9 @@ function writeMeta(dir, meta) {
 // 캐스트에 Bix 를 고정값으로 넣고, 목소리·상단 문구를 채운다
 function finish(story, title, hook) {
   story.cast = { ...story.cast, bix: BIX }
+  // 단골이 장면에 나오면 고정 생김새로 넣고, 이름이 같은 배역도 고정값으로 덮는다
+  const used = new Set((story.shots ?? []).flatMap((x) => (x.actors ?? []).map((a) => a.id)))
+  for (const [id, look] of Object.entries(REGULARS)) if (used.has(id) || story.cast[id]) story.cast[id] = { ...look }
   story.title = title ?? story.title
   story.voice = VOICE
   story.top = typeof hook === 'string' && hook.trim() ? hook.trim().slice(0, 70) : TOP
@@ -139,11 +148,11 @@ function finish(story, title, hook) {
 const SCHEMA = (tag, extra = '') => `Return exactly this, nothing else:
 <${tag}>
 {
-  "idea": { "type": "heartwarming|comedy|mystery|lesson|adventure", "customer": "...", "item": "what Bix builds", "twists": ["...", "..."] },
+  "idea": { "engine": "comeuppance|wish gone wrong|rule loophole|mystery|secret reason|race against midnight|swap|shop lore", "type": "comedy|heartwarming|mystery|adventure|tearjerker", "customer": "...", "item": "what Bix builds", "clue": "the clue planted early", "twists": ["...", "..."] },
   "title": "max 60 chars, emotional or curiosity-driven (do not add #shorts)",
   "description": "1-3 sentences for YouTube, no links",
   "tags": ["8-12 lowercase tags, no brand names"],
-  "hook": "on-screen top text for the whole video: 2 short lines split by \\n, max 32 chars per line, a curiosity gap that is NOT the title (e.g. \"He wished for 1,000,000 cookies\\nWait for the end...\")",
+  "hook": "top banner: the rule of this episode's magic as one sentence over 2 lines split by \\n, max 26 chars per line (e.g. \"A diary that reads\\nYOUR secrets out loud\")",
   "question": "one comment-bait question for viewers that is fun to answer (e.g. \"What would YOU ask Bix to build?\")",${extra}
   "story": { "title": "...", "cast": { ... }, "shots": [ ... ] }
 }
@@ -160,7 +169,7 @@ export function pastList() {
   const history = loadHistory().filter((h) => !h.removed).slice(-80)
   if (!history.length) return '- (none yet)'
   const views = (h) => (typeof h.views === 'number' ? `; ${h.views} views after ${h.viewsAge ?? '?'} days` : '')
-  const list = history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.type}; customer: ${h.customer}; item: ${h.item}${views(h)})`).join('\n')
+  const list = history.map((h) => `- ${h.date} [${h.length ?? 'short'}]: "${h.title}" (${h.engine ? h.engine + '; ' : ''}${h.type}; customer: ${h.customer}; item: ${h.item}${views(h)})`).join('\n')
   const recentItems = history.slice(-7).map((h) => h.item).filter(Boolean)
   const itemsLine = recentItems.length ? `\n\nRecent things Bix built (do NOT build the same kind of thing again): ${recentItems.join('; ')}.` : ''
   const ranked = history.filter((h) => typeof h.views === 'number' && (h.viewsAge ?? 0) >= 2 && h.length !== 'long').sort((a, b) => b.views - a.views)
@@ -191,17 +200,49 @@ const LENGTHS = {
   mid: '1.5-2.5 minutes, 24-38 shots, 230-350 words of narration in total ("Story short" formula)',
 }
 
+// 먼저 기획안 여섯 개를 받아 고른다: 엔진(이야기 방식)을 돌리고, 처음 3초 장면이 가장 센 것을 고른다
+async function pitch(date) {
+  const recent = loadHistory().filter((h) => !h.removed && h.length !== 'long').slice(-3)
+  const banned = recent.map((h) => h.engine).filter(Boolean)
+  const text = await claude({
+    model: STORY_MODEL,
+    system: systemPrompt(),
+    maxTokens: 6000,
+    messages: [{ role: 'user', content: `Pitch 6 different vertical Short episodes for ${date}, each using a DIFFERENT story engine from the bible.${banned.length ? ` Do not use these engines (used in the last episodes): ${banned.join(', ')}.` : ''}
+
+Episodes already made (do not repeat customers, items, premises or twists):
+${pastList()}
+
+For each pitch give: engine, title, hook (the banner rule), cold_open (the exact strange image of shot 1 and its line, max 9 words), three escalating beats (specific and visual, things the engine can draw), clue (planted by shot 4), twist1, twist2, regular (crabb|pip|dot|none). Then score each 1-10 for: stop_scroll (would a kid stop scrolling in the first 2 seconds?), surprise (twists nobody predicts), funny_or_feels, drawable (only sets/props/actors the engine has). Be a harsh critic.
+
+Return exactly:
+<pitches>[{"engine":"...","title":"...","hook":"...","cold_open":"...","beats":["...","...","..."],"clue":"...","twist1":"...","twist2":"...","regular":"...","scores":{"stop_scroll":0,"surprise":0,"funny_or_feels":0,"drawable":0}}]</pitches>` }],
+  })
+  const list = extractJSON(text, 'pitches')
+  const total = (x) => Object.values(x.scores ?? {}).reduce((a, b) => a + Number(b || 0), 0) + (x.scores?.stop_scroll ?? 0)
+  const ok = list.filter((x) => !banned.includes(x.engine))
+  const best = (ok.length ? ok : list).sort((a, b) => total(b) - total(a))[0]
+  console.log(`  기획: [${best.engine}] "${best.title}" (점수 ${total(best)})`)
+  return best
+}
+
 // 독립된 쇼츠 한 편
 export async function generateShort({ date = todayKST(), slot = 'a', length = 'short' } = {}) {
   const dir = join(ROOT, 'stories', date)
   mkdirSync(dir, { recursive: true })
   console.log(`쇼츠 ${slot}(${length}) 대본 쓰는 중 (${STORY_MODEL})`)
+  let chosen = null
+  try {
+    chosen = await pitch(date)
+  } catch (e) {
+    console.log(`  기획안 단계 실패, 바로 씀: ${e.message}`)
+  }
   const ep = await writeValid({
     system: systemPrompt(),
     tag: 'short',
     mode: length,
     maxTokens: length === 'mid' ? 20000 : 12000,
-    prompt: `Write a new standalone vertical episode for ${date}: ${LENGTHS[length]}. It must be complete on its own: hook in line 1, twists at the end, cozy sign-off naming Bix's Block Shop.\n\nEpisodes already made (pick a different customer, item and twist; vary the story type, especially versus today's):\n${pastList()}\n\n${SCHEMA('short')}`,
+    prompt: `Write a new standalone vertical episode for ${date}: ${LENGTHS[length]}. Build it from this chosen pitch (keep its engine, cold open, beats, clue and twists; improve anything weak):\n<pitch>${JSON.stringify(chosen)}</pitch>\n\nFollow the Short formula and the Detail rules exactly: cold-open shot 1 with "punch": true, no shop slogan at the start, Bix says "Built to last... until midnight." when he finishes building, three escalating specific beats, the planted clue paid off by twist 2, real dialogue in at least a third of the shots, last line loops to line 1.\n\nEpisodes already made (do not repeat them):\n${pastList()}\n\n${SCHEMA('short')}`,
     fix: (o) => o.story && finish(o.story, o.title, o.hook),
   })
   const file = join(dir, `${slot}.json`)
@@ -214,7 +255,7 @@ export async function generateShort({ date = todayKST(), slot = 'a', length = 's
   meta.usage = usage
   writeMeta(dir, meta)
   const hist = loadHistory()
-  hist.push({ date, slot, length, title: ep.title, type: ep.idea?.type ?? '', customer: ep.idea?.customer ?? '', item: ep.idea?.item ?? '', file: `stories/${date}/${slot}.json` })
+  hist.push({ date, slot, length, title: ep.title, engine: ep.idea?.engine ?? chosen?.engine ?? '', type: ep.idea?.type ?? '', customer: ep.idea?.customer ?? '', item: ep.idea?.item ?? '', file: `stories/${date}/${slot}.json` })
   saveHistory(hist)
   return meta[slot]
 }
