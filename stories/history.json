@@ -136,7 +136,7 @@
     "item": "a mint-green block Christmas tree that grows a gift for every kind thing its owner does",
     "file": "stories/2026-12-08/b.json",
     "videoId": "cjr18Ew4ows",
-    "views": 420,
+    "views": 421,
     "viewsAge": 5
   },
   {
@@ -201,7 +201,7 @@
     "item": "ten golden block coins that always hop back home, and bring their 'friends' home too",
     "file": "stories/2026-12-10/a.json",
     "videoId": "ayBkK6PfNHE",
-    "views": 280,
+    "views": 279,
     "viewsAge": 3
   },
   {
@@ -266,7 +266,7 @@
     "item": "Block Brett, a sky-blue block copy of Brett who copies everything Brett does, and cuts in front of Brett in every line",
     "file": "stories/2026-12-11/b.json",
     "videoId": "NahQWWJkBFs",
-    "views": 919,
+    "views": 914,
     "viewsAge": 2
   },
   {
@@ -279,7 +279,7 @@
     "item": "Pixel, a lavender block cat that builds a block copy of anything she sees someone eat",
     "file": "stories/2026-12-12/a.json",
     "videoId": "pq7aWaxBQ2M",
-    "views": 300,
+    "views": 461,
     "viewsAge": 1
   },
   {
@@ -307,5 +307,29 @@
     "videoId": "H5NX9C7n-tU",
     "views": 0,
     "viewsAge": 1
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "b",
+    "length": "short",
+    "title": "POV: Your Strict Teacher Is Stuck In Your Body",
+    "engine": "swap",
+    "type": "comedy",
+    "customer": "Jamal, a kid whose strict teacher Mr. Pike is handing out a fifty-page homework packet for Christmas break",
+    "item": "a lime-green block chair: whoever sits in it next swaps bodies with whoever sat in it before them",
+    "file": "stories/2026-12-13/b.json",
+    "videoId": "adGLhZyzKxg"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "c",
+    "length": "short",
+    "title": "Why Did Her Big Sister Suddenly Hate Her?",
+    "engine": "secret reason",
+    "type": "heartwarming",
+    "customer": "Maya, a kid whose big sister Zara suddenly turned mean this week. Zara snaps at her, slams doors and locks herself in her room every night, and Maya's favorite toy robot has gone missing.",
+    "item": "a hot-pink block heart that shouts out loud how anyone it points at REALLY feels",
+    "file": "stories/2026-12-13/c.json",
+    "videoId": "wC6zon7na10"
   }
 ]

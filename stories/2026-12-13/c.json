@@ -1,0 +1,595 @@
+{
+  "title": "Why Did Her Big Sister Suddenly Hate Her?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "maya": {
+      "name": "Maya",
+      "skin": "#8d5524",
+      "shirt": "#ffd43b",
+      "pants": "#5f3dc4",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "zara": {
+      "name": "Zara",
+      "skin": "#8d5524",
+      "shirt": "#7048e8",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "long",
+      "hoodie": true,
+      "voice": "Zephyr",
+      "age": "teen"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#7a4a2a",
+      "shirt": "#1971c2",
+      "pants": "#495057",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "voice": "Orus",
+      "age": "adult"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "This heart shouts how people REALLY feel. Out loud.",
+      "set": "street",
+      "cam": "close:maya",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "punch": true,
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "heart",
+          "at": [
+            0.2,
+            0.6
+          ],
+          "y": 1.3,
+          "size": 1.2,
+          "color": "#ff4d9d",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 40,
+          "pose": "point",
+          "mood": "shock"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1.4,
+            0.2
+          ],
+          "face": -50,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Maya feared what Zara's heart would shout.",
+      "set": "room",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            2.5,
+            0.5
+          ],
+          "face": -60,
+          "pose": "angry"
+        },
+        {
+          "id": "maya",
+          "at": [
+            0,
+            1
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "\"My sister hates me. And my robot's gone!\"",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "speaker": "maya",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "maya",
+          "at": [
+            0.8,
+            0.3
+          ],
+          "face": -20,
+          "pose": "cry",
+          "talk": true
+        },
+        {
+          "id": "pip",
+          "at": [
+            -2,
+            0.4
+          ],
+          "face": 40,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"You're the second girl from your house this week.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "speaker": "bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 10,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            0.8,
+            0.3
+          ],
+          "face": -20,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a pink heart. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "speaker": "bix",
+      "props": [
+        {
+          "item": "heart",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1.2,
+          "color": "#ff4d9d",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            0.8,
+            0.3
+          ],
+          "face": -20,
+          "pose": "cheer"
+        },
+        {
+          "id": "pip",
+          "at": [
+            -2,
+            0.4
+          ],
+          "face": 30,
+          "pose": "point"
+        }
+      ]
+    },
+    {
+      "say": "At breakfast: Dad feels guilty. He ate her cake.",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "cake",
+          "holdColor": "#ffc9e3"
+        },
+        {
+          "id": "maya",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "heart",
+          "holdColor": "#ff4d9d"
+        }
+      ]
+    },
+    {
+      "say": "It yelled Mr. Crabb loves her snow angels. \"Hmph. Broken.\"",
+      "set": "street",
+      "cam": "close:crabb",
+      "weather": "snow",
+      "speaker": "crabb",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            0
+          ],
+          "face": -50,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 50,
+          "mood": "happy",
+          "hold": "heart",
+          "holdColor": "#ff4d9d"
+        }
+      ]
+    },
+    {
+      "say": "Then Pip grabbed it and ran. \"I'm telling!\"",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "sfx": "whoosh",
+      "speaker": "pip",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -4,
+            0.3
+          ],
+          "to": [
+            4,
+            0.3
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "heart",
+          "holdColor": "#ff4d9d",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            -6.5,
+            0.3
+          ],
+          "to": [
+            1.5,
+            0.3
+          ],
+          "face": 90,
+          "pose": "run",
+          "mood": "shock"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            5,
+            -1.5
+          ],
+          "face": -40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At sunset, Maya aimed it at Zara. Silence.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "maya",
+          "at": [
+            0,
+            1
+          ],
+          "face": 60,
+          "pose": "point",
+          "hold": "heart",
+          "holdColor": "#ff4d9d"
+        },
+        {
+          "id": "zara",
+          "at": [
+            3,
+            0.5
+          ],
+          "face": -60,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Get that thing away from me!\" Zara snapped.",
+      "set": "room",
+      "cam": "face:zara",
+      "time": "evening",
+      "speaker": "zara",
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            3,
+            0.5
+          ],
+          "face": -30,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "That night it whispered: she's scared you'll hate HER.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "sad",
+      "punch": true,
+      "props": [
+        {
+          "item": "heart",
+          "at": [
+            -0.5,
+            1.5
+          ],
+          "y": 1.3,
+          "size": 1,
+          "color": "#ff4d9d",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "sad",
+          "hold": "robot",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "maya",
+          "at": [
+            0.5,
+            1.5
+          ],
+          "face": -70,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"I broke your robot. I've been fixing it,\" Zara sniffed.",
+      "set": "room",
+      "cam": "close:zara",
+      "time": "night",
+      "speaker": "zara",
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 60,
+          "sit": true,
+          "pose": "cry",
+          "hold": "robot",
+          "holdColor": "#74c0fc",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            -2.2,
+            0.8
+          ],
+          "face": -60,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. It vanished. \"I asked Bix for a robot first.\"",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "speaker": "zara",
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "mood": "sad",
+          "hold": "robot",
+          "holdColor": "#74c0fc",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            1.2,
+            1
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"He said, 'Mine vanish. Yours shouldn't.'\" Maya hugged her tight.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "sfx": "tada",
+      "speaker": "zara",
+      "props": [
+        {
+          "item": "robot",
+          "at": [
+            0.1,
+            2.2
+          ],
+          "size": 1.2,
+          "color": "#74c0fc"
+        }
+      ],
+      "actors": [
+        {
+          "id": "zara",
+          "at": [
+            -0.6,
+            1
+          ],
+          "face": 60,
+          "pose": "hug",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "maya",
+          "at": [
+            0.6,
+            1
+          ],
+          "face": -60,
+          "pose": "hug",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Pip ordered a shouting heart at Bix's Block Shop.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "shock"
+        },
+        {
+          "id": "pip",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": -20,
+          "pose": "cheer",
+          "hold": "note"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A heart that shouts how\nthey REALLY feel about you"
+}

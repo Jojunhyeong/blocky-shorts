@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "usage": {
-    "input": 72090,
-    "output": 54000,
+    "input": 89800,
+    "output": 61788,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -22,18 +22,97 @@
       {
         "model": "claude-opus-5-5",
         "input": 12145,
-        "output": 12000
+        "output": 11341
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 485,
+        "output": 1065
       },
       {
         "model": "claude-opus-5-5",
-        "input": 11885,
+        "input": 12043,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 12145,
-        "output": 12000
+        "input": 12284,
+        "output": 11925
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 16439,
+        "output": 5281
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 489,
+        "output": 2176
       }
     ]
+  },
+  "b": {
+    "title": "POV: Your Strict Teacher Is Stuck In Your Body",
+    "description": "Jamal's teacher wants fifty pages of homework done over Christmas break, so Bix builds a chair that swaps bodies. Now Jamal runs the class, and Mr. Pike has to survive a day as a kid.",
+    "tags": [
+      "bix's block shop",
+      "body swap",
+      "blocky animation",
+      "funny teacher story",
+      "homework",
+      "christmas break",
+      "animated short",
+      "kids stories",
+      "magic chair",
+      "story time"
+    ],
+    "idea": {
+      "engine": "swap",
+      "type": "comedy",
+      "customer": "Jamal, a kid whose strict teacher Mr. Pike is handing out a fifty-page homework packet for Christmas break",
+      "item": "a lime-green block chair: whoever sits in it next swaps bodies with whoever sat in it before them",
+      "clue": "When Bix builds the chair, he mutters that he hasn't built this one in thirty years",
+      "twists": [
+        "After one day stuck in a kid's body, and one night of Jamal's math homework, Mr. Pike rips up the packet. The new homework is to build a snowman.",
+        "Mr. Pike winks and tells Jamal to say hi to Bix. Thirty years ago, he used that same chair to swap with HIS teacher."
+      ]
+    },
+    "length": "short",
+    "hook": "A chair that SWAPS your\nbody with the next sitter",
+    "question": "Who would YOU swap bodies with for one day?",
+    "seconds": 52.87866499999999,
+    "videoId": "adGLhZyzKxg"
+  },
+  "c": {
+    "title": "Why Did Her Big Sister Suddenly Hate Her?",
+    "description": "Maya's big sister Zara turned mean overnight, so Bix builds Maya a heart that shouts how people REALLY feel. It blurts some very loud secrets... until she points it at Zara.",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "sister story",
+      "magic heart",
+      "secret reason",
+      "heartwarming story",
+      "kids story",
+      "animated short",
+      "christmas story",
+      "family story"
+    ],
+    "idea": {
+      "engine": "secret reason",
+      "type": "heartwarming",
+      "customer": "Maya, a kid whose big sister Zara suddenly turned mean this week. Zara snaps at her, slams doors and locks herself in her room every night, and Maya's favorite toy robot has gone missing.",
+      "item": "a hot-pink block heart that shouts out loud how anyone it points at REALLY feels",
+      "clue": "When Maya arrives, Bix says she's 'the second girl from your house this week'",
+      "twists": [
+        "The heart whispers that Zara is scared Maya will hate HER. Zara broke Maya's robot and has secretly spent every night fixing it.",
+        "Zara was the first girl from Maya's house to visit the shop. She asked Bix for a new robot, and he told her: 'Mine vanish. Yours shouldn't.' At midnight the heart is gone, but the fixed robot stays."
+      ]
+    },
+    "length": "short",
+    "hook": "A heart that shouts how\nthey REALLY feel about you",
+    "question": "Who would YOU point the shouting heart at first?",
+    "seconds": 49.131333,
+    "videoId": "wC6zon7na10"
   }
 }

@@ -1,0 +1,514 @@
+{
+  "title": "POV: Your Strict Teacher Is Stuck In Your Body",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "jamal": {
+      "name": "Jamal",
+      "skin": "#c68642",
+      "shirt": "#fd7e14",
+      "pants": "#343a40",
+      "hair": "#2b1d14",
+      "hairStyle": "spiky",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "pike": {
+      "name": "Mr. Pike",
+      "skin": "#8d5524",
+      "shirt": "#495057",
+      "pants": "#212529",
+      "hair": "#1a1a1a",
+      "hairStyle": "short",
+      "voice": "Orus",
+      "age": "adult"
+    },
+    "kayla": {
+      "name": "Kayla",
+      "skin": "#f1c27d",
+      "shirt": "#be4bdb",
+      "pants": "#1c3d5a",
+      "hair": "#e0a96d",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    }
+  },
+  "shots": [
+    {
+      "say": "Jamal's teacher sat in the chair. Then they swapped.",
+      "set": "school",
+      "cam": "close:pike",
+      "music": "happy",
+      "punch": true,
+      "actors": [
+        {
+          "id": "pike",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "mood": "happy"
+        },
+        {
+          "id": "jamal",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            1.8,
+            2
+          ],
+          "color": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "And fifty pages of homework were doomed.",
+      "set": "school",
+      "cam": "face:jamal",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "shock"
+        },
+        {
+          "id": "pike",
+          "at": [
+            5,
+            -2
+          ],
+          "face": -40,
+          "hold": "note",
+          "holdColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "say": "That morning: \"Fifty pages, over Christmas break!\" Jamal groaned.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "jamal",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": -10,
+          "pose": "sad",
+          "talk": true,
+          "hold": "note",
+          "holdColor": "#ffffff"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime-green chair. \"Haven't built this in thirty years.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "jamal",
+          "at": [
+            -1.5,
+            0.4
+          ],
+          "face": 50,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            1.5,
+            0.5
+          ],
+          "color": "#94d82d",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "\"Whoever sits after you swaps bodies with you. Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true,
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            1.5,
+            0.5
+          ],
+          "color": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "Jamal sat first. Then Mr. Pike sat down.",
+      "set": "school",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "kayla",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true
+        },
+        {
+          "id": "pike",
+          "at": [
+            6,
+            -2
+          ],
+          "to": [
+            4.5,
+            -2
+          ],
+          "pose": "walk",
+          "face": -90
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            4.5,
+            -2.6
+          ],
+          "color": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "\"Homework canceled! Cookies for every answer. Even wrong ones!\"",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "pike",
+          "at": [
+            2,
+            2
+          ],
+          "face": -30,
+          "pose": "cheer",
+          "talk": true,
+          "hold": "cookie"
+        },
+        {
+          "id": "kayla",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Real Mr. Pike had to ask himself for a bathroom pass.",
+      "set": "school",
+      "cam": "close:jamal",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "point",
+          "mood": "sad"
+        },
+        {
+          "id": "pike",
+          "at": [
+            4.5,
+            -2
+          ],
+          "face": -60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "At recess, a ball bonked him. He laughed. First time in years.",
+      "set": "park",
+      "cam": "mid",
+      "weather": "snow",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 20,
+          "pose": "laugh"
+        },
+        {
+          "id": "kayla",
+          "at": [
+            -2.2,
+            2
+          ],
+          "face": 60,
+          "pose": "wave"
+        }
+      ],
+      "props": [
+        {
+          "item": "ball",
+          "at": [
+            0.8,
+            1.2
+          ],
+          "color": "#ff6b6b"
+        }
+      ]
+    },
+    {
+      "say": "That night, Jamal's math homework. \"Kids get THIS much?\"",
+      "set": "kitchen",
+      "cam": "close:jamal",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            -0.8,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "note",
+          "at": [
+            0.2,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the chair crumbled. Everyone snapped back.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "jamal",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            1,
+            1
+          ],
+          "color": "#94d82d",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Next morning, he ripped up the packet. \"New homework: build a snowman.\"",
+      "set": "school",
+      "cam": "mid",
+      "music": "happy",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "pike",
+          "at": [
+            3,
+            2
+          ],
+          "face": -40,
+          "talk": true,
+          "hold": "note",
+          "holdColor": "#ffffff"
+        },
+        {
+          "id": "jamal",
+          "at": [
+            -0.5,
+            2
+          ],
+          "face": 40,
+          "pose": "cheer"
+        },
+        {
+          "id": "kayla",
+          "at": [
+            -2.8,
+            2
+          ],
+          "face": 50,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Then he winked. \"Tell Bix hi. I used that chair too.\"",
+      "set": "school",
+      "cam": "face:pike",
+      "punch": true,
+      "actors": [
+        {
+          "id": "pike",
+          "at": [
+            3,
+            2
+          ],
+          "face": -20,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "jamal",
+          "at": [
+            0.5,
+            2
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop still has that chair. Teachers, beware.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "item": "chair",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "color": "#94d82d"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A chair that SWAPS your\nbody with the next sitter"
+}
