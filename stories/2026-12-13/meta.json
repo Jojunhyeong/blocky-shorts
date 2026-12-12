@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-13",
+  "usage": {
+    "input": 72090,
+    "output": 54000,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 11885,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12145,
+        "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 11885,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12145,
+        "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 11885,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12145,
+        "output": 12000
+      }
+    ]
+  }
+}
