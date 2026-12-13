@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "usage": {
-    "input": 24692,
-    "output": 18000,
+    "input": 25203,
+    "output": 18610,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -12,7 +12,12 @@
       {
         "model": "claude-opus-5-5",
         "input": 12464,
-        "output": 12000
+        "output": 11192
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 511,
+        "output": 1418
       }
     ]
   },
@@ -79,5 +84,37 @@
     "question": "Who would YOU point the shouting heart at first?",
     "seconds": 49.131333,
     "videoId": "wC6zon7na10"
+  },
+  "a": {
+    "title": "The Flower That Points At Whatever You Lost",
+    "description": "Amara's purple scarf, hat and mittens keep vanishing, so Bix builds her a flower that points at anything you lost. But it points straight at grumpy Mr. Crabb.",
+    "tags": [
+      "bix block shop",
+      "block animation",
+      "mystery story",
+      "magic flower",
+      "lost and found",
+      "winter story",
+      "christmas short",
+      "funny kids story",
+      "snowman",
+      "story for kids"
+    ],
+    "idea": {
+      "engine": "mystery",
+      "type": "mystery",
+      "customer": "Amara, a kid whose purple scarf, hat and mittens that Grandma knit for her vanished one by one this week, and she's freezing",
+      "item": "a lime-green block flower that always turns to point at whatever you lost",
+      "clue": "In the shop, the brand-new flower twitches toward Pip first, and Bix calls it a glitch",
+      "twists": [
+        "The flower leads to grumpy Mr. Crabb, but he isn't the thief. His lonely snowman is wearing Amara's scarf, hat and mittens",
+        "With its last sparkle at midnight, the flower points behind the snowman at Pip. She dressed it up because Mr. Crabb never had a snowman and looked lonely"
+      ]
+    },
+    "length": "short",
+    "hook": "A flower that points\nto whatever you lost",
+    "question": "Should Pip be in trouble, or did she do the right thing?",
+    "seconds": 58.32799800000001,
+    "videoId": "Ffan1LyCPPQ"
   }
 }

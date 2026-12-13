@@ -39,3 +39,25 @@
 | 13 | Midnight. It vanished. "I asked Bix for a robot first." | 자정이 되자 하트가 사라졌다. "나는 먼저 빅스에게 로봇을 부탁했어." |
 | 14 | "He said, 'Mine vanish. Yours shouldn't.'" Maya hugged her tight. | "그가 말했어. '내 것은 사라지지. 네 것은 그러면 안 돼.'" 마야는 동생을 꼭 안아 주었다. |
 | 15 | Next morning, Pip ordered a shouting heart at Bix's Block Shop. | 다음 날 아침, 핍은 빅스 블록 가게에 외치는 하트를 주문했다. |
+
+## 쇼츠 a (1분 이내)
+### 잃어버린 것을 가리키는 꽃
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | This flower points at whatever you lost. | 이 꽃은 잃어버린 것이 무엇이든 그쪽을 가리킨다. |
+| 2 | Tonight, it pointed straight at Mr. Crabb. | 오늘 밤, 꽃은 크랩 씨를 똑바로 가리켰다. |
+| 3 | That morning, Amara stomped into Bix's Block Shop. | 그날 아침, 아마라가 빅스의 블록 가게로 쿵쿵거리며 들어왔다. |
+| 4 | "Grandma's purple scarf, hat and mittens. All gone!" | "할머니의 보라색 목도리, 모자, 벙어리장갑이 전부 없어졌어요!" |
+| 5 | Bix built a lime flower. "Built to last... until midnight." | 빅스가 라임색 꽃을 만들었다. "오래가도록 만들었어요... 자정까지는요." |
+| 6 | It twitched toward Pip first. "Glitch," Bix shrugged. | 꽃이 먼저 핍 쪽으로 파르르 떨렸다. "오류인가 봐요." 빅스가 어깨를 으쓱했다. |
+| 7 | Then it yanked Amara outside like a dog leash. | 그러더니 개 목줄처럼 아마라를 밖으로 잡아끌었다. |
+| 8 | It found Officer Dot's lost key. In her cap. "Huh!" | 꽃이 닷 경관의 잃어버린 열쇠를 찾아냈다. 경관의 모자 안에 있었다. "어라!" |
+| 9 | Then eleven lost balls. Amara needed zero balls. | 이어서 잃어버린 공 열한 개를 찾아냈다. 아마라에게는 공이 필요 없었다. |
+| 10 | "I'm telling! Mr. Crabb's a scarf thief!" | "이를 거예요! 크랩 씨가 목도리 도둑이래요!" |
+| 11 | "Hmph. I hate purple," Crabb grumbled. | "흥. 난 보라색이 싫다고." 크랩 씨가 투덜거렸다. |
+| 12 | Near midnight, it spun to Crabb's snowman. Wearing everything. | 자정이 가까워지자 꽃이 빙글 돌아 크랩 씨의 눈사람을 가리켰다. 눈사람은 물건을 전부 두르고 있었다. |
+| 13 | With one last sparkle, it pointed behind the snowman. At Pip. | 마지막으로 반짝 빛나더니, 꽃은 눈사람 뒤를 가리켰다. 핍이 있었다. |
+| 14 | "He never had a snowman," Pip said. "He looked lonely." | "그 사람은 눈사람을 만든 적이 없어요." 핍이 말했다. "외로워 보였거든요." |
+| 15 | Crabb sniffed. "Hmph. Let him keep the mittens tonight." | 크랩 씨가 코를 훌쩍였다. "흥. 오늘 밤은 벙어리장갑을 가지고 있으라고 해." |
+| 16 | At Bix's Block Shop, everyone now points at Pip first. | 이제 빅스의 블록 가게에서는 모두가 먼저 핍을 가리킨다. |

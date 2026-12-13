@@ -240,7 +240,7 @@
     "item": "a golden block star that glows brighter the closer it gets to anything hidden",
     "file": "stories/2026-12-11/a.json",
     "videoId": "kTIFAGN7iDk",
-    "views": 467,
+    "views": 497,
     "viewsAge": 2
   },
   {
@@ -279,7 +279,7 @@
     "item": "Pixel, a lavender block cat that builds a block copy of anything she sees someone eat",
     "file": "stories/2026-12-12/a.json",
     "videoId": "pq7aWaxBQ2M",
-    "views": 894,
+    "views": 913,
     "viewsAge": 1
   },
   {
@@ -292,7 +292,7 @@
     "item": "a sky-blue block sticky note that writes the name of anyone who touches whatever it's stuck on",
     "file": "stories/2026-12-12/b.json",
     "videoId": "fnWzhKpvfWY",
-    "views": 190,
+    "views": 216,
     "viewsAge": 1
   },
   {
@@ -305,7 +305,7 @@
     "item": "a tangerine block rule book: every rule written in it, EVERYBODY must follow, even whoever wrote it",
     "file": "stories/2026-12-12/c.json",
     "videoId": "H5NX9C7n-tU",
-    "views": 0,
+    "views": 60,
     "viewsAge": 1
   },
   {
@@ -335,5 +335,17 @@
     "videoId": "wC6zon7na10",
     "views": 0,
     "viewsAge": 0
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "a",
+    "length": "short",
+    "title": "The Flower That Points At Whatever You Lost",
+    "engine": "mystery",
+    "type": "mystery",
+    "customer": "Amara, a kid whose purple scarf, hat and mittens that Grandma knit for her vanished one by one this week, and she's freezing",
+    "item": "a lime-green block flower that always turns to point at whatever you lost",
+    "file": "stories/2026-12-13/a.json",
+    "videoId": "Ffan1LyCPPQ"
   }
 ]
