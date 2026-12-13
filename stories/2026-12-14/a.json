@@ -1,0 +1,608 @@
+{
+  "title": "Don't Let Pip Near The Doubling Stocking",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "rosa": {
+      "name": "Rosa",
+      "skin": "#8d5524",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "sam": {
+      "name": "Sam",
+      "skin": "#8d5524",
+      "shirt": "#4dabf7",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "spiky",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    },
+    "dot": {
+      "name": "Officer Dot",
+      "skin": "#8d5524",
+      "shirt": "#1c7ed6",
+      "pants": "#1b3a6b",
+      "hair": "#1a1a1a",
+      "hairStyle": "bob",
+      "age": "adult",
+      "voice": "Kore"
+    }
+  },
+  "shots": [
+    {
+      "say": "This stocking doubles anything you drop in it.",
+      "set": "street",
+      "cam": "close:pip",
+      "weather": "snow",
+      "music": "happy",
+      "punch": true,
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "stocking",
+          "at": [
+            1.3,
+            0.6
+          ],
+          "color": "#94d82d",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            0,
+            0.3
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "label": 1,
+          "labelTo": 16
+        }
+      ]
+    },
+    {
+      "say": "Sixteen Pips. All telling on Rosa.",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -5,
+            0
+          ],
+          "to": [
+            2,
+            0
+          ],
+          "pose": "run",
+          "label": 16
+        },
+        {
+          "id": "rosa",
+          "at": [
+            4.5,
+            0.3
+          ],
+          "face": -90,
+          "pose": "shock",
+          "hold": "stocking",
+          "holdColor": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Rosa walked in holding one toy robot.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -2.5,
+            0.5
+          ],
+          "to": [
+            -0.6,
+            0.3
+          ],
+          "pose": "walk",
+          "hold": "robot",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "\"Mom bought one. My brother Sam wants one too.\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.4,
+            -2.3
+          ],
+          "face": -20,
+          "mood": "normal"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -0.6,
+            0.3
+          ],
+          "face": 20,
+          "mood": "sad",
+          "talk": true,
+          "hold": "robot",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime-green stocking. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "speaker": "bix",
+      "props": [
+        {
+          "item": "stocking",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#94d82d",
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.6,
+            -2.3
+          ],
+          "face": -30,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 20,
+          "pose": "shock",
+          "hold": "robot",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "\"Keep the real one. Copies vanish at midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Oh, I know which one I'm keeping.\"",
+      "set": "shop",
+      "cam": "face:rosa",
+      "actors": [
+        {
+          "id": "rosa",
+          "at": [
+            -0.5,
+            0.4
+          ],
+          "face": 10,
+          "mood": "happy",
+          "talk": true,
+          "hold": "stocking",
+          "holdColor": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "In went one robot. Out came two!",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "happy",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "stocking",
+          "at": [
+            -0.6,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#94d82d"
+        },
+        {
+          "item": "robot",
+          "at": [
+            0.6,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#fa5252",
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "rosa",
+          "at": [
+            -1,
+            2.5
+          ],
+          "face": 20,
+          "pose": "cheer",
+          "hold": "robot",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "Then nosy Pip followed her home. One cookie became sixty-four.",
+      "set": "kitchen",
+      "cam": "wide",
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -1,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "cookie",
+          "at": [
+            -0.5,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "cookie",
+          "at": [
+            0.5,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "cookie",
+          "at": [
+            1,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "stocking",
+          "at": [
+            3.5,
+            2.5
+          ],
+          "color": "#94d82d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            2,
+            2.6
+          ],
+          "face": -20,
+          "pose": "eat",
+          "hold": "cookie"
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -2.5,
+            2.6
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Pip leaned in for more. And fell in.",
+      "set": "kitchen",
+      "cam": "close:pip",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "stocking",
+          "at": [
+            1,
+            3
+          ],
+          "color": "#94d82d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            0,
+            2.8
+          ],
+          "face": 30,
+          "pose": "fall"
+        }
+      ]
+    },
+    {
+      "say": "Two Pips jumped back in. Then four. Then eight.",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -6,
+            0
+          ],
+          "to": [
+            5,
+            0.3
+          ],
+          "pose": "run",
+          "label": 2,
+          "labelTo": 16
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -7,
+            0.5
+          ],
+          "to": [
+            2,
+            0.5
+          ],
+          "pose": "run",
+          "hold": "stocking",
+          "holdColor": "#94d82d"
+        }
+      ]
+    },
+    {
+      "say": "\"Sixteen Pips?\" Officer Dot arrived. One second too late.",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "speaker": "dot",
+      "actors": [
+        {
+          "id": "dot",
+          "at": [
+            -4,
+            0
+          ],
+          "to": [
+            -0.5,
+            0
+          ],
+          "pose": "run",
+          "mood": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Midnight. Fifteen Pips vanished. The real one yelled, \"I'm telling!\"",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "speaker": "pip",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            1,
+            1
+          ],
+          "face": -20,
+          "pose": "angry",
+          "talk": true,
+          "label": 1
+        },
+        {
+          "id": "rosa",
+          "at": [
+            -2,
+            1
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Rosa's robot vanished too. She smiled. She'd kept the copy.",
+      "set": "room",
+      "cam": "close:rosa",
+      "time": "night",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "rosa",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "The real robot sat under Sam's tree, wrapped.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "happy",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            3,
+            -0.5
+          ],
+          "size": 1.6
+        },
+        {
+          "item": "gift",
+          "at": [
+            2,
+            0.6
+          ],
+          "color": "#e64980"
+        },
+        {
+          "item": "robot",
+          "at": [
+            3.8,
+            0.8
+          ],
+          "color": "#fa5252"
+        }
+      ],
+      "actors": [
+        {
+          "id": "sam",
+          "at": [
+            5.5,
+            1.2
+          ],
+          "face": -30,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop has a new sign: No Pips in stockings.",
+      "set": "shop",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -0.5,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffffff"
+        },
+        {
+          "item": "stocking",
+          "at": [
+            0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#94d82d"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -30,
+          "pose": "angry"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A stocking that doubles\nANYTHING you drop in"
+}

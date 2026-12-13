@@ -347,5 +347,16 @@
     "item": "a lime-green block flower that always turns to point at whatever you lost",
     "file": "stories/2026-12-13/a.json",
     "videoId": "Ffan1LyCPPQ"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "a",
+    "length": "short",
+    "title": "Don't Let Pip Near The Doubling Stocking",
+    "engine": "wish gone wrong",
+    "type": "comedy",
+    "customer": "Rosa, a kid whose mom could only afford one toy robot for Christmas, while her little brother Sam wants the exact same one",
+    "item": "a lime-green block stocking that doubles anything you drop in it",
+    "file": "stories/2026-12-14/a.json"
   }
 ]
