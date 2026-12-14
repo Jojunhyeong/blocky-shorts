@@ -358,5 +358,16 @@
     "customer": "Rosa, a kid whose mom could only afford one toy robot for Christmas, while her little brother Sam wants the exact same one",
     "item": "a lime-green block stocking that doubles anything you drop in it",
     "file": "stories/2026-12-14/a.json"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "c",
+    "length": "short",
+    "title": "POV: You Stole The Cookie That Burps Names",
+    "engine": "comeuppance",
+    "type": "comedy",
+    "customer": "Zuri, a kid who must pay a cookie to show-off teen Lance every morning just to walk down her own street, because Lance runs a 'cookie toll' on the sidewalk",
+    "item": "a hot-pink block cookie: whoever steals it burps out the name of every person they ever stole from, until they give it all back",
+    "file": "stories/2026-12-14/c.json"
   }
 ]

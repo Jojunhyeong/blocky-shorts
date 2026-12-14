@@ -31,8 +31,8 @@
     "question": "What would YOU drop in the doubling stocking?"
   },
   "usage": {
-    "input": 50166,
-    "output": 36000,
+    "input": 50676,
+    "output": 36492,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -52,8 +52,43 @@
       {
         "model": "claude-opus-5-5",
         "input": 12655,
-        "output": 12000
+        "output": 11359
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 510,
+        "output": 1133
       }
     ]
+  },
+  "c": {
+    "title": "POV: You Stole The Cookie That Burps Names",
+    "description": "Lance makes every kid on Maple Street pay a cookie just to walk on the sidewalk. So Zuri pays him with a very special pink cookie from Bix's Block Shop.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "funny cartoon",
+      "kids story",
+      "cookie",
+      "comeuppance",
+      "magic shop",
+      "animated short",
+      "christmas story",
+      "funny burp"
+    ],
+    "idea": {
+      "engine": "comeuppance",
+      "type": "comedy",
+      "customer": "Zuri, a kid who must pay a cookie to show-off teen Lance every morning just to walk down her own street, because Lance runs a 'cookie toll' on the sidewalk",
+      "item": "a hot-pink block cookie: whoever steals it burps out the name of every person they ever stole from, until they give it all back",
+      "clue": "Shot 4: Lance's mom yells from the porch, 'Who keeps eating my holiday cookies?' while Lance hides a cookie behind his back",
+      "twists": [
+        "Every name Lance burps sends that kid over to collect their cookie, so by midnight he has handed back every cookie and the burps finally stop",
+        "One last giant burp: 'MOM'S HOLIDAY COOKIES!' Mom is in the doorway holding her empty cookie tin, and Lance has to bake her three dozen"
+      ]
+    },
+    "length": "short",
+    "hook": "Steal this cookie and\nyou BURP who you robbed",
+    "question": "Whose name would YOU want Lance to burp next?"
   }
 }

@@ -1,0 +1,569 @@
+{
+  "title": "POV: You Stole The Cookie That Burps Names",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "zuri": {
+      "name": "Zuri",
+      "skin": "#8d5524",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "lance": {
+      "name": "Lance",
+      "skin": "#f1c27d",
+      "shirt": "#e67700",
+      "pants": "#343a40",
+      "hair": "#c92a2a",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "mom": {
+      "name": "Lance's Mom",
+      "skin": "#f1c27d",
+      "shirt": "#74b816",
+      "pants": "#495057",
+      "hair": "#c92a2a",
+      "hairStyle": "bun",
+      "voice": "Kore",
+      "age": "adult"
+    },
+    "milo": {
+      "name": "Milo",
+      "skin": "#c68642",
+      "shirt": "#339af0",
+      "pants": "#2b8a3e",
+      "hair": "#212529",
+      "hairStyle": "short",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "dot": {
+      "name": "Officer Dot",
+      "skin": "#8d5524",
+      "shirt": "#1c7ed6",
+      "pants": "#1b3a6b",
+      "hair": "#1a1a1a",
+      "hairStyle": "bob",
+      "age": "adult",
+      "voice": "Kore"
+    }
+  },
+  "shots": [
+    {
+      "say": "Steal this cookie, and you burp who you robbed.",
+      "set": "street",
+      "cam": "face:lance",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "punch": true,
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            0,
+            0
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "cookie",
+          "holdColor": "#f783ac"
+        }
+      ]
+    },
+    {
+      "say": "And Lance had robbed WAY more than kids.",
+      "set": "street",
+      "cam": "close:lance",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            0.5,
+            -0.5
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "mood": "happy"
+        },
+        {
+          "id": "zuri",
+          "at": [
+            -2.5,
+            0.2
+          ],
+          "face": 40,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Lance ran a cookie toll on Maple Street.",
+      "set": "street",
+      "cam": "wide",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            1.5,
+            -1
+          ],
+          "face": -60,
+          "pose": "point"
+        },
+        {
+          "id": "zuri",
+          "at": [
+            -0.5,
+            -0.5
+          ],
+          "face": 60,
+          "pose": "sad",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        },
+        {
+          "id": "milo",
+          "at": [
+            -3,
+            -0.8
+          ],
+          "face": 60,
+          "pose": "idle",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            2.5,
+            -1.4
+          ],
+          "size": 0.8,
+          "color": "#a0522d"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            2.9,
+            -1.2
+          ],
+          "size": 0.8,
+          "color": "#a0522d"
+        },
+        {
+          "item": "cookie",
+          "at": [
+            2.7,
+            -1.7
+          ],
+          "size": 0.8,
+          "color": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "\"Who keeps eating my holiday cookies?\" his mom yelled from the porch.",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -1.5,
+            -2.5
+          ],
+          "face": 40,
+          "pose": "angry",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#e03131"
+        },
+        {
+          "id": "lance",
+          "at": [
+            1.2,
+            -1
+          ],
+          "face": 150,
+          "pose": "idle",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "\"No cookie, no sidewalk,\" Zuri told Bix. \"That's his rule.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "zuri",
+          "at": [
+            0.3,
+            0.4
+          ],
+          "face": 180,
+          "pose": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"One special cookie,\" Bix said. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "zuri",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 160,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1,
+          "color": "#f783ac",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Zuri paid. Lance gobbled the pink cookie in one bite.",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "zuri",
+          "at": [
+            -1.2,
+            -0.5
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "normal"
+        },
+        {
+          "id": "lance",
+          "at": [
+            1,
+            -0.8
+          ],
+          "face": -60,
+          "pose": "eat",
+          "hold": "cookie",
+          "holdColor": "#f783ac"
+        }
+      ]
+    },
+    {
+      "say": "\"BURP! ZURI!\" The whole street turned around.",
+      "set": "street",
+      "cam": "face:lance",
+      "weather": "snow",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            0,
+            -0.5
+          ],
+          "face": 0,
+          "pose": "shock",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "He ran to the park. \"BURP! MILO! BURP! JADE!\"",
+      "set": "park",
+      "cam": "wide",
+      "weather": "snow",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            -4,
+            1
+          ],
+          "to": [
+            2,
+            2
+          ],
+          "face": 90,
+          "pose": "run",
+          "talk": true
+        },
+        {
+          "id": "milo",
+          "at": [
+            -6,
+            2.5
+          ],
+          "to": [
+            -1,
+            2.5
+          ],
+          "face": 90,
+          "pose": "run",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Kids lined up. Every burp, Lance handed one cookie back.",
+      "set": "street",
+      "cam": "high",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            2,
+            -1
+          ],
+          "face": -60,
+          "pose": "sad",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        },
+        {
+          "id": "milo",
+          "at": [
+            0.3,
+            -0.6
+          ],
+          "face": 60,
+          "pose": "cheer",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        },
+        {
+          "id": "zuri",
+          "at": [
+            -1.5,
+            -0.4
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "cookie",
+          "holdColor": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "\"Anyone running a cookie toll?\" asked Officer Dot. One second too late.",
+      "set": "street",
+      "cam": "close:dot",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "dot",
+          "at": [
+            -1,
+            -0.5
+          ],
+          "face": 30,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "lance",
+          "at": [
+            1.5,
+            -0.8
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "By midnight, every cookie was back. The burps finally stopped.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Then one last giant burp: \"MOM'S HOLIDAY COOKIES!\"",
+      "set": "room",
+      "cam": "face:lance",
+      "time": "night",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "lance",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 60,
+          "sit": true,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "mom",
+          "at": [
+            3,
+            1
+          ],
+          "face": -90,
+          "pose": "shock",
+          "hold": "box",
+          "holdColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "\"You're baking me three dozen,\" said Mom. \"Tonight.\"",
+      "set": "room",
+      "cam": "close:mom",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            2,
+            1
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#e03131"
+        },
+        {
+          "id": "lance",
+          "at": [
+            -0.5,
+            1
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop keeps one pink cookie. For emergencies.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        },
+        {
+          "id": "zuri",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -40,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1,
+          "color": "#f783ac",
+          "spin": true
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "Steal this cookie and\nyou BURP who you robbed"
+}
