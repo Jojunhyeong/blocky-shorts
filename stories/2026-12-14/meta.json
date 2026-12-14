@@ -31,33 +31,18 @@
     "question": "What would YOU drop in the doubling stocking?"
   },
   "usage": {
-    "input": 50676,
-    "output": 36492,
+    "input": 25400,
+    "output": 18000,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 12428,
+        "input": 12587,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 12655,
+        "input": 12813,
         "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 12428,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 12655,
-        "output": 11359
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 510,
-        "output": 1133
       }
     ]
   },
