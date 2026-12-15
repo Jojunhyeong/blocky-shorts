@@ -1,0 +1,549 @@
+{
+  "title": "He Had Until Midnight To Be Santa For His Street",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "nico": {
+      "name": "Nico",
+      "skin": "#c68642",
+      "shirt": "#fa5252",
+      "pants": "#364fc7",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Fenrir"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#b5773f",
+      "shirt": "#495057",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "short",
+      "age": "adult",
+      "voice": "Charon"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "This hat turns any kid into Santa. Until midnight.",
+      "set": "street",
+      "cam": "close:nico",
+      "time": "night",
+      "weather": "snow",
+      "music": "magic",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "nico",
+          "at": [
+            -2,
+            0
+          ],
+          "to": [
+            2,
+            0
+          ],
+          "pose": "run",
+          "face": 90,
+          "wear": "santahat",
+          "hold": "gift",
+          "holdColor": "#40c057"
+        }
+      ],
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            3,
+            0.3
+          ],
+          "color": "#fa5252",
+          "spin": true,
+          "appear": true
+        },
+        {
+          "item": "gift",
+          "at": [
+            -3,
+            0.3
+          ],
+          "color": "#ffd43b",
+          "spin": true,
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "And one gift had nobody's address on it.",
+      "set": "street",
+      "cam": "face:nico",
+      "time": "night",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "nico",
+          "at": [
+            0,
+            0
+          ],
+          "face": 0,
+          "pose": "shock",
+          "wear": "santahat",
+          "hold": "gift",
+          "holdColor": "#4dabf7",
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Maple Street's Santa caught the flu: Nico's dad.",
+      "set": "room",
+      "cam": "mid",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "sit": true,
+          "face": 90,
+          "mood": "sad",
+          "hold": "note",
+          "wear": "scarf",
+          "wearColor": "#868e96"
+        },
+        {
+          "id": "nico",
+          "at": [
+            -1.8,
+            0.6
+          ],
+          "face": -70,
+          "pose": "sad"
+        }
+      ],
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            1,
+            0.5
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "item": "gift",
+          "at": [
+            1.8,
+            0.8
+          ],
+          "color": "#fa5252"
+        },
+        {
+          "item": "gift",
+          "at": [
+            1.3,
+            1.3
+          ],
+          "color": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "\"The kids will think Santa forgot them,\" Nico told Bix.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "nico",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": -20,
+          "talk": true,
+          "mood": "sad",
+          "hold": "note"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a Santa hat. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "santahat",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "spin": true,
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "Gift thirteen had no address. Just one word: Last.",
+      "set": "shop",
+      "cam": "close:nico",
+      "actors": [
+        {
+          "id": "nico",
+          "at": [
+            -0.5,
+            0.4
+          ],
+          "face": 10,
+          "wear": "santahat",
+          "hold": "note",
+          "mood": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            0.8,
+            0.6
+          ],
+          "color": "#4dabf7",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "The hat made him fast. Too fast. Six doorsteps in one sneeze.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "weather": "snow",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "nico",
+          "at": [
+            -6,
+            -0.5
+          ],
+          "to": [
+            6,
+            -0.5
+          ],
+          "pose": "run",
+          "face": 90,
+          "wear": "santahat",
+          "hold": "gift",
+          "holdColor": "#ffd43b",
+          "label": 1,
+          "labelTo": 6
+        }
+      ],
+      "props": [
+        {
+          "item": "gift",
+          "at": [
+            -4,
+            -2
+          ],
+          "color": "#fa5252"
+        },
+        {
+          "item": "gift",
+          "at": [
+            -1,
+            -2
+          ],
+          "color": "#40c057"
+        },
+        {
+          "item": "gift",
+          "at": [
+            2,
+            -2
+          ],
+          "color": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "\"I'm telling! Santa is Nico!\" Pip yelled.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 60,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "nico",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -60,
+          "pose": "shock",
+          "wear": "santahat",
+          "hold": "gift",
+          "holdColor": "#f783ac"
+        }
+      ]
+    },
+    {
+      "say": "Nico handed her a gift. \"Okay. I'm telling everyone Santa's real!\"",
+      "set": "street",
+      "cam": "close:pip",
+      "time": "evening",
+      "weather": "snow",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -0.6,
+            0
+          ],
+          "face": 30,
+          "pose": "cheer",
+          "talk": true,
+          "hold": "gift",
+          "holdColor": "#f783ac"
+        },
+        {
+          "id": "nico",
+          "at": [
+            1,
+            0.2
+          ],
+          "face": -50,
+          "pose": "laugh",
+          "wear": "santahat"
+        }
+      ]
+    },
+    {
+      "say": "\"Hmph. No Santas on my porch,\" Mr. Crabb grumbled. Two minutes to midnight.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            -1.2,
+            -1.5
+          ],
+          "face": 50,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "nico",
+          "at": [
+            1.2,
+            -0.5
+          ],
+          "face": -60,
+          "wear": "santahat",
+          "hold": "gift",
+          "holdColor": "#fa5252",
+          "label": "2min"
+        }
+      ]
+    },
+    {
+      "say": "Then Crabb saw his name. \"Nobody's sent me a gift in twenty years.\"",
+      "set": "street",
+      "cam": "face:crabb",
+      "time": "night",
+      "weather": "snow",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "pose": "cry",
+          "talk": true,
+          "hold": "gift",
+          "holdColor": "#fa5252"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. The hat sparkled away. One gift left: Last.",
+      "set": "street",
+      "cam": "close:nico",
+      "time": "night",
+      "weather": "snow",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "nico",
+          "at": [
+            0,
+            0
+          ],
+          "face": 0,
+          "mood": "shock",
+          "hold": "gift",
+          "holdColor": "#4dabf7"
+        }
+      ],
+      "props": [
+        {
+          "item": "santahat",
+          "at": [
+            0.6,
+            0.3
+          ],
+          "y": 2.2,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Gift Last was for Nico. \"Best Santa on Maple Street,\" Dad whispered.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "sit": true,
+          "face": 90,
+          "talk": true,
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#868e96"
+        },
+        {
+          "id": "nico",
+          "at": [
+            -2.4,
+            0.4
+          ],
+          "face": -70,
+          "pose": "hug",
+          "mood": "cry",
+          "hold": "gift",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop has a new Santa hat on the shelf. Dad-sized.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "santahat",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 2.4,
+          "spin": true
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A hat that turns any\nkid into REAL Santa"
+}

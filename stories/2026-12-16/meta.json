@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "a": {
+    "title": "He Had Until Midnight To Be Santa For His Street",
+    "description": "Nico's dad is Maple Street's Santa, but this year he has the flu. Bix builds a block Santa hat with real Santa speed, but it vanishes at midnight, and one gift on the list has no address at all.",
+    "tags": [
+      "bix block shop",
+      "santa hat",
+      "christmas story",
+      "race against midnight",
+      "animated story",
+      "kids stories",
+      "heartwarming",
+      "blocky animation",
+      "magic shop",
+      "christmas eve",
+      "family story"
+    ],
+    "idea": {
+      "engine": "race against midnight",
+      "type": "heartwarming",
+      "customer": "Nico, a kid whose dad plays Santa for all of Maple Street every Christmas Eve week, but caught the flu, so Nico won't let the street's kids think Santa forgot them",
+      "item": "a red block Santa hat: whoever wears it gets real Santa speed until midnight, but every gift must be delivered before it vanishes",
+      "clue": "Dad's list has thirteen gifts but only twelve houses; gift thirteen has no address, just a tag that says 'Last'",
+      "twists": [
+        "Grumpy Mr. Crabb, the hardest door on the street, finds his own name on a gift. Nobody has sent him one in twenty years.",
+        "The mystery gift 'Last' was for Nico all along, from Dad: 'Best Santa on Maple Street.'"
+      ]
+    },
+    "length": "short",
+    "hook": "A hat that turns any\nkid into REAL Santa",
+    "question": "Who would YOU deliver a secret gift to?"
+  },
+  "usage": {
+    "input": 95317,
+    "output": 57058,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 12747,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12971,
+        "output": 9770
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 16997,
+        "output": 4146
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 506,
+        "output": 1142
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12911,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13137,
+        "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 12911,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13137,
+        "output": 12000
+      }
+    ]
+  }
+}

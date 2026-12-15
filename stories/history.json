@@ -380,5 +380,16 @@
     "customer": "Danny, a kid whose big sister Kendra calls 'dibs' on everything he has: his cookie, the remote, the front seat, even his birthday cake",
     "item": "Ref, a sky-blue block referee girl who makes every 'dibs' the law: first dibs wins, no take-backs, until midnight",
     "file": "stories/2026-12-15/c.json"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "a",
+    "length": "short",
+    "title": "He Had Until Midnight To Be Santa For His Street",
+    "engine": "race against midnight",
+    "type": "heartwarming",
+    "customer": "Nico, a kid whose dad plays Santa for all of Maple Street every Christmas Eve week, but caught the flu, so Nico won't let the street's kids think Santa forgot them",
+    "item": "a red block Santa hat: whoever wears it gets real Santa speed until midnight, but every gift must be delivered before it vanishes",
+    "file": "stories/2026-12-16/a.json"
   }
 ]
