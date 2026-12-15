@@ -1,0 +1,590 @@
+{
+  "title": "Who Keeps Stealing The Star Off Her Tree?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "grace": {
+      "name": "Grace",
+      "skin": "#8d5524",
+      "shirt": "#be4bdb",
+      "pants": "#495057",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Leda"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#8d5524",
+      "shirt": "#4dabf7",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    },
+    "toby": {
+      "name": "Toby",
+      "skin": "#8d5524",
+      "shirt": "#fd7e14",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "spiky",
+      "age": "teen",
+      "hoodie": true,
+      "voice": "Umbriel"
+    },
+    "hoot": {
+      "name": "Hoot",
+      "kind": "bird",
+      "skin": "#94d82d",
+      "shirt": "#f783ac",
+      "pants": "#74c0fc"
+    }
+  },
+  "shots": [
+    {
+      "say": "Every night, someone stole the star off her tree.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "time": "night",
+      "music": "tense",
+      "punch": true,
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -2.8,
+            3
+          ],
+          "to": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "sleep",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "hoot",
+          "at": [
+            1,
+            2.5
+          ],
+          "face": -60
+        }
+      ]
+    },
+    {
+      "say": "Tonight, a block owl was watching.",
+      "set": "kitchen",
+      "cam": "close:hoot",
+      "time": "night",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "size": 1.8
+        },
+        {
+          "item": "star",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "y": 2.9,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "hoot",
+          "at": [
+            -2.5,
+            3
+          ],
+          "face": 20
+        }
+      ]
+    },
+    {
+      "say": "That morning, Grace ran into Bix's shop. \"Mom blames me for our missing star!\"",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "grace",
+          "at": [
+            -2,
+            0.4
+          ],
+          "to": [
+            -0.5,
+            0.3
+          ],
+          "face": -20,
+          "pose": "run",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Mom yawned, holding a mixing bowl. \"I keep waking up in the kitchen.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -40,
+          "hold": "bowl",
+          "holdColor": "#f1f3f5",
+          "mood": "sleep",
+          "talk": true
+        },
+        {
+          "id": "grace",
+          "at": [
+            -1,
+            3
+          ],
+          "face": 50,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Big brother Toby smirked. \"Grace did it. Obviously.\"",
+      "set": "kitchen",
+      "cam": "close:toby",
+      "actors": [
+        {
+          "id": "toby",
+          "at": [
+            3.5,
+            3
+          ],
+          "face": -30,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "grace",
+          "at": [
+            0,
+            3
+          ],
+          "face": 60,
+          "pose": "angry"
+        }
+      ]
+    },
+    {
+      "say": "Bix snapped blocks together. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true
+        },
+        {
+          "id": "hoot",
+          "at": [
+            -0.6,
+            0.3
+          ],
+          "appear": true,
+          "face": 0
+        },
+        {
+          "id": "grace",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "\"Hoot swoops on anyone who sneaks near that tree.\"",
+      "set": "shop",
+      "cam": "close:hoot",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -0.6,
+            -2.3
+          ],
+          "face": 20,
+          "talk": true
+        },
+        {
+          "id": "hoot",
+          "at": [
+            0.5,
+            0.2
+          ],
+          "face": -20
+        },
+        {
+          "id": "grace",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "face": -50,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Ten o'clock. Hoot swooped on Toby! He was just sneaking cookies.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "music": "tense",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "toby",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "cookie",
+          "label": "10pm"
+        },
+        {
+          "id": "hoot",
+          "at": [
+            -3,
+            2.5
+          ],
+          "to": [
+            -0.5,
+            2.8
+          ],
+          "face": 90
+        }
+      ]
+    },
+    {
+      "say": "Toby hit the floor. \"It's not what it looks like!\"",
+      "set": "kitchen",
+      "cam": "close:toby",
+      "time": "night",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "toby",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "fall",
+          "hold": "cookie",
+          "talk": true
+        },
+        {
+          "id": "hoot",
+          "at": [
+            1.2,
+            2.5
+          ],
+          "face": -60
+        }
+      ]
+    },
+    {
+      "say": "Eleven fifty-eight. Mom shuffled in. Eyes closed. Snoring.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "props": [
+        {
+          "item": "xmastree",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "size": 1.8
+        },
+        {
+          "item": "star",
+          "at": [
+            -4.5,
+            2.5
+          ],
+          "y": 2.9,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            4,
+            3
+          ],
+          "to": [
+            -3,
+            3
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "sleep",
+          "label": "11:58"
+        },
+        {
+          "id": "grace",
+          "at": [
+            2.5,
+            2
+          ],
+          "face": -60,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "She grabbed the star! \"Mom?!\" Grace gasped.",
+      "set": "kitchen",
+      "cam": "face:grace",
+      "time": "night",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -3,
+            3
+          ],
+          "face": -60,
+          "pose": "sleep",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "grace",
+          "at": [
+            -0.5,
+            3
+          ],
+          "face": -60,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "hoot",
+          "at": [
+            -1.8,
+            2.3
+          ],
+          "face": -90
+        }
+      ]
+    },
+    {
+      "say": "Midnight. Hoot gave one last hoot and sparkled away.",
+      "set": "kitchen",
+      "cam": "close:hoot",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "hoot",
+          "at": [
+            0,
+            2.5
+          ],
+          "face": 0,
+          "pose": "vanish"
+        },
+        {
+          "id": "grace",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -40,
+          "mood": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Mom woke up. \"I've been sleep-baking your birthday cake all week!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#ffc9e3"
+        },
+        {
+          "item": "star",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 2.1,
+          "color": "#ffd43b",
+          "size": 0.8,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 50,
+          "pose": "laugh",
+          "talk": true
+        },
+        {
+          "id": "grace",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -50,
+          "pose": "hug",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Toby got grounded. For the cookies.",
+      "set": "kitchen",
+      "cam": "close:toby",
+      "time": "night",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "toby",
+          "at": [
+            3,
+            3
+          ],
+          "face": -20,
+          "pose": "sad",
+          "hold": "cookie"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, stars stay on trees. Cakes? Ask Mom.",
+      "set": "shop",
+      "cam": "close:bix",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b",
+          "size": 0.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A block owl that catches\nanyone who sneaks"
+}

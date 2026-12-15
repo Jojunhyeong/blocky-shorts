@@ -391,5 +391,16 @@
     "customer": "Nico, a kid whose dad plays Santa for all of Maple Street every Christmas Eve week, but caught the flu, so Nico won't let the street's kids think Santa forgot them",
     "item": "a red block Santa hat: whoever wears it gets real Santa speed until midnight, but every gift must be delivered before it vanishes",
     "file": "stories/2026-12-16/a.json"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "c",
+    "length": "short",
+    "title": "Who Keeps Stealing The Star Off Her Tree?",
+    "engine": "mystery",
+    "type": "mystery",
+    "customer": "Grace, a kid whose Christmas tree star vanishes every night. Mom thinks Grace is hiding it, and big brother Toby keeps saying 'Grace did it'",
+    "item": "Hoot, a lime-and-pink block owl that stays awake all night and swoops on anyone who sneaks near the tree",
+    "file": "stories/2026-12-16/c.json"
   }
 ]
