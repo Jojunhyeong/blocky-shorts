@@ -32,29 +32,9 @@
     "question": "Who would YOU deliver a secret gift to?"
   },
   "usage": {
-    "input": 95317,
-    "output": 57058,
+    "input": 52096,
+    "output": 36000,
     "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 12747,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 12971,
-        "output": 9770
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 16997,
-        "output": 4146
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 506,
-        "output": 1142
-      },
       {
         "model": "claude-opus-5-5",
         "input": 12911,
