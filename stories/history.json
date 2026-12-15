@@ -369,5 +369,16 @@
     "customer": "Zuri, a kid who must pay a cookie to show-off teen Lance every morning just to walk down her own street, because Lance runs a 'cookie toll' on the sidewalk",
     "item": "a hot-pink block cookie: whoever steals it burps out the name of every person they ever stole from, until they give it all back",
     "file": "stories/2026-12-14/c.json"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "c",
+    "length": "short",
+    "title": "What If Calling Dibs Became The Law?",
+    "engine": "rule loophole",
+    "type": "comedy",
+    "customer": "Danny, a kid whose big sister Kendra calls 'dibs' on everything he has: his cookie, the remote, the front seat, even his birthday cake",
+    "item": "Ref, a sky-blue block referee girl who makes every 'dibs' the law: first dibs wins, no take-backs, until midnight",
+    "file": "stories/2026-12-15/c.json"
   }
 ]

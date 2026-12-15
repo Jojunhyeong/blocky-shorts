@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "usage": {
-    "input": 76200,
-    "output": 54000,
+    "input": 76701,
+    "output": 55048,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -32,8 +32,43 @@
       {
         "model": "claude-opus-5-5",
         "input": 12813,
-        "output": 12000
+        "output": 11742
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 501,
+        "output": 1306
       }
     ]
+  },
+  "c": {
+    "title": "What If Calling Dibs Became The Law?",
+    "description": "Danny's big sister calls dibs on everything he owns, so Bix builds a block referee who makes every dibs the law. Then Kendra calls dibs on EVERYTHING in the house, and finds out what 'everything' really means.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "dibs",
+      "big sister",
+      "funny story",
+      "animated short",
+      "kids story",
+      "magic referee",
+      "sibling comedy",
+      "story time"
+    ],
+    "idea": {
+      "engine": "rule loophole",
+      "type": "comedy",
+      "customer": "Danny, a kid whose big sister Kendra calls 'dibs' on everything he has: his cookie, the remote, the front seat, even his birthday cake",
+      "item": "Ref, a sky-blue block referee girl who makes every 'dibs' the law: first dibs wins, no take-backs, until midnight",
+      "clue": "Mom's note on the kitchen table: 'Your stuff, your job.' (shot 4)",
+      "twists": [
+        "Greedy Kendra calls dibs on EVERYTHING in the house, and the Ref grants it, including the dishes, the trash, the laundry and Grandpa's socks. Mom's rule says her stuff is her job.",
+        "At bedtime the Ref points out that Danny is in the house too, so Danny is Kendra's 'stuff'. She has to tuck him in and read him three stories, and when the Ref vanishes at midnight, Kendra keeps reading anyway."
+      ]
+    },
+    "length": "short",
+    "hook": "A referee who makes\nevery DIBS the law",
+    "question": "What would YOU call dibs on if it became the law?"
   }
 }

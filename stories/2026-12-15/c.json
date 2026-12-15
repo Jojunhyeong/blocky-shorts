@@ -1,0 +1,623 @@
+{
+  "title": "What If Calling Dibs Became The Law?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "danny": {
+      "name": "Danny",
+      "skin": "#c68642",
+      "shirt": "#f59f00",
+      "pants": "#364fc7",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "kendra": {
+      "name": "Kendra",
+      "skin": "#c68642",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "long",
+      "voice": "Zephyr",
+      "age": "teen"
+    },
+    "ref": {
+      "name": "Ref",
+      "skin": "#74c0fc",
+      "shirt": "#f8f9fa",
+      "pants": "#212529",
+      "hair": "#1c7ed6",
+      "hairStyle": "bun",
+      "voice": "Laomedeia",
+      "age": "kid"
+    }
+  },
+  "shots": [
+    {
+      "say": "This referee makes every dibs the law. No take-backs.",
+      "set": "kitchen",
+      "cam": "face:ref",
+      "music": "tense",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "ref",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -40,
+          "pose": "point",
+          "wear": "cap",
+          "wearColor": "#212529"
+        },
+        {
+          "id": "kendra",
+          "at": [
+            -1.5,
+            2.8
+          ],
+          "face": 40,
+          "pose": "shock",
+          "hold": "bowl"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.8,
+            2.4
+          ]
+        },
+        {
+          "item": "bowl",
+          "at": [
+            -2.4,
+            3.3
+          ]
+        },
+        {
+          "item": "bowl",
+          "at": [
+            -1.9,
+            3.6
+          ]
+        },
+        {
+          "item": "bowl",
+          "at": [
+            -1.1,
+            3.5
+          ]
+        }
+      ]
+    },
+    {
+      "say": "One greedy dibs was about to backfire.",
+      "set": "kitchen",
+      "cam": "close:kendra",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            0,
+            2.5
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Kendra grabbed Danny's cookie. \"Dibs!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "danny",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "sad"
+        },
+        {
+          "id": "kendra",
+          "at": [
+            0.6,
+            2.3
+          ],
+          "face": -50,
+          "pose": "eat",
+          "hold": "cookie",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Mom's table note read: Your stuff, your job.",
+      "set": "kitchen",
+      "cam": "close:danny",
+      "actors": [
+        {
+          "id": "danny",
+          "at": [
+            -1,
+            2.2
+          ],
+          "face": 20,
+          "mood": "sad"
+        }
+      ],
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -0.4,
+            0.5
+          ],
+          "y": 1.25,
+          "spin": true,
+          "color": "#ffe066"
+        }
+      ]
+    },
+    {
+      "say": "\"She calls dibs on everything,\" Danny said. \"I need a referee.\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy"
+        },
+        {
+          "id": "danny",
+          "at": [
+            0.4,
+            0.4
+          ],
+          "face": -20,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix stacked blue blocks. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "ref",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -20,
+          "appear": true,
+          "wear": "cap",
+          "wearColor": "#212529"
+        },
+        {
+          "id": "danny",
+          "at": [
+            -1.5,
+            0.5
+          ],
+          "face": 30,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"First dibs wins. No take-backs,\" said the Ref.",
+      "set": "shop",
+      "cam": "close:ref",
+      "actors": [
+        {
+          "id": "ref",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true,
+          "wear": "cap",
+          "wearColor": "#212529"
+        }
+      ]
+    },
+    {
+      "say": "\"Dibs on the remote, the front seat, your cake!\" Kendra yelled.",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 40,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "danny",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -40,
+          "pose": "sad"
+        },
+        {
+          "id": "ref",
+          "at": [
+            3.8,
+            2.2
+          ],
+          "face": -60,
+          "wear": "cap",
+          "wearColor": "#212529"
+        }
+      ],
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#ff8cc6"
+        }
+      ]
+    },
+    {
+      "say": "Then: \"Dibs on everything in this house!\"",
+      "set": "room",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            1,
+            1
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "danny",
+          "at": [
+            3.5,
+            1
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "robot"
+        },
+        {
+          "id": "ref",
+          "at": [
+            -1.5,
+            1
+          ],
+          "face": 40,
+          "wear": "cap",
+          "wearColor": "#212529"
+        }
+      ]
+    },
+    {
+      "say": "\"Granted,\" said the Ref. \"Including the dishes.\"",
+      "set": "kitchen",
+      "cam": "close:ref",
+      "punch": true,
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "ref",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "face": -40,
+          "pose": "point",
+          "talk": true,
+          "wear": "cap",
+          "wearColor": "#212529"
+        },
+        {
+          "id": "kendra",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "bowl",
+          "at": [
+            -0.6,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "bowl",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25
+        },
+        {
+          "item": "bowl",
+          "at": [
+            0.6,
+            0.5
+          ],
+          "y": 1.25
+        }
+      ]
+    },
+    {
+      "say": "And the trash. And the laundry. And Grandpa's socks.",
+      "set": "kitchen",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            -1,
+            2.5
+          ],
+          "face": 10,
+          "pose": "shock",
+          "hold": "bowl"
+        },
+        {
+          "id": "danny",
+          "at": [
+            3.5,
+            2.5
+          ],
+          "face": -40,
+          "pose": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.5,
+            3
+          ]
+        },
+        {
+          "item": "pile",
+          "at": [
+            0.3,
+            3.4
+          ]
+        },
+        {
+          "item": "bowl",
+          "at": [
+            -1.8,
+            3.6
+          ]
+        },
+        {
+          "item": "bowl",
+          "at": [
+            -0.4,
+            3.7
+          ]
+        }
+      ]
+    },
+    {
+      "say": "Kendra read the note. \"Oh no.\"",
+      "set": "kitchen",
+      "cam": "face:kendra",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            0,
+            2.5
+          ],
+          "face": 0,
+          "mood": "shock",
+          "hold": "note",
+          "holdColor": "#ffe066",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At bedtime, the Ref pointed. \"He's in the house too.\"",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "ref",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -90,
+          "pose": "point",
+          "talk": true,
+          "wear": "cap",
+          "wearColor": "#212529"
+        },
+        {
+          "id": "danny",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "kendra",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "face": 30,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Your stuff, your job. So Kendra tucked him in. Three stories.",
+      "set": "room",
+      "cam": "close:kendra",
+      "time": "night",
+      "actors": [
+        {
+          "id": "kendra",
+          "at": [
+            -2.8,
+            0.6
+          ],
+          "face": -70,
+          "hold": "book",
+          "mood": "normal"
+        },
+        {
+          "id": "danny",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the Ref vanished. Kendra kept reading anyway.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "ref",
+          "at": [
+            1.5,
+            1
+          ],
+          "face": -40,
+          "pose": "vanish",
+          "wear": "cap",
+          "wearColor": "#212529"
+        },
+        {
+          "id": "kendra",
+          "at": [
+            -2.8,
+            0.6
+          ],
+          "face": -70,
+          "hold": "book",
+          "mood": "happy"
+        },
+        {
+          "id": "danny",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "Danny's new dibs at Bix's Block Shop: bedtime stories. No take-backs.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "danny",
+          "at": [
+            0.5,
+            0.4
+          ],
+          "face": -20,
+          "pose": "cheer",
+          "hold": "book"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A referee who makes\nevery DIBS the law"
+}
