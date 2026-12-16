@@ -32,25 +32,9 @@
     "question": "Who would YOU deliver a secret gift to?"
   },
   "usage": {
-    "input": 26849,
-    "output": 17853,
-    "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 13067,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13295,
-        "output": 10770
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 487,
-        "output": 1083
-      }
-    ]
+    "input": 0,
+    "output": 0,
+    "calls": []
   },
   "c": {
     "title": "Who Keeps Stealing The Star Off Her Tree?",
