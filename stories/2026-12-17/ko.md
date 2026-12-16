@@ -20,3 +20,23 @@
 | 14 | Inside the box: his robot. Fixed. | 상자 안에는 그의 로봇이 있었다. 고쳐진 채로. |
 | 15 | "I've been sneaking it out to repair it," Marco mumbled. | "이걸 고치려고 몰래 가져가고 있었어." 마르코가 중얼거렸다. |
 | 16 | Bix's Block Shop has a new sign. It keeps out Pip. | 빅스 블록 가게에 새 표지판이 생겼다. 이번에는 핍을 막는다. |
+
+## 쇼츠 c (1분 이내)
+### 만약 여동생이 더 커진다면?
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | One coin flip. Now the little sister is BIGGER. | 동전 한 번 던지기. 이제 여동생이 더 커졌다. |
+| 2 | Her big brother just became the little one. | 오빠는 방금 작아졌다. |
+| 3 | That morning, Jace hid a note. "Sled hill? You're too little." | 그날 아침, 제이스는 쪽지를 숨겼다. "썰매 언덕? 넌 너무 작아." |
+| 4 | So Lena asked Bix: "Make me big. Once." | 그래서 레나는 빅스에게 부탁했다. "나 한 번만 크게 해줘." |
+| 5 | "Whoever catches it swaps sizes with you. Built to last... until midnight." | "동전을 잡는 사람과 크기가 바뀐다. 오래가도록 만들었어... 자정까지만." |
+| 6 | At breakfast, she flipped it. Jace caught it. Whoosh. | 아침 식사 때 그녀가 동전을 던졌다. 제이스가 받았다. 휙. |
+| 7 | Jace couldn't reach the cereal. "Too little?" Lena asked. | 제이스는 시리얼에 손이 닿지 않았다. "너무 작아?" 레나가 물었다. |
+| 8 | Mr. Crabb patted his head. "Hmph. Lost, shorty?" | 크랩 씨가 그의 머리를 토닥였다. "흠. 길을 잃었니, 꼬마야?" |
+| 9 | At the sled hill, Crabb stopped Jace. "Too little." | 썰매 언덕에서 크랩 씨가 제이스를 막아섰다. "너무 작아." |
+| 10 | "That's what I say to her," Jace mumbled. "Every day." | "내가 매일 그 애한테 하는 말이잖아." 제이스가 중얼거렸다. "매일." |
+| 11 | Lena knelt down. "Ride with me, buddy." | 레나가 무릎을 꿇었다. "같이 타자, 친구." |
+| 12 | Halfway down, midnight struck. Poof. Sizes back. | 중간쯤 내려갔을 때 자정이 울렸다. 펑. 크기가 돌아왔다. |
+| 13 | He didn't push her off. "Faster!" Jace laughed. | 그는 그녀를 밀어내지 않았다. "더 빨리!" 제이스가 웃었다. |
+| 14 | His hidden note: a sled sign-up for Jace and Lena. Last week. | 그가 숨겨 둔 쪽지: 지난주에 제이스와 레나의 썰매 대회 참가 신청서. |
+| 15 | At Bix's Block Shop, a second coin waits. Heads, you're big. | 빅스의 블록 가게에서 두 번째 동전이 기다리고 있다. 앞면이 나오면, 네가 커진다. |

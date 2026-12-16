@@ -424,5 +424,16 @@
     "customer": "Felix, a kid whose teen brother Marco barges into his room every single day carrying a mystery box, right after Felix's broken toy robot went missing",
     "item": "a bright yellow block KEEP OUT sign: whatever it's stuck on, nobody can get near. They bounce right off",
     "file": "stories/2026-12-17/b.json"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "c",
+    "length": "short",
+    "title": "What If Your Little Sister Became The Big One?",
+    "engine": "swap",
+    "type": "comedy",
+    "customer": "Lena, a kid whose teen brother Jace calls her 'too little' for everything, especially the big sled hill and its midnight sled run",
+    "item": "a golden block coin: whoever catches it after you flip it swaps sizes with you until midnight",
+    "file": "stories/2026-12-17/c.json"
   }
 ]

@@ -1,0 +1,540 @@
+{
+  "title": "What If Your Little Sister Became The Big One?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "lena": {
+      "name": "Lena",
+      "skin": "#8d5524",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "jace": {
+      "name": "Jace",
+      "skin": "#8d5524",
+      "shirt": "#339af0",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "biglena": {
+      "name": "Big Lena",
+      "skin": "#8d5524",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "voice": "Leda",
+      "age": "teen"
+    },
+    "tinyjace": {
+      "name": "Tiny Jace",
+      "skin": "#8d5524",
+      "shirt": "#339af0",
+      "pants": "#212529",
+      "hair": "#1a1110",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "kid"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    }
+  },
+  "shots": [
+    {
+      "say": "One coin flip. Now the little sister is BIGGER.",
+      "set": "park",
+      "cam": "close:tinyjace",
+      "time": "day",
+      "weather": "snow",
+      "music": "happy",
+      "punch": true,
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "biglena",
+          "at": [
+            0.8,
+            1.2
+          ],
+          "face": -50,
+          "pose": "laugh"
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            -0.6,
+            1.8
+          ],
+          "face": 40,
+          "pose": "shock",
+          "hold": "coin",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Her big brother just became the little one.",
+      "set": "park",
+      "cam": "face:tinyjace",
+      "time": "day",
+      "weather": "snow",
+      "actors": [
+        {
+          "id": "tinyjace",
+          "at": [
+            0,
+            1.8
+          ],
+          "face": 0,
+          "mood": "shock",
+          "hold": "coin",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Jace hid a note. \"Sled hill? You're too little.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "speaker": "jace",
+      "actors": [
+        {
+          "id": "jace",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "note",
+          "holdColor": "#ffffff"
+        },
+        {
+          "id": "lena",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "So Lena asked Bix: \"Make me big. Once.\"",
+      "set": "shop",
+      "cam": "mid",
+      "speaker": "lena",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "lena",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Whoever catches it swaps sizes with you. Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "speaker": "bix",
+      "props": [
+        {
+          "item": "coin",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#fcc419",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "lena",
+          "at": [
+            0.8,
+            0.4
+          ],
+          "face": 180,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At breakfast, she flipped it. Jace caught it. Whoosh.",
+      "set": "kitchen",
+      "cam": "wide",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "biglena",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "cheer",
+          "appear": true
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "pose": "shock",
+          "appear": true,
+          "hold": "coin",
+          "holdColor": "#fcc419"
+        }
+      ]
+    },
+    {
+      "say": "Jace couldn't reach the cereal. \"Too little?\" Lena asked.",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "happy",
+      "speaker": "biglena",
+      "props": [
+        {
+          "item": "bowl",
+          "at": [
+            0.6,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "tinyjace",
+          "at": [
+            0.8,
+            2
+          ],
+          "face": 180,
+          "pose": "angry"
+        },
+        {
+          "id": "biglena",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 50,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Mr. Crabb patted his head. \"Hmph. Lost, shorty?\"",
+      "set": "street",
+      "cam": "mid",
+      "weather": "snow",
+      "speaker": "crabb",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            0.8,
+            -0.5
+          ],
+          "face": -60,
+          "talk": true
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            -0.5,
+            0
+          ],
+          "face": 60,
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "At the sled hill, Crabb stopped Jace. \"Too little.\"",
+      "set": "park",
+      "cam": "wide",
+      "time": "evening",
+      "weather": "snow",
+      "sfx": "fail",
+      "speaker": "crabb",
+      "actors": [
+        {
+          "id": "biglena",
+          "at": [
+            -3,
+            2
+          ],
+          "to": [
+            3,
+            0.5
+          ],
+          "face": 90,
+          "pose": "run"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            0.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            -1,
+            2
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"That's what I say to her,\" Jace mumbled. \"Every day.\"",
+      "set": "park",
+      "cam": "face:tinyjace",
+      "time": "evening",
+      "weather": "snow",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "tinyjace",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Lena knelt down. \"Ride with me, buddy.\"",
+      "set": "park",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "speaker": "biglena",
+      "actors": [
+        {
+          "id": "biglena",
+          "at": [
+            0.8,
+            2
+          ],
+          "face": -60,
+          "pose": "hug",
+          "talk": true
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            -0.6,
+            2.2
+          ],
+          "face": 60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Halfway down, midnight struck. Poof. Sizes back.",
+      "set": "park",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "biglena",
+          "at": [
+            1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "vanish"
+        },
+        {
+          "id": "tinyjace",
+          "at": [
+            -1.5,
+            2
+          ],
+          "face": 0,
+          "pose": "vanish"
+        },
+        {
+          "id": "lena",
+          "at": [
+            0.6,
+            3.2
+          ],
+          "face": -30,
+          "mood": "shock",
+          "appear": true
+        },
+        {
+          "id": "jace",
+          "at": [
+            -0.6,
+            3.2
+          ],
+          "face": 30,
+          "mood": "shock",
+          "appear": true
+        }
+      ]
+    },
+    {
+      "say": "He didn't push her off. \"Faster!\" Jace laughed.",
+      "set": "park",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "happy",
+      "speaker": "jace",
+      "actors": [
+        {
+          "id": "jace",
+          "at": [
+            -0.6,
+            2.5
+          ],
+          "face": 40,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "lena",
+          "at": [
+            0.7,
+            2.5
+          ],
+          "face": -40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "His hidden note: a sled sign-up for Jace and Lena. Last week.",
+      "set": "park",
+      "cam": "close:jace",
+      "time": "night",
+      "weather": "snow",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "jace",
+          "at": [
+            0,
+            2.5
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "hold": "note",
+          "holdColor": "#ffffff"
+        },
+        {
+          "id": "lena",
+          "at": [
+            1.2,
+            2.7
+          ],
+          "face": -50,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, a second coin waits. Heads, you're big.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "speaker": "bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "hold": "coin",
+          "holdColor": "#fcc419"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A coin that swaps sizes\nwith whoever catches it"
+}

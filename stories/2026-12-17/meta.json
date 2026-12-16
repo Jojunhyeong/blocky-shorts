@@ -31,39 +31,9 @@
     "question": "Who would YOU stick a KEEP OUT sign on for one day?"
   },
   "usage": {
-    "input": 98358,
-    "output": 58960,
+    "input": 54469,
+    "output": 36583,
     "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 13208,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13436,
-        "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13208,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13436,
-        "output": 10543
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 17589,
-        "output": 4205
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 493,
-        "output": 2212
-      },
       {
         "model": "claude-opus-5-5",
         "input": 13381,
@@ -73,7 +43,53 @@
         "model": "claude-opus-5-5",
         "input": 13607,
         "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13381,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13607,
+        "output": 10576
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 493,
+        "output": 2007
       }
     ]
+  },
+  "c": {
+    "title": "What If Your Little Sister Became The Big One?",
+    "description": "Lena's big brother says she's too little for everything, so Bix builds her a coin that swaps sizes with whoever catches it. Now Jace is the tiny one, and nobody lets HIM on the sled hill.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "size swap",
+      "big brother",
+      "little sister",
+      "sledding",
+      "funny story",
+      "kids story",
+      "magic coin",
+      "midnight",
+      "winter"
+    ],
+    "idea": {
+      "engine": "swap",
+      "type": "comedy",
+      "customer": "Lena, a kid whose teen brother Jace calls her 'too little' for everything, especially the big sled hill and its midnight sled run",
+      "item": "a golden block coin: whoever catches it after you flip it swaps sizes with you until midnight",
+      "clue": "In shot 3, Jace hides a note behind his back while he teases Lena that she's too little for the sled hill",
+      "twists": [
+        "At midnight they snap back to their real sizes halfway down the sled hill. Jace doesn't kick her off. He holds on and yells 'Faster!'",
+        "The hidden note falls out of his pocket. It's a sign-up for the midnight sled run, 'Jace and Lena', written last week. He was always going to take her"
+      ]
+    },
+    "length": "short",
+    "hook": "A coin that swaps sizes\nwith whoever catches it",
+    "question": "If you swapped sizes with someone for a day, who would it be?"
   }
 }
