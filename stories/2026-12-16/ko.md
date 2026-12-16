@@ -39,3 +39,24 @@
 | 13 | Mom woke up. "I've been sleep-baking your birthday cake all week!" | 엄마가 잠에서 깼다. "이번 주 내내 잠결에 네 생일 케이크를 굽고 있었잖아!" |
 | 14 | Toby got grounded. For the cookies. | 토비는 외출 금지를 당했다. 쿠키 때문에. |
 | 15 | At Bix's Block Shop, stars stay on trees. Cakes? Ask Mom. | 빅스의 블록 가게에서는 별이 나무에 그대로 달려 있다. 케이크는? 엄마한테 물어봐. |
+
+## 쇼츠 b (1분 이내)
+### 너의 미래를 망치는 책
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | This book spoils YOUR future. Out loud. | 이 책이 너의 미래를 망쳐 버려. 큰 소리로 말이야. |
+| 2 | And its last spoiler wasn't about Reggie. | 그리고 마지막 스포일러는 레지에 관한 게 아니었어. |
+| 3 | That morning, Lily burst in. "My brother spoils every movie I watch!" | 그날 아침, 릴리가 뛰어 들어왔어. "우리 오빠는 내가 보는 영화마다 스포일러를 해!" |
+| 4 | Bix built a golden book. "Read the last page, it spoils YOU." | 빅스가 황금 책을 만들었어. "마지막 페이지를 읽어 봐. 그럼 네가 스포일러당할 거야." |
+| 5 | Pip peeked at the back. "Built to last... until midnight." | 핍이 뒤쪽을 힐끗 봤어. "오래가도록 만들었대... 자정까지만." |
+| 6 | Reggie grabbed it. "Let me spoil the ending!" | 레지가 책을 낚아챘어. "결말은 내가 스포일러 해 줄게!" |
+| 7 | The book boomed: Reggie will sit on a cookie. Squish. | 책이 쿵 울렸어: 레지가 쿠키 위에 앉을 거래. 으깨짐. |
+| 8 | Next: Reggie will step in a puddle. He jumped. Splash anyway. | 다음: 레지가 물웅덩이를 밟을 거래. 레지는 펄쩍 뛰었어. 그래도 첨벙. |
+| 9 | Worst one: Reggie will admit he cried at the puppy movie. | 최악은: 레지가 강아지 영화를 보고 울었다고 인정할 거래. |
+| 10 | "Okay, I cried!" Reggie wailed. "Make it stop!" | "그래, 나 울었어!" 레지가 울부짖었어. "그만 좀 해!" |
+| 11 | At 11:59, Reggie gave Lily his new movie. "No spoilers. Promise." | 11시 59분에, 레지가 릴리에게 새 영화를 건넸어. "스포일러 안 할게. 약속해." |
+| 12 | Final spoiler: Pip read me too. She's about to yell... | 마지막 스포일러: 핍이 나도 읽었어. 핍이 곧 소리치려고 해... |
+| 13 | "I'm telling!" Pip yelled, exactly on cue. | "이를 거야!" 핍이 딱 맞춘 타이밍에 소리쳤어. |
+| 14 | Midnight. The book crumbled away. | 자정. 책이 바스러져 사라졌어. |
+| 15 | Bix's Block Shop still hides that last page. No spoilers. | 빅스의 블록 가게에는 아직도 그 마지막 페이지가 숨겨져 있어. 스포일러는 없어. |

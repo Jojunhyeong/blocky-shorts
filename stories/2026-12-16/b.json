@@ -1,0 +1,553 @@
+{
+  "title": "The Book That Spoils YOUR Future",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "lily": {
+      "name": "Lily",
+      "skin": "#8d5524",
+      "shirt": "#f783ac",
+      "pants": "#5c7cfa",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "reggie": {
+      "name": "Reggie",
+      "skin": "#8d5524",
+      "shirt": "#fd7e14",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "This book spoils YOUR future. Out loud.",
+      "set": "kitchen",
+      "cam": "face:reggie",
+      "time": "day",
+      "music": "magic",
+      "punch": true,
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            1,
+            2.5
+          ],
+          "face": -30,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            -0.6,
+            2.5
+          ],
+          "y": 1.2,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "And its last spoiler wasn't about Reggie.",
+      "set": "kitchen",
+      "cam": "close:reggie",
+      "time": "day",
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            1.2,
+            2.6
+          ],
+          "face": -50,
+          "pose": "idle",
+          "mood": "shock",
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "lily",
+          "at": [
+            -1.4,
+            2.6
+          ],
+          "face": 50,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Lily burst in. \"My brother spoils every movie I watch!\"",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "lily",
+          "at": [
+            -2.2,
+            1.5
+          ],
+          "to": [
+            -0.6,
+            0.4
+          ],
+          "face": -20,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a golden book. \"Read the last page, it spoils YOU.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "lily",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 30,
+          "pose": "shock"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "face": -40,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Pip peeked at the back. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:pip",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -0.6,
+            -2.3
+          ],
+          "face": 20,
+          "pose": "idle",
+          "talk": true
+        },
+        {
+          "id": "pip",
+          "at": [
+            1,
+            0.3
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "Reggie grabbed it. \"Let me spoil the ending!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "day",
+      "music": "happy",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "lily",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "reggie",
+          "at": [
+            2.5,
+            3
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "The book boomed: Reggie will sit on a cookie. Squish.",
+      "set": "kitchen",
+      "cam": "close:reggie",
+      "time": "day",
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "shock",
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "lily",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "item": "cookie",
+          "at": [
+            1.6,
+            0.9
+          ],
+          "size": 1
+        }
+      ]
+    },
+    {
+      "say": "Next: Reggie will step in a puddle. He jumped. Splash anyway.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "weather": "snow",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            0.5,
+            -1
+          ],
+          "face": 0,
+          "pose": "fall",
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "lily",
+          "at": [
+            -2.5,
+            -1.5
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Worst one: Reggie will admit he cried at the puppy movie.",
+      "set": "park",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            -1,
+            -0.25
+          ],
+          "face": 0,
+          "sit": true,
+          "pose": "shock",
+          "hold": "book",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "lily",
+          "at": [
+            1.5,
+            0.8
+          ],
+          "face": -50,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"Okay, I cried!\" Reggie wailed. \"Make it stop!\"",
+      "set": "park",
+      "cam": "face:reggie",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "reggie",
+          "at": [
+            -1,
+            -0.25
+          ],
+          "face": 10,
+          "sit": true,
+          "pose": "cry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At 11:59, Reggie gave Lily his new movie. \"No spoilers. Promise.\"",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "magic",
+      "actors": [
+        {
+          "id": "lily",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "reggie",
+          "at": [
+            -2,
+            0.6
+          ],
+          "face": -70,
+          "pose": "hug",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#4dabf7"
+        }
+      ],
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            -3.6,
+            -0.6
+          ],
+          "y": 0.62,
+          "color": "#ffd43b",
+          "size": 1.2
+        }
+      ]
+    },
+    {
+      "say": "Final spoiler: Pip read me too. She's about to yell...",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "punch": true,
+      "actors": [
+        {
+          "id": "lily",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "reggie",
+          "at": [
+            -2,
+            0.6
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "pip",
+          "at": [
+            5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "book",
+          "at": [
+            1.5,
+            1
+          ],
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "\"I'm telling!\" Pip yelled, exactly on cue.",
+      "set": "room",
+      "cam": "close:pip",
+      "time": "night",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            4.5,
+            1.5
+          ],
+          "face": -20,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "reggie",
+          "at": [
+            2,
+            1
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. The book crumbled away.",
+      "set": "room",
+      "cam": "high",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "lily",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 30,
+          "pose": "laugh"
+        },
+        {
+          "id": "reggie",
+          "at": [
+            1,
+            1
+          ],
+          "face": -30,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            3,
+            1.8
+          ],
+          "face": -40,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop still hides that last page. No spoilers.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A book that spoils\nYOUR future out loud"
+}

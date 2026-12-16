@@ -402,5 +402,16 @@
     "customer": "Grace, a kid whose Christmas tree star vanishes every night. Mom thinks Grace is hiding it, and big brother Toby keeps saying 'Grace did it'",
     "item": "Hoot, a lime-and-pink block owl that stays awake all night and swoops on anyone who sneaks near the tree",
     "file": "stories/2026-12-16/c.json"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "b",
+    "length": "short",
+    "title": "The Book That Spoils YOUR Future",
+    "engine": "comeuppance",
+    "type": "comedy",
+    "customer": "Lily, a kid whose teen brother Reggie spoils the ending of every movie and book she loves, even her birthday gift",
+    "item": "a golden block book: whoever reads its last page hears their OWN future spoiled out loud, seconds before it happens, until midnight",
+    "file": "stories/2026-12-16/b.json"
   }
 ]

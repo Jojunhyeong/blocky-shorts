@@ -32,38 +32,23 @@
     "question": "Who would YOU deliver a secret gift to?"
   },
   "usage": {
-    "input": 69804,
-    "output": 39322,
+    "input": 26849,
+    "output": 17853,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 12911,
+        "input": 13067,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 13137,
-        "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 12911,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13137,
-        "output": 9195
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 17191,
-        "output": 4133
+        "input": 13295,
+        "output": 10770
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 517,
-        "output": 1994
+        "input": 487,
+        "output": 1083
       }
     ]
   },
@@ -96,5 +81,35 @@
     "length": "short",
     "hook": "A block owl that catches\nanyone who sneaks",
     "question": "Who did YOU think was stealing the star?"
+  },
+  "b": {
+    "title": "The Book That Spoils YOUR Future",
+    "description": "Lily's big brother Reggie spoils every movie, every book, even her birthday gift. So Bix builds a golden book that spoils the spoiler's own future, out loud, three seconds early.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "animated story",
+      "spoilers",
+      "big brother",
+      "funny story",
+      "magic book",
+      "comeuppance",
+      "kids cartoon",
+      "story short"
+    ],
+    "idea": {
+      "engine": "comeuppance",
+      "type": "comedy",
+      "customer": "Lily, a kid whose teen brother Reggie spoils the ending of every movie and book she loves, even her birthday gift",
+      "item": "a golden block book: whoever reads its last page hears their OWN future spoiled out loud, seconds before it happens, until midnight",
+      "clue": "While Bix builds the book in the shop, Pip leans over the counter and sneaks a peek at the last page",
+      "twists": [
+        "At 11:59, Reggie hands Lily his brand-new movie and promises no spoilers, ever",
+        "The book's final spoiler isn't about Reggie at all: Pip read the last page too, and it predicts she's about to yell 'I'm telling!', which she does, exactly on cue"
+      ]
+    },
+    "length": "short",
+    "hook": "A book that spoils\nYOUR future out loud",
+    "question": "What's the WORST spoiler anyone ever told you?"
   }
 }
