@@ -31,25 +31,9 @@
     "question": "Who would YOU stick a KEEP OUT sign on for one day?"
   },
   "usage": {
-    "input": 27748,
-    "output": 19840,
-    "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 13511,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13738,
-        "output": 11973
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 499,
-        "output": 1867
-      }
-    ]
+    "input": 0,
+    "output": 0,
+    "calls": []
   },
   "c": {
     "title": "What If Your Little Sister Became The Big One?",
