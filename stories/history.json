@@ -413,5 +413,16 @@
     "customer": "Lily, a kid whose teen brother Reggie spoils the ending of every movie and book she loves, even her birthday gift",
     "item": "a golden block book: whoever reads its last page hears their OWN future spoiled out loud, seconds before it happens, until midnight",
     "file": "stories/2026-12-16/b.json"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "b",
+    "length": "short",
+    "title": "He Wanted Everyone Gone. Then The Sign Stuck To HIM!",
+    "engine": "wish gone wrong",
+    "type": "comedy",
+    "customer": "Felix, a kid whose teen brother Marco barges into his room every single day carrying a mystery box, right after Felix's broken toy robot went missing",
+    "item": "a bright yellow block KEEP OUT sign: whatever it's stuck on, nobody can get near. They bounce right off",
+    "file": "stories/2026-12-17/b.json"
   }
 ]

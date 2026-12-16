@@ -1,0 +1,614 @@
+{
+  "title": "He Wanted Everyone Gone. Then The Sign Stuck To HIM!",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "felix": {
+      "name": "Felix",
+      "skin": "#c68642",
+      "shirt": "#fd7e14",
+      "pants": "#343a40",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "marco": {
+      "name": "Marco",
+      "skin": "#c68642",
+      "shirt": "#364fc7",
+      "pants": "#212529",
+      "hair": "#1a1a1a",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#b5774a",
+      "shirt": "#e64980",
+      "pants": "#495057",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "voice": "Sulafat",
+      "age": "adult"
+    },
+    "jo": {
+      "name": "Jo",
+      "skin": "#f1c27d",
+      "shirt": "#7950f2",
+      "pants": "#1864ab",
+      "hair": "#c92a2a",
+      "hairStyle": "bob",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "This sign keeps EVERYONE away. Even his mom.",
+      "set": "street",
+      "cam": "close:felix",
+      "time": "day",
+      "music": "happy",
+      "punch": true,
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -0.6,
+            0.4
+          ],
+          "face": 30,
+          "pose": "shock",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "mom",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -90,
+          "pose": "fall"
+        }
+      ]
+    },
+    {
+      "say": "And it hid his brother's biggest secret.",
+      "set": "room",
+      "cam": "close:marco",
+      "time": "day",
+      "actors": [
+        {
+          "id": "marco",
+          "at": [
+            2,
+            1
+          ],
+          "face": -20,
+          "mood": "happy",
+          "hold": "box",
+          "holdColor": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Marco barged in. Again. Holding a mystery box.",
+      "set": "room",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "marco",
+          "at": [
+            6,
+            1
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "face": -90,
+          "pose": "walk",
+          "hold": "box",
+          "holdColor": "#a0522d"
+        },
+        {
+          "id": "felix",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "pose": "angry"
+        }
+      ]
+    },
+    {
+      "say": "\"Get out! And where's my broken robot?\"",
+      "set": "room",
+      "cam": "close:felix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "pose": "point",
+          "mood": "angry",
+          "talk": true
+        },
+        {
+          "id": "marco",
+          "at": [
+            3,
+            1
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "hold": "box",
+          "holdColor": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "\"I need something so nobody bugs me,\" Felix told Bix.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "felix",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix stacked yellow blocks into one sign: KEEP OUT.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1.3,
+          "color": "#ffd43b",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.8,
+            -2.3
+          ],
+          "face": -30,
+          "mood": "happy"
+        },
+        {
+          "id": "felix",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 160,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Built to last... until midnight,\" Bix said.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "felix",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 160,
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "On the door, it worked. Marco bounced right off.",
+      "set": "room",
+      "cam": "wide",
+      "time": "day",
+      "music": "happy",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            1.8,
+            0.5
+          ],
+          "y": 1.4,
+          "size": 1.2,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "marco",
+          "at": [
+            3.5,
+            1
+          ],
+          "face": -90,
+          "pose": "fall",
+          "hold": "box",
+          "holdColor": "#a0522d"
+        },
+        {
+          "id": "felix",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Then it slipped onto his shirt. Pip bounced. \"I'm telling!\"",
+      "set": "street",
+      "cam": "mid",
+      "time": "day",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -0.8,
+            0.3
+          ],
+          "face": 60,
+          "pose": "shock",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0.4
+          ],
+          "face": -60,
+          "pose": "fall",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At school, every desk slid away. Even his best friend's.",
+      "set": "school",
+      "cam": "wide",
+      "time": "day",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "sad",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "jo",
+          "at": [
+            4.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Come here, sweetie!\" Mom's hug bounced right off.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.2,
+            3
+          ],
+          "face": -60,
+          "pose": "hug",
+          "talk": true
+        },
+        {
+          "id": "felix",
+          "at": [
+            -1.2,
+            3
+          ],
+          "face": 60,
+          "pose": "sad",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "All night, Marco kept trying to reach him. Boing.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "sad",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "marco",
+          "at": [
+            1,
+            1
+          ],
+          "face": -90,
+          "pose": "fall",
+          "hold": "box",
+          "holdColor": "#a0522d",
+          "label": 1,
+          "labelTo": 20
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the sign crumbled. Marco tumbled in.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -3,
+            0.5
+          ],
+          "y": 1.2,
+          "size": 1,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "marco",
+          "at": [
+            2,
+            1
+          ],
+          "to": [
+            -2,
+            1
+          ],
+          "face": -90,
+          "pose": "run",
+          "hold": "box",
+          "holdColor": "#a0522d"
+        }
+      ]
+    },
+    {
+      "say": "Inside the box: his robot. Fixed.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "box",
+          "at": [
+            -1,
+            1.5
+          ],
+          "size": 1.2,
+          "color": "#a0522d"
+        },
+        {
+          "item": "robot",
+          "at": [
+            -1,
+            1.5
+          ],
+          "y": 1,
+          "size": 1.2,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "felix",
+          "at": [
+            -2.5,
+            1
+          ],
+          "face": 60,
+          "pose": "shock"
+        },
+        {
+          "id": "marco",
+          "at": [
+            0.6,
+            1
+          ],
+          "face": -60,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"I've been sneaking it out to repair it,\" Marco mumbled.",
+      "set": "room",
+      "cam": "face:marco",
+      "time": "night",
+      "actors": [
+        {
+          "id": "marco",
+          "at": [
+            0.6,
+            1
+          ],
+          "face": -40,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "felix",
+          "at": [
+            -1.5,
+            1
+          ],
+          "face": 60,
+          "pose": "hug",
+          "hold": "robot"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop has a new sign. It keeps out Pip.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1.3,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            0.5,
+            0.5
+          ],
+          "face": 180,
+          "pose": "fall"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A sign that keeps\nEVERYONE away"
+}
