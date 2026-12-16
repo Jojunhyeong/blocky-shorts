@@ -31,8 +31,8 @@
     "question": "Who would YOU stick a KEEP OUT sign on for one day?"
   },
   "usage": {
-    "input": 27249,
-    "output": 18000,
+    "input": 27748,
+    "output": 19840,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -42,7 +42,12 @@
       {
         "model": "claude-opus-5-5",
         "input": 13738,
-        "output": 12000
+        "output": 11973
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 499,
+        "output": 1867
       }
     ]
   },
@@ -76,5 +81,35 @@
     "length": "short",
     "hook": "A coin that swaps sizes\nwith whoever catches it",
     "question": "If you swapped sizes with someone for a day, who would it be?"
+  },
+  "a": {
+    "title": "Her Homework Vanished Every Night. The Phone Saw Who",
+    "description": "Hazel's homework disappears every night, and nobody believes her. Bix builds a phone that photographs the past, but the thief is the last person anyone expected.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "mystery story",
+      "kids stories",
+      "magic phone",
+      "homework",
+      "sleepwalking",
+      "funny shorts",
+      "animated story",
+      "plot twist"
+    ],
+    "idea": {
+      "engine": "mystery",
+      "type": "mystery",
+      "customer": "Hazel, a kid whose math homework vanishes from her desk every single night. Dad thinks she's making excuses, and her teen brother Miles keeps smirking, 'Hazel did it.'",
+      "item": "a sky-blue block phone that photographs whatever happened in that exact spot one hour ago",
+      "clue": "Shot 4: a yawning Hazel says she keeps dreaming her math homework is on fire",
+      "twists": [
+        "The homework thief is Hazel herself, sleepwalking in her pink pajamas. Smirking Miles was right all along.",
+        "Every missing homework sheet is in the freezer, frozen solid. Dream-Hazel was putting out the 'fire.'"
+      ]
+    },
+    "length": "short",
+    "hook": "A phone that snaps\nwhat happened 1 hour ago",
+    "question": "What spot would YOU photograph one hour ago?"
   }
 }

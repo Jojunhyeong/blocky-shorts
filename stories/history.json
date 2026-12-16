@@ -435,5 +435,16 @@
     "customer": "Lena, a kid whose teen brother Jace calls her 'too little' for everything, especially the big sled hill and its midnight sled run",
     "item": "a golden block coin: whoever catches it after you flip it swaps sizes with you until midnight",
     "file": "stories/2026-12-17/c.json"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "a",
+    "length": "short",
+    "title": "Her Homework Vanished Every Night. The Phone Saw Who",
+    "engine": "mystery",
+    "type": "mystery",
+    "customer": "Hazel, a kid whose math homework vanishes from her desk every single night. Dad thinks she's making excuses, and her teen brother Miles keeps smirking, 'Hazel did it.'",
+    "item": "a sky-blue block phone that photographs whatever happened in that exact spot one hour ago",
+    "file": "stories/2026-12-17/a.json"
   }
 ]

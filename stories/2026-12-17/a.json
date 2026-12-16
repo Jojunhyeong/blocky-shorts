@@ -1,0 +1,553 @@
+{
+  "title": "Her Homework Vanished Every Night. The Phone Saw Who",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "hazel": {
+      "name": "Hazel",
+      "skin": "#8d5524",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#1b1b1b",
+      "hairStyle": "curly",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "miles": {
+      "name": "Miles",
+      "skin": "#8d5524",
+      "shirt": "#1971c2",
+      "pants": "#343a40",
+      "hair": "#1b1b1b",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#7a4a21",
+      "shirt": "#2f9e44",
+      "pants": "#495057",
+      "hair": "#1b1b1b",
+      "hairStyle": "short",
+      "voice": "Orus",
+      "age": "adult"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "Her homework vanished every night. A phone saw who.",
+      "set": "kitchen",
+      "cam": "close:hazel",
+      "time": "night",
+      "music": "tense",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -3,
+            2.5
+          ],
+          "to": [
+            1,
+            2.5
+          ],
+          "face": 90,
+          "pose": "walk",
+          "mood": "sleep",
+          "hold": "note",
+          "holdColor": "#ffffff"
+        }
+      ],
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            3,
+            3
+          ],
+          "y": 1.5,
+          "color": "#74c0fc",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "The thief was closer than anyone guessed.",
+      "set": "room",
+      "cam": "face:hazel",
+      "time": "night",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Dad frowned. \"Homework doesn't just walk away, Hazel.\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            1.5,
+            3
+          ],
+          "face": -60,
+          "pose": "angry",
+          "talk": true
+        },
+        {
+          "id": "hazel",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Hazel yawned. \"Weird. I dreamed my math was on fire.\"",
+      "set": "kitchen",
+      "cam": "close:hazel",
+      "time": "day",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 20,
+          "mood": "sleep",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Miles smirked. \"Hazel did it.\"",
+      "set": "kitchen",
+      "cam": "close:miles",
+      "time": "day",
+      "actors": [
+        {
+          "id": "miles",
+          "at": [
+            2,
+            2.5
+          ],
+          "face": -30,
+          "pose": "laugh",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, Hazel begged. \"I need proof!\"",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0
+        },
+        {
+          "id": "hazel",
+          "at": [
+            0,
+            0.4
+          ],
+          "face": 180,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a phone that photographs one hour ago. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "wave",
+          "talk": true
+        },
+        {
+          "id": "hazel",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 160,
+          "mood": "happy"
+        }
+      ],
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "appear": true,
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "Pip gasped. \"A spy phone? I'm telling!\"",
+      "set": "shop",
+      "cam": "close:pip",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "face": -30,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "hazel",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 60,
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "Photo at nine: Miles, swiping her cookie.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 60,
+          "pose": "point",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "miles",
+          "at": [
+            3,
+            1
+          ],
+          "face": -60,
+          "pose": "eat",
+          "hold": "cookie",
+          "label": "9PM"
+        }
+      ]
+    },
+    {
+      "say": "At ten: Dad, dancing in socks.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            2,
+            3
+          ],
+          "face": -30,
+          "pose": "cheer",
+          "label": "10PM"
+        },
+        {
+          "id": "hazel",
+          "at": [
+            -2,
+            3
+          ],
+          "face": 60,
+          "pose": "laugh",
+          "hold": "phone",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "At eleven: a blur in pink, carrying her math.",
+      "set": "room",
+      "cam": "close:hazel",
+      "time": "night",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            1,
+            1
+          ],
+          "face": 20,
+          "pose": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc",
+          "label": "11PM"
+        }
+      ]
+    },
+    {
+      "say": "At 11:59, she zoomed in. The blur was... her. Sleepwalking.",
+      "set": "room",
+      "cam": "face:hazel",
+      "time": "night",
+      "punch": true,
+      "sfx": "ding",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            1,
+            1
+          ],
+          "face": 0,
+          "pose": "shock",
+          "hold": "phone",
+          "holdColor": "#74c0fc",
+          "label": "?"
+        }
+      ]
+    },
+    {
+      "say": "Midnight struck. The phone burst into sparkles.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 30,
+          "pose": "shock"
+        }
+      ],
+      "props": [
+        {
+          "item": "phone",
+          "at": [
+            1,
+            1
+          ],
+          "y": 1.4,
+          "color": "#74c0fc",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "say": "In the freezer: five homework sheets, frozen solid.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "music": "happy",
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "dad",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -40,
+          "pose": "shock"
+        },
+        {
+          "id": "hazel",
+          "at": [
+            -3,
+            2.5
+          ],
+          "face": 40,
+          "pose": "shock"
+        },
+        {
+          "id": "miles",
+          "at": [
+            0,
+            3.5
+          ],
+          "face": 0,
+          "pose": "point"
+        }
+      ],
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -1,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#d0ebff"
+        },
+        {
+          "item": "note",
+          "at": [
+            -0.5,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#d0ebff"
+        },
+        {
+          "item": "note",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#d0ebff"
+        },
+        {
+          "item": "note",
+          "at": [
+            0.5,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#d0ebff"
+        },
+        {
+          "item": "note",
+          "at": [
+            1,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#d0ebff"
+        }
+      ]
+    },
+    {
+      "say": "\"Well,\" Hazel said, \"the fire's out.\"",
+      "set": "kitchen",
+      "cam": "close:hazel",
+      "time": "night",
+      "actors": [
+        {
+          "id": "hazel",
+          "at": [
+            -2,
+            2.5
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "hold": "note",
+          "holdColor": "#d0ebff",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "That photo hangs at Bix's Block Shop now. The thief's snoring.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.8,
+            0.4
+          ],
+          "face": -40,
+          "pose": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -0.6,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffffff",
+          "spin": true
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A phone that snaps\nwhat happened 1 hour ago"
+}

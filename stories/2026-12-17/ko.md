@@ -40,3 +40,25 @@
 | 13 | He didn't push her off. "Faster!" Jace laughed. | 그는 그녀를 밀어내지 않았다. "더 빨리!" 제이스가 웃었다. |
 | 14 | His hidden note: a sled sign-up for Jace and Lena. Last week. | 그가 숨겨 둔 쪽지: 지난주에 제이스와 레나의 썰매 대회 참가 신청서. |
 | 15 | At Bix's Block Shop, a second coin waits. Heads, you're big. | 빅스의 블록 가게에서 두 번째 동전이 기다리고 있다. 앞면이 나오면, 네가 커진다. |
+
+## 쇼츠 a (1분 이내)
+### 매일 밤 사라진 숙제, 휴대폰이 범인을 찍었다
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | Her homework vanished every night. A phone saw who. | 매일 밤 그녀의 숙제가 사라졌다. 휴대폰이 범인을 목격했다. |
+| 2 | The thief was closer than anyone guessed. | 범인은 모두가 짐작한 것보다 훨씬 가까이 있었다. |
+| 3 | That morning, Dad frowned. "Homework doesn't just walk away, Hazel." | 그날 아침, 아빠가 얼굴을 찌푸렸다. "숙제가 저절로 걸어 나가는 건 아니잖아, 헤이즐." |
+| 4 | Hazel yawned. "Weird. I dreamed my math was on fire." | 헤이즐이 하품을 했다. "이상하네. 꿈에서 내 수학 숙제가 불타고 있었어." |
+| 5 | Miles smirked. "Hazel did it." | 마일스가 히죽 웃었다. "헤이즐이 한 짓이야." |
+| 6 | At Bix's Block Shop, Hazel begged. "I need proof!" | 빅스의 블록 가게에서 헤이즐이 간청했다. "증거가 필요해!" |
+| 7 | Bix built a phone that photographs one hour ago. "Built to last... until midnight." | 빅스가 한 시간 전의 모습을 찍는 휴대폰을 만들었다. "오래 버티도록 만들었어... 자정까지는." |
+| 8 | Pip gasped. "A spy phone? I'm telling!" | 핍이 숨을 헉 들이마셨다. "스파이 폰이라고? 이를 거야!" |
+| 9 | Photo at nine: Miles, swiping her cookie. | 9시 사진: 마일스가 그녀의 쿠키를 훔쳐 먹는 모습. |
+| 10 | At ten: Dad, dancing in socks. | 10시: 양말만 신고 춤추는 아빠. |
+| 11 | At eleven: a blur in pink, carrying her math. | 11시: 분홍색 흐릿한 형체가 그녀의 수학 숙제를 들고 있다. |
+| 12 | At 11:59, she zoomed in. The blur was... her. Sleepwalking. | 11시 59분, 그녀가 사진을 확대했다. 그 흐릿한 형체는... 바로 그녀 자신이었다. 몽유병 상태였다. |
+| 13 | Midnight struck. The phone burst into sparkles. | 자정이 되자 휴대폰이 반짝이는 불꽃을 튀기며 터져 버렸다. |
+| 14 | In the freezer: five homework sheets, frozen solid. | 냉동실 안에는 꽁꽁 얼어붙은 숙제 종이 다섯 장이 있었다. |
+| 15 | "Well," Hazel said, "the fire's out." | "음," 헤이즐이 말했다. "불은 꺼졌네." |
+| 16 | That photo hangs at Bix's Block Shop now. The thief's snoring. | 그 사진은 지금 빅스의 블록 가게에 걸려 있다. 범인은 코를 골며 자고 있다. |
