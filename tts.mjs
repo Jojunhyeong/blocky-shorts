@@ -45,9 +45,11 @@ async function serviceAccountToken() {
 
 async function google(text, voice, rate, out) {
   const key = process.env.GOOGLE_TTS_API_KEY
-  const url = 'https://texttospeech.googleapis.com/v1/text:synthesize' + (key ? `?key=${encodeURIComponent(key)}` : '')
+  // 키는 주소(?key=)가 아니라 머리글로 보낸다: 오류·프록시 기록에 주소가 남아도 키는 안 남게
+  const url = 'https://texttospeech.googleapis.com/v1/text:synthesize'
   const headers = { 'content-type': 'application/json; charset=utf-8' }
-  if (!key) headers.authorization = `Bearer ${await serviceAccountToken()}`
+  if (key) headers['x-goog-api-key'] = key
+  else headers.authorization = `Bearer ${await serviceAccountToken()}`
   const audioConfig = { audioEncoding: 'LINEAR16', sampleRateHertz: 24000 }
   if (rate && rate !== 1) audioConfig.speakingRate = rate
   for (let attempt = 1; ; attempt++) {
