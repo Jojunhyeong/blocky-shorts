@@ -31,24 +31,9 @@
     "question": "What did Grandma do with Dex's backpack?"
   },
   "usage": {
-    "input": 83566,
-    "output": 54737,
+    "input": 55534,
+    "output": 36000,
     "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 13648,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 13877,
-        "output": 11449
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 507,
-        "output": 1288
-      },
       {
         "model": "claude-opus-5-5",
         "input": 13768,
