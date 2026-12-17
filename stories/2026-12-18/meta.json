@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-18",
+  "a": {
+    "title": "Don't Say 'Finders Keepers' Near This Scarf",
+    "description": "Wren's teen cousin Dex yells 'Finders keepers!' every time he grabs her stuff. So Bix builds a scarf that drags every thief right back, and Dex's backpack is hiding way more than cookies.",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "finders keepers",
+      "magic scarf",
+      "funny story",
+      "comeuppance",
+      "cousin",
+      "grandma",
+      "animated short",
+      "kids story"
+    ],
+    "idea": {
+      "engine": "comeuppance",
+      "type": "comedy",
+      "customer": "Wren, a kid whose teen cousin Dex grabs her stuff at every family visit at Grandma's house and yells 'Finders keepers!'",
+      "item": "a cherry-red block scarf: anyone who takes something from its owner gets dragged right back to her",
+      "clue": "Dex never takes off his backpack and hugs it tight when Grandma wonders where her things keep going (shot 4)",
+      "twists": [
+        "At midnight the scarf vanishes and Dex cheers, but its last tug bursts his backpack open: inside is everything he ever 'found', even Grandma's missing key",
+        "Grandma picks up the backpack, smiles and says 'Finders keepers', and she keeps it"
+      ]
+    },
+    "length": "short",
+    "hook": "A scarf that drags\nthieves right back",
+    "question": "What did Grandma do with Dex's backpack?"
+  },
+  "usage": {
+    "input": 83566,
+    "output": 54737,
+    "calls": [
+      {
+        "model": "claude-opus-5-5",
+        "input": 13648,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13877,
+        "output": 11449
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 507,
+        "output": 1288
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13768,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13999,
+        "output": 12000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13768,
+        "output": 6000
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input": 13999,
+        "output": 12000
+      }
+    ]
+  }
+}

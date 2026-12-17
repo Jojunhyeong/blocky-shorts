@@ -1,0 +1,558 @@
+{
+  "title": "Don't Say 'Finders Keepers' Near This Scarf",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "wren": {
+      "name": "Wren",
+      "skin": "#8d5524",
+      "shirt": "#ff922b",
+      "pants": "#5f3dc4",
+      "hair": "#1a1a1a",
+      "hairStyle": "bob",
+      "voice": "Leda",
+      "age": "kid"
+    },
+    "dex": {
+      "name": "Dex",
+      "skin": "#f1c27d",
+      "shirt": "#339af0",
+      "pants": "#495057",
+      "hair": "#e8590c",
+      "hairStyle": "spiky",
+      "hoodie": true,
+      "voice": "Umbriel",
+      "age": "teen"
+    },
+    "grandma": {
+      "name": "Grandma",
+      "skin": "#c68642",
+      "shirt": "#be4bdb",
+      "pants": "#343a40",
+      "hairStyle": "bun",
+      "voice": "Gacrux",
+      "age": "elder"
+    }
+  },
+  "shots": [
+    {
+      "say": "This scarf drags thieves back. Every single time.",
+      "set": "kitchen",
+      "cam": "face:dex",
+      "music": "happy",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            3,
+            3
+          ],
+          "to": [
+            -0.5,
+            3
+          ],
+          "face": -90,
+          "pose": "run",
+          "mood": "shock",
+          "hold": "cookie",
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        },
+        {
+          "id": "wren",
+          "at": [
+            -3,
+            3
+          ],
+          "face": 90,
+          "mood": "happy",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Tonight, it would expose his biggest secret.",
+      "set": "kitchen",
+      "cam": "close:wren",
+      "actors": [
+        {
+          "id": "wren",
+          "at": [
+            -1,
+            2.8
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Dex snatched Wren's cookie. \"Finders keepers!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "wren",
+          "at": [
+            -1.5,
+            2.5
+          ],
+          "face": 60,
+          "pose": "sad"
+        },
+        {
+          "id": "dex",
+          "at": [
+            1.2,
+            2.5
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "cookie",
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        }
+      ]
+    },
+    {
+      "say": "Grandma sighed. \"Where do my things keep going?\" Dex hugged his backpack.",
+      "set": "kitchen",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "sad",
+          "talk": true
+        },
+        {
+          "id": "dex",
+          "at": [
+            -2.5,
+            3
+          ],
+          "face": 30,
+          "pose": "hug",
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        },
+        {
+          "id": "wren",
+          "at": [
+            0,
+            3
+          ],
+          "face": -40,
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "Wren ran to Bix's Block Shop. \"Make something he can't keep.\"",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "wren",
+          "at": [
+            0,
+            0.3
+          ],
+          "face": 180,
+          "pose": "point",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a cherry-red scarf. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "scarf",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#e03131",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Steal from you, and it drags them back.\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.5,
+            -2.3
+          ],
+          "face": -20,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "wren",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 150,
+          "pose": "cheer",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "Dex grabbed her cookie. The scarf yanked him back, still chewing.",
+      "set": "kitchen",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            3,
+            3
+          ],
+          "to": [
+            -1.2,
+            3
+          ],
+          "face": -90,
+          "pose": "run",
+          "mood": "shock",
+          "hold": "cookie",
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        },
+        {
+          "id": "wren",
+          "at": [
+            -3,
+            3
+          ],
+          "face": 90,
+          "pose": "laugh",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "He swiped her robot. The scarf towed him back, sneakers squeaking.",
+      "set": "room",
+      "cam": "wide",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            6,
+            2
+          ],
+          "to": [
+            0.5,
+            1.5
+          ],
+          "face": -90,
+          "pose": "run",
+          "mood": "shock",
+          "hold": "robot",
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        },
+        {
+          "id": "wren",
+          "at": [
+            -2,
+            1
+          ],
+          "face": 90,
+          "pose": "point",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "So Dex stole the scarf. It marched him to Grandma.",
+      "set": "kitchen",
+      "cam": "mid",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            -2.5,
+            3
+          ],
+          "to": [
+            1,
+            2.8
+          ],
+          "face": 90,
+          "pose": "walk",
+          "mood": "angry",
+          "wear": "scarf",
+          "wearColor": "#e03131"
+        },
+        {
+          "id": "grandma",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -90,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. The scarf burst into sparkles. \"Ha! Finders keepers!\"",
+      "set": "room",
+      "cam": "close:dex",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "scarf",
+          "at": [
+            1.2,
+            1.5
+          ],
+          "y": 1,
+          "color": "#e03131",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            0,
+            1.5
+          ],
+          "face": 20,
+          "pose": "cheer",
+          "talk": true,
+          "wear": "backpack",
+          "wearColor": "#2b8a3e"
+        }
+      ]
+    },
+    {
+      "say": "Then, one last tug. His backpack burst open.",
+      "set": "room",
+      "cam": "high",
+      "time": "night",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            0.5,
+            2
+          ],
+          "color": "#2b8a3e"
+        },
+        {
+          "item": "pile",
+          "at": [
+            1.8,
+            2.2
+          ]
+        },
+        {
+          "item": "robot",
+          "at": [
+            -0.8,
+            2.5
+          ]
+        },
+        {
+          "item": "cookie",
+          "at": [
+            2.8,
+            1.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "dex",
+          "at": [
+            -1.5,
+            1
+          ],
+          "face": 30,
+          "pose": "shock"
+        },
+        {
+          "id": "wren",
+          "at": [
+            3.5,
+            0.5
+          ],
+          "face": -40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Inside: everything he ever 'found.' Even Grandma's key.",
+      "set": "room",
+      "cam": "close:grandma",
+      "time": "night",
+      "music": "happy",
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            3,
+            1.8
+          ],
+          "y": 1.4,
+          "color": "#fcc419",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            2,
+            1.5
+          ],
+          "face": 20,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Grandma picked up the backpack. \"Finders keepers,\" she smiled.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "actors": [
+        {
+          "id": "grandma",
+          "at": [
+            1.5,
+            1.5
+          ],
+          "face": -60,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "backpack",
+          "holdColor": "#2b8a3e"
+        },
+        {
+          "id": "dex",
+          "at": [
+            -1,
+            1.5
+          ],
+          "face": 60,
+          "pose": "cry"
+        },
+        {
+          "id": "wren",
+          "at": [
+            3.8,
+            1
+          ],
+          "face": -60,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Dex now walks past Bix's Block Shop backward. Just in case.",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "dex",
+          "at": [
+            -2.5,
+            0.6
+          ],
+          "to": [
+            2.5,
+            0.6
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "shock"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A scarf that drags\nthieves right back"
+}
