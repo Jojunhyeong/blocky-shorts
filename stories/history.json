@@ -457,5 +457,16 @@
     "customer": "Wren, a kid whose teen cousin Dex grabs her stuff at every family visit at Grandma's house and yells 'Finders keepers!'",
     "item": "a cherry-red block scarf: anyone who takes something from its owner gets dragged right back to her",
     "file": "stories/2026-12-18/a.json"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "b",
+    "length": "short",
+    "title": "Why Does Mr. Crabb Keep Taking Broken Toys?",
+    "engine": "secret reason",
+    "type": "heartwarming",
+    "customer": "Kofi, a kid whose toy robot broke on the sidewalk, and grumpy Mr. Crabb snatched it and said 'Mine now.' Crabb has been grabbing every broken toy on the street all week.",
+    "item": "Nell, a lime-green block ninja girl who can sneak anywhere without making a single sound",
+    "file": "stories/2026-12-18/b.json"
   }
 ]

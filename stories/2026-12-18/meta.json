@@ -31,8 +31,8 @@
     "question": "What did Grandma do with Dex's backpack?"
   },
   "usage": {
-    "input": 55534,
-    "output": 36000,
+    "input": 56357,
+    "output": 37265,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -42,18 +42,54 @@
       {
         "model": "claude-opus-5-5",
         "input": 13999,
-        "output": 12000
+        "output": 11189
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 523,
+        "output": 2076
       },
       {
         "model": "claude-opus-5-5",
-        "input": 13768,
+        "input": 13919,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 13999,
+        "input": 14148,
         "output": 12000
       }
     ]
+  },
+  "b": {
+    "title": "Why Does Mr. Crabb Keep Taking Broken Toys?",
+    "description": "Grumpy Mr. Crabb snatched Kofi's broken robot and said 'Mine now.' So Bix built a block ninja who can sneak anywhere without a sound, and what she found in Crabb's house changed everything.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "kids story",
+      "animated short",
+      "ninja",
+      "grumpy neighbor",
+      "secret",
+      "christmas story",
+      "heartwarming",
+      "toy robot",
+      "little sister"
+    ],
+    "idea": {
+      "engine": "secret reason",
+      "type": "heartwarming",
+      "customer": "Kofi, a kid whose toy robot broke on the sidewalk, and grumpy Mr. Crabb snatched it and said 'Mine now.' Crabb has been grabbing every broken toy on the street all week.",
+      "item": "Nell, a lime-green block ninja girl who can sneak anywhere without making a single sound",
+      "clue": "Shot 4: Pip zooms toward Crabb's house carrying a box and teases, 'I know something you don't!'",
+      "twists": [
+        "Crabb isn't stealing. He has been secretly fixing every broken toy on the street so no kid has a broken Christmas, and Kofi's robot now walks.",
+        "Pip pops out of the box. She was Crabb's secret helper, bringing him the toys, and for once in her life she didn't tell."
+      ]
+    },
+    "length": "short",
+    "hook": "A block ninja who can\nsneak in ANYWHERE",
+    "question": "Did you guess Pip was in on the secret?"
   }
 }

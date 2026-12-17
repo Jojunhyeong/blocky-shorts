@@ -1,0 +1,610 @@
+{
+  "title": "Why Does Mr. Crabb Keep Taking Broken Toys?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "kofi": {
+      "name": "Kofi",
+      "skin": "#8d5524",
+      "shirt": "#fd7e14",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "nell": {
+      "name": "Nell",
+      "skin": "#8ce99a",
+      "shirt": "#5c7cfa",
+      "pants": "#2f9e44",
+      "hair": "#2b8a3e",
+      "hairStyle": "bun",
+      "hoodie": true,
+      "age": "kid",
+      "voice": "Zephyr"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    }
+  },
+  "shots": [
+    {
+      "say": "A ninja who sneaks anywhere. Without one sound.",
+      "set": "room",
+      "cam": "close:nell",
+      "time": "night",
+      "music": "tense",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "nell",
+          "at": [
+            3,
+            1.5
+          ],
+          "to": [
+            0.5,
+            1
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "normal"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "And Mr. Crabb was hiding a pile of secrets.",
+      "set": "room",
+      "cam": "close:crabb",
+      "time": "night",
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.4,
+            0.6
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Crabb snatched Kofi's broken robot. \"Hmph. Mine now.\"",
+      "set": "street",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            -1.2,
+            -0.5
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "angry",
+          "talk": true,
+          "hold": "robot",
+          "holdColor": "#4dabf7"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            1.2,
+            -0.3
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Pip zoomed by with a box. \"I know something you don't!\"",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            4,
+            0
+          ],
+          "to": [
+            -4,
+            -0.5
+          ],
+          "face": -90,
+          "pose": "run",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#c0894f"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            1.5,
+            -0.8
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "\"He steals every broken toy,\" Kofi said. \"I need proof.\"",
+      "set": "shop",
+      "cam": "close:kofi",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "idle"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            0.3,
+            0.4
+          ],
+          "face": -20,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix built a ninja. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "nell",
+          "at": [
+            1.6,
+            0.4
+          ],
+          "face": -30,
+          "appear": true,
+          "pose": "cheer"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            -1.6,
+            0.4
+          ],
+          "face": 40,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Nell tailed Crabb. He grabbed a flat ball. Then a cracked star.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "music": "happy",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -2.5,
+            -0.8
+          ],
+          "color": "#ffd43b",
+          "size": 1.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            -1
+          ],
+          "face": -90,
+          "pose": "walk",
+          "hold": "ball",
+          "holdColor": "#e03131"
+        },
+        {
+          "id": "nell",
+          "at": [
+            3,
+            -1
+          ],
+          "to": [
+            1.5,
+            -1
+          ],
+          "face": -90,
+          "pose": "walk"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            5,
+            -1.5
+          ],
+          "face": -90,
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "say": "Crabb spun around. Nell froze. \"Hmph. Ugly lamp post.\"",
+      "set": "street",
+      "cam": "close:nell",
+      "time": "evening",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "nell",
+          "at": [
+            0.8,
+            -1
+          ],
+          "face": 0,
+          "pose": "idle",
+          "mood": "shock"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -1,
+            -1
+          ],
+          "face": 60,
+          "pose": "idle",
+          "mood": "angry",
+          "talk": true,
+          "hold": "ball",
+          "holdColor": "#e03131"
+        }
+      ]
+    },
+    {
+      "say": "That night, banging came from Crabb's house. Nell snuck Kofi in.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "tense",
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.4,
+            0.6
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "nell",
+          "at": [
+            6,
+            2
+          ],
+          "to": [
+            3,
+            1.5
+          ],
+          "face": -90,
+          "pose": "walk"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            7,
+            2.5
+          ],
+          "to": [
+            4.2,
+            2
+          ],
+          "face": -90,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "say": "\"Gotcha!\" Kofi yelled. Crabb jumped and lost a slipper.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "boing",
+      "props": [
+        {
+          "item": "pile",
+          "at": [
+            -2.6,
+            0.2
+          ],
+          "size": 1.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "kofi",
+          "at": [
+            2.5,
+            1.5
+          ],
+          "face": -70,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "nell",
+          "at": [
+            4,
+            1
+          ],
+          "face": -70,
+          "pose": "idle"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -0.8,
+            1
+          ],
+          "face": 70,
+          "pose": "shock",
+          "hold": "robot",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "Every toy was fixed. \"Hmph. No kid gets a broken Christmas.\"",
+      "set": "room",
+      "cam": "close:crabb",
+      "time": "night",
+      "music": "magic",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "robot",
+          "at": [
+            -1.8,
+            1.4
+          ],
+          "color": "#4dabf7",
+          "spin": true
+        },
+        {
+          "item": "ball",
+          "at": [
+            -2.8,
+            0.8
+          ],
+          "color": "#e03131"
+        },
+        {
+          "item": "star",
+          "at": [
+            -3.4,
+            1.4
+          ],
+          "color": "#ffd43b",
+          "size": 1.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            -0.8,
+            1
+          ],
+          "face": 30,
+          "pose": "idle",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "At midnight, Nell sparkled away. Kofi's robot beeped and walked.",
+      "set": "room",
+      "cam": "mid",
+      "time": "night",
+      "sfx": "vanish",
+      "actors": [
+        {
+          "id": "nell",
+          "at": [
+            3.5,
+            1
+          ],
+          "face": -30,
+          "pose": "vanish"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            1.5,
+            1.5
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "hold": "robot",
+          "holdColor": "#4dabf7"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -1,
+            1
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Then Pip popped out. \"I brought him the toys. And I didn't tell!\"",
+      "set": "room",
+      "cam": "close:pip",
+      "time": "night",
+      "sfx": "pop",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            0.3,
+            2.2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "talk": true,
+          "hold": "box",
+          "holdColor": "#c0894f"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            2,
+            1.5
+          ],
+          "face": -60,
+          "pose": "shock",
+          "hold": "robot",
+          "holdColor": "#4dabf7"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -1.5,
+            1
+          ],
+          "face": 50,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop's quietest ninja? Turns out it's Pip.",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "face": 20,
+          "pose": "wave",
+          "mood": "happy",
+          "hold": "box",
+          "holdColor": "#c0894f"
+        },
+        {
+          "id": "kofi",
+          "at": [
+            1.4,
+            0.4
+          ],
+          "face": -20,
+          "pose": "idle",
+          "mood": "happy",
+          "hold": "robot",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A block ninja who can\nsneak in ANYWHERE"
+}
