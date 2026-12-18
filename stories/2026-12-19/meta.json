@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "usage": {
-    "input": 85113,
-    "output": 54000,
+    "input": 85651,
+    "output": 54215,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -32,8 +32,43 @@
       {
         "model": "claude-opus-5-5",
         "input": 14299,
-        "output": 12000
+        "output": 10085
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 538,
+        "output": 2130
       }
     ]
+  },
+  "c": {
+    "title": "Who Keeps Walking Cole's Snowman Away Every Night?",
+    "description": "Every morning, Cole's snowman shows up on grumpy Mr. Crabb's porch, and Cole gets the blame. Bix builds magic mittens that trap the hands of whoever touches it, and the culprit is the last person anyone expected.",
+    "tags": [
+      "bix's block shop",
+      "block animation",
+      "snowman",
+      "mystery story",
+      "magic mittens",
+      "funny shorts",
+      "christmas story",
+      "kids stories",
+      "sleepwalking",
+      "animated story"
+    ],
+    "idea": {
+      "engine": "mystery",
+      "type": "mystery",
+      "customer": "Cole, a kid whose snowman ends up on grumpy Mr. Crabb's porch every morning, and Crabb blames Cole for the prank",
+      "item": "sky-blue block mittens: put them on a snowman, and whoever touches it next gets a pair stuck on their hands until midnight",
+      "clue": "Shot 5: Pip is dozing in the shop in broad daylight, mumbling 'snowman' in her sleep",
+      "twists": [
+        "The mittens catch Mr. Crabb, but he isn't the culprit. He's been carrying the snowman BACK every night.",
+        "The real culprit is Pip, fast asleep in tiny blue mittens. She sleepwalks the snowman over to say goodnight to Mr. Crabb."
+      ]
+    },
+    "length": "short",
+    "hook": "Touch this snowman and\nmittens trap your hands",
+    "question": "Who did YOU think was moving the snowman?"
   }
 }

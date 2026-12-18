@@ -1,0 +1,616 @@
+{
+  "title": "Who Keeps Walking Cole's Snowman Away Every Night?",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "cole": {
+      "name": "Cole",
+      "skin": "#8d5524",
+      "shirt": "#fd7e14",
+      "pants": "#343a40",
+      "hair": "#1a1110",
+      "hairStyle": "curly",
+      "age": "kid",
+      "voice": "Fenrir"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    },
+    "dot": {
+      "name": "Officer Dot",
+      "skin": "#8d5524",
+      "shirt": "#1c7ed6",
+      "pants": "#1b3a6b",
+      "hair": "#1a1a1a",
+      "hairStyle": "bob",
+      "age": "adult",
+      "voice": "Kore"
+    }
+  },
+  "shots": [
+    {
+      "say": "Touch this snowman, and these mittens grab your hands.",
+      "set": "street",
+      "cam": "close:crabb",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "punch": true,
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.2,
+            -1.2
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            -0.3,
+            -0.6
+          ],
+          "face": 20,
+          "pose": "shock",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "And Mr. Crabb wasn't the only one caught.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0.5,
+            -1.4
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "cole",
+          "at": [
+            -1.5,
+            0
+          ],
+          "face": 50,
+          "pose": "shock"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1.8,
+            -0.4
+          ],
+          "face": -50,
+          "mood": "angry",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "That morning, at Bix's Block Shop...",
+      "set": "shop",
+      "cam": "wide",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy"
+        },
+        {
+          "id": "cole",
+          "at": [
+            -2.5,
+            0.4
+          ],
+          "to": [
+            -0.8,
+            0.3
+          ],
+          "pose": "walk",
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "\"My snowman keeps walking to Mr. Crabb's porch. He blames me!\"",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "mood": "normal"
+        },
+        {
+          "id": "cole",
+          "at": [
+            -0.8,
+            0.3
+          ],
+          "face": -20,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Pip dozed nearby. \"Zzz... snowman,\" she mumbled.",
+      "set": "shop",
+      "cam": "close:pip",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            2.2,
+            0.4
+          ],
+          "face": -30,
+          "pose": "sleep",
+          "talk": true
+        },
+        {
+          "id": "cole",
+          "at": [
+            -0.8,
+            0.3
+          ],
+          "face": 60
+        }
+      ]
+    },
+    {
+      "say": "Bix stacked sky-blue blocks. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "mittens",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#74c0fc",
+          "spin": true,
+          "appear": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "cole",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "face": 30,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Touch the snowman, get stuck in a pair,\" Bix said.",
+      "set": "shop",
+      "cam": "close:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true,
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "At sunset, Cole tucked them on the snowman.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "weather": "snow",
+      "music": "happy",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0.8,
+            -1.4
+          ]
+        },
+        {
+          "item": "mittens",
+          "at": [
+            0.8,
+            -0.6
+          ],
+          "color": "#74c0fc"
+        }
+      ],
+      "actors": [
+        {
+          "id": "cole",
+          "at": [
+            -2.5,
+            0
+          ],
+          "to": [
+            -0.4,
+            -0.6
+          ],
+          "pose": "walk",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Officer Dot patted it. Pop! \"Ooh, cozy!\"",
+      "set": "street",
+      "cam": "close:dot",
+      "time": "evening",
+      "weather": "snow",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0.8,
+            -1.4
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "dot",
+          "at": [
+            -0.3,
+            -0.6
+          ],
+          "face": 20,
+          "pose": "laugh",
+          "talk": true,
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "Then Cole slipped, grabbed it, and got a pair too.",
+      "set": "street",
+      "cam": "mid",
+      "time": "evening",
+      "weather": "snow",
+      "sfx": "thud",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            0.8,
+            -1.4
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "cole",
+          "at": [
+            -0.2,
+            -0.4
+          ],
+          "face": 30,
+          "pose": "fall",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "dot",
+          "at": [
+            -2.4,
+            -0.2
+          ],
+          "face": 40,
+          "pose": "laugh",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "By night, the snowman was gone. Cole ran to Crabb's porch.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "tense",
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "cole",
+          "at": [
+            -5,
+            0
+          ],
+          "to": [
+            2,
+            -0.5
+          ],
+          "pose": "run",
+          "mood": "shock",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "\"Hmph. I carry it BACK every night!\" Crabb grumbled.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            3.5,
+            -1.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            2.2,
+            -0.6
+          ],
+          "face": -50,
+          "pose": "angry",
+          "talk": true,
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "cole",
+          "at": [
+            -0.6,
+            0
+          ],
+          "face": 50,
+          "pose": "shock",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "Behind them stood Pip. Fast asleep. In tiny mittens.",
+      "set": "street",
+      "cam": "close:pip",
+      "time": "night",
+      "weather": "snow",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            1.2,
+            -1.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            0,
+            -0.6
+          ],
+          "face": 10,
+          "pose": "sleep",
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        }
+      ]
+    },
+    {
+      "say": "\"Night-night, Mr. Crabb,\" Pip mumbled. Crabb's frown melted.",
+      "set": "street",
+      "cam": "mid",
+      "time": "night",
+      "weather": "snow",
+      "music": "sad",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            2.8,
+            -1.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -0.6,
+            -0.3
+          ],
+          "face": 50,
+          "pose": "sleep",
+          "talk": true,
+          "hold": "mittens",
+          "holdColor": "#74c0fc"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1.4,
+            -0.5
+          ],
+          "face": -50,
+          "mood": "happy"
+        },
+        {
+          "id": "cole",
+          "at": [
+            -2.6,
+            0.2
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Midnight. Every mitten melted into sparkles.",
+      "set": "street",
+      "cam": "wide",
+      "time": "night",
+      "weather": "snow",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "snowman",
+          "at": [
+            2.8,
+            -1.6
+          ]
+        },
+        {
+          "item": "mittens",
+          "at": [
+            0.4,
+            -0.2
+          ],
+          "color": "#74c0fc",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "crabb",
+          "at": [
+            1.4,
+            -0.5
+          ],
+          "face": -30,
+          "pose": "hug",
+          "mood": "happy"
+        },
+        {
+          "id": "pip",
+          "at": [
+            0.4,
+            -0.3
+          ],
+          "face": 20,
+          "pose": "sleep"
+        },
+        {
+          "id": "cole",
+          "at": [
+            -2,
+            0.2
+          ],
+          "face": 30,
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "say": "Back at Bix's Block Shop, Pip blames the snowman.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1,
+            0.3
+          ],
+          "face": -20,
+          "pose": "point",
+          "mood": "angry"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "Touch this snowman and\nmittens trap your hands"
+}
