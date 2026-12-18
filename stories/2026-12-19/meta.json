@@ -1,43 +1,28 @@
 {
   "date": "2026-12-19",
   "usage": {
-    "input": 85651,
-    "output": 54215,
+    "input": 57330,
+    "output": 36000,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 14072,
+        "input": 14218,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 14299,
+        "input": 14447,
         "output": 12000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 14072,
+        "input": 14218,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 14299,
+        "input": 14447,
         "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 14072,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 14299,
-        "output": 10085
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 538,
-        "output": 2130
       }
     ]
   },
