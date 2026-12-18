@@ -468,5 +468,16 @@
     "customer": "Kofi, a kid whose toy robot broke on the sidewalk, and grumpy Mr. Crabb snatched it and said 'Mine now.' Crabb has been grabbing every broken toy on the street all week.",
     "item": "Nell, a lime-green block ninja girl who can sneak anywhere without making a single sound",
     "file": "stories/2026-12-18/b.json"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "c",
+    "length": "short",
+    "title": "The Key That Locks Secrets Inside Your Mouth",
+    "engine": "rule loophole",
+    "type": "comedy",
+    "customer": "Ada, a kid planning a surprise birthday party for her mom tonight, while her friend Pip, Bix's little sister, blabs every secret she hears",
+    "item": "a golden block key: whisper a secret into it, and nobody can say that secret out loud until midnight. They just say 'Pineapple!'",
+    "file": "stories/2026-12-18/c.json"
   }
 ]

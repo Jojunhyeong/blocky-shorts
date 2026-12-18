@@ -1,0 +1,671 @@
+{
+  "title": "The Key That Locks Secrets Inside Your Mouth",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "ada": {
+      "name": "Ada",
+      "skin": "#8d5a3b",
+      "shirt": "#f783ac",
+      "pants": "#5f3dc4",
+      "hair": "#1a120c",
+      "hairStyle": "curly",
+      "voice": "Zephyr"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#8d5a3b",
+      "shirt": "#ffa94d",
+      "pants": "#495057",
+      "hair": "#1a120c",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    },
+    "crabb": {
+      "name": "Mr. Crabb",
+      "skin": "#e8b48a",
+      "shirt": "#6c757d",
+      "pants": "#343a40",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "age": "elder",
+      "voice": "Schedar"
+    },
+    "dad": {
+      "name": "Dad",
+      "skin": "#7a4b2e",
+      "shirt": "#1c7ed6",
+      "pants": "#343a40",
+      "hair": "#111111",
+      "hairStyle": "short",
+      "age": "adult",
+      "voice": "Charon"
+    }
+  },
+  "shots": [
+    {
+      "say": "This key locks secrets. Nobody can say them.",
+      "set": "street",
+      "cam": "face:ada",
+      "time": "evening",
+      "music": "happy",
+      "punch": true,
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            0.8,
+            1
+          ],
+          "y": 1.6,
+          "size": 1.2,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            0,
+            0.5
+          ],
+          "face": 0,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Not even Ada. And she had guests to invite.",
+      "set": "street",
+      "cam": "wide",
+      "time": "evening",
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 60,
+          "pose": "shock",
+          "hold": "key",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1.4,
+            -0.5
+          ],
+          "face": -60,
+          "pose": "idle",
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "That morning, Ada asked, \"Mom, what's my Christmas surprise?\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "mom",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "\"Pineapple!\" Mom said. Then she hummed and walked away.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            1.5,
+            2.5
+          ],
+          "to": [
+            4.5,
+            3
+          ],
+          "face": 90,
+          "pose": "walk",
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At Bix's Block Shop, Ada said, \"Mom's party is tonight. Pip blabs.\"",
+      "set": "shop",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": -20,
+          "talk": true,
+          "mood": "sad"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": -30,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"I'm telling!\" Pip grinned. \"I'm telling everybody!\"",
+      "set": "shop",
+      "cam": "close:pip",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": 50,
+          "mood": "angry"
+        }
+      ]
+    },
+    {
+      "say": "\"Second key today,\" Bix said. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1.3,
+          "color": "#ffd43b",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "talk": true,
+          "mood": "happy"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1,
+            0.4
+          ],
+          "face": -20,
+          "mood": "shock"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": -30,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Ada whispered. Pip blurted, \"Mom's party is at... PINEAPPLE!\"",
+      "set": "shop",
+      "cam": "face:pip",
+      "music": "happy",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0.5
+          ],
+          "face": 0,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "ada",
+          "at": [
+            -0.6,
+            0.4
+          ],
+          "face": 40,
+          "pose": "laugh",
+          "hold": "key",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "\"Mr. Crabb, come to Mom's... PINEAPPLE!\" Crabb backed away.",
+      "set": "street",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            -1,
+            0
+          ],
+          "face": 60,
+          "pose": "point",
+          "talk": true,
+          "mood": "shock"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            1,
+            -0.5
+          ],
+          "to": [
+            2.5,
+            -1.5
+          ],
+          "face": -60,
+          "pose": "walk",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "She called Grandma. Grandma heard forty pineapples.",
+      "set": "city",
+      "cam": "close:ada",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            0,
+            -1
+          ],
+          "face": 0,
+          "pose": "sad",
+          "hold": "phone",
+          "holdColor": "#4dabf7"
+        }
+      ]
+    },
+    {
+      "say": "\"Nobody can SAY it,\" Ada grinned. \"But Pip can carry notes.\"",
+      "set": "street",
+      "cam": "mid",
+      "sfx": "ding",
+      "props": [
+        {
+          "item": "note",
+          "at": [
+            -0.3,
+            0.6
+          ],
+          "size": 1
+        },
+        {
+          "item": "note",
+          "at": [
+            0.1,
+            0.8
+          ],
+          "size": 1
+        },
+        {
+          "item": "note",
+          "at": [
+            0.4,
+            0.5
+          ],
+          "size": 1
+        }
+      ],
+      "actors": [
+        {
+          "id": "ada",
+          "at": [
+            -1.2,
+            0
+          ],
+          "face": 60,
+          "pose": "point",
+          "talk": true,
+          "mood": "happy",
+          "hold": "note"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            0
+          ],
+          "face": -60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "Pip delivered forty notes. She couldn't spill one word.",
+      "set": "street",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            -5,
+            -0.5
+          ],
+          "to": [
+            5,
+            -0.5
+          ],
+          "face": 90,
+          "pose": "run",
+          "hold": "note",
+          "mood": "happy"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            3,
+            -2
+          ],
+          "face": -40,
+          "pose": "shock",
+          "hold": "note"
+        }
+      ]
+    },
+    {
+      "say": "That night, Mom walked into a packed kitchen.",
+      "set": "kitchen",
+      "cam": "wide",
+      "time": "night",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0,
+            0.5
+          ],
+          "y": 1.25,
+          "size": 1.4
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            5,
+            3
+          ],
+          "face": -90,
+          "pose": "shock",
+          "mood": "happy"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 60,
+          "pose": "cheer"
+        },
+        {
+          "id": "pip",
+          "at": [
+            0.5,
+            3.2
+          ],
+          "face": 60,
+          "pose": "cheer"
+        },
+        {
+          "id": "crabb",
+          "at": [
+            -3.5,
+            2.5
+          ],
+          "face": 50,
+          "pose": "idle",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the key vanished. Pip yelled, \"SURPRISE PARTY!\"",
+      "set": "kitchen",
+      "cam": "face:pip",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            -0.8,
+            3
+          ],
+          "y": 1.4,
+          "size": 1,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "pip",
+          "at": [
+            0.5,
+            3.2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Mom's pocket sparkled. The first key! \"Dad's home for Christmas!\"",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "night",
+      "music": "happy",
+      "punch": true,
+      "sfx": "tada",
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            3,
+            3.5
+          ],
+          "y": 1.6,
+          "size": 1,
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            2.5,
+            3
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "dad",
+          "at": [
+            6,
+            3.5
+          ],
+          "to": [
+            0.5,
+            3
+          ],
+          "face": -90,
+          "pose": "walk",
+          "mood": "happy",
+          "hold": "gift"
+        },
+        {
+          "id": "ada",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 90,
+          "pose": "hug",
+          "mood": "cry"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop has one key left. Pip knows.",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "night",
+      "props": [
+        {
+          "item": "key",
+          "at": [
+            0.5,
+            -1.2
+          ],
+          "y": 1.25,
+          "size": 1.1,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.5,
+            0.4
+          ],
+          "face": -30,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A key that locks any\nsecret in your mouth"
+}

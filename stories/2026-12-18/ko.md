@@ -39,3 +39,25 @@
 | 12 | At midnight, Nell sparkled away. Kofi's robot beeped and walked. | 자정이 되자 Nell은 반짝이며 사라졌다. Kofi의 로봇이 삑삑거리더니 걸어갔다. |
 | 13 | Then Pip popped out. "I brought him the toys. And I didn't tell!" | 그때 Pip이 튀어나왔다. "내가 그 사람에게 장난감을 가져다줬어. 그리고 아무한테도 말 안 했지!" |
 | 14 | Bix's Block Shop's quietest ninja? Turns out it's Pip. | Bix's Block Shop에서 가장 조용한 닌자? 알고 보니 그건 Pip이었다. |
+
+## 쇼츠 c (1분 이내)
+### 입 안의 비밀을 잠그는 열쇠
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | This key locks secrets. Nobody can say them. | 이 열쇠는 비밀을 잠가요. 아무도 그 비밀을 말할 수 없어요. |
+| 2 | Not even Ada. And she had guests to invite. | 에이다조차도 말할 수 없어요. 게다가 그녀는 초대할 손님이 있었거든요. |
+| 3 | That morning, Ada asked, "Mom, what's my Christmas surprise?" | 그날 아침, 에이다가 물었어요. "엄마, 제 크리스마스 선물이 뭐예요?" |
+| 4 | "Pineapple!" Mom said. Then she hummed and walked away. | "파인애플!" 엄마가 말했어요. 그러고는 콧노래를 부르며 자리를 떠났어요. |
+| 5 | At Bix's Block Shop, Ada said, "Mom's party is tonight. Pip blabs." | 빅스 블록 가게에서 에이다가 말했어요. "엄마 파티가 오늘 밤이야. 핍은 입이 가벼워." |
+| 6 | "I'm telling!" Pip grinned. "I'm telling everybody!" | "내가 말할 거야!" 핍이 씩 웃으며 말했어요. "모두에게 다 말할 거야!" |
+| 7 | "Second key today," Bix said. "Built to last... until midnight." | "오늘 두 번째 열쇠야." 빅스가 말했어요. "자정까지 버티도록 만들었지." |
+| 8 | Ada whispered. Pip blurted, "Mom's party is at... PINEAPPLE!" | 에이다가 속삭였어요. 그런데 핍이 불쑥 외쳤어요. "엄마 파티는... 파인애플에서 해!" |
+| 9 | "Mr. Crabb, come to Mom's... PINEAPPLE!" Crabb backed away. | "크랩 씨, 엄마 파티에 오세요... 파인애플이에요!" 크랩 씨가 뒷걸음질 쳤어요. |
+| 10 | She called Grandma. Grandma heard forty pineapples. | 에이다가 할머니께 전화했어요. 할머니는 파인애플이 마흔 번 들렸어요. |
+| 11 | "Nobody can SAY it," Ada grinned. "But Pip can carry notes." | "아무도 그 말을 할 수 없어." 에이다가 씩 웃었어요. "하지만 핍은 쪽지를 전할 수 있지." |
+| 12 | Pip delivered forty notes. She couldn't spill one word. | 핍은 쪽지를 마흔 장 전했어요. 하지만 단 한 마디도 입 밖에 낼 수 없었어요. |
+| 13 | That night, Mom walked into a packed kitchen. | 그날 밤, 엄마가 사람들로 가득 찬 부엌에 들어섰어요. |
+| 14 | At midnight, the key vanished. Pip yelled, "SURPRISE PARTY!" | 자정이 되자 열쇠가 사라졌어요. 핍이 외쳤어요. "깜짝 파티다!" |
+| 15 | Mom's pocket sparkled. The first key! "Dad's home for Christmas!" | 엄마의 주머니가 반짝였어요. 첫 번째 열쇠였어요! "아빠가 크리스마스에 집에 오신대요!" |
+| 16 | Bix's Block Shop has one key left. Pip knows. | 빅스 블록 가게에는 열쇠가 하나 남아 있어요. 핍은 알고 있어요. |

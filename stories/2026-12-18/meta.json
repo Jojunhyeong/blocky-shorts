@@ -31,8 +31,8 @@
     "question": "What did Grandma do with Dex's backpack?"
   },
   "usage": {
-    "input": 28067,
-    "output": 18000,
+    "input": 28629,
+    "output": 19242,
     "calls": [
       {
         "model": "claude-opus-5-5",
@@ -42,7 +42,12 @@
       {
         "model": "claude-opus-5-5",
         "input": 14148,
-        "output": 12000
+        "output": 11925
+      },
+      {
+        "model": "claude-haiku-5-5",
+        "input": 562,
+        "output": 1317
       }
     ]
   },
@@ -76,5 +81,35 @@
     "length": "short",
     "hook": "A block ninja who can\nsneak in ANYWHERE",
     "question": "Did you guess Pip was in on the secret?"
+  },
+  "c": {
+    "title": "The Key That Locks Secrets Inside Your Mouth",
+    "description": "Ada locks her mom's surprise party inside a magic block key, so nobody can say it. Not even Ada. Now she has to invite the whole street without saying a single word about it.",
+    "tags": [
+      "bix's block shop",
+      "blocky animation",
+      "magic key",
+      "surprise party",
+      "secret",
+      "funny story",
+      "animated short",
+      "kids story",
+      "christmas story",
+      "family"
+    ],
+    "idea": {
+      "engine": "rule loophole",
+      "type": "comedy",
+      "customer": "Ada, a kid planning a surprise birthday party for her mom tonight, while her friend Pip, Bix's little sister, blabs every secret she hears",
+      "item": "a golden block key: whisper a secret into it, and nobody can say that secret out loud until midnight. They just say 'Pineapple!'",
+      "clue": "That morning, Mom answers Ada's Christmas question with a weird 'Pineapple!' (shot 4), and Bix says it's his 'second key today' (shot 7)",
+      "twists": [
+        "At midnight the key vanishes and Pip finally yells 'SURPRISE PARTY!', after the party is already over",
+        "Mom's pocket sparkles. She bought the first key that morning to lock her own secret: Dad is home for Christmas, and he walks in"
+      ]
+    },
+    "length": "short",
+    "hook": "A key that locks any\nsecret in your mouth",
+    "question": "What secret would YOU lock in the key?"
   }
 }
