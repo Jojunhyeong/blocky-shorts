@@ -490,5 +490,16 @@
     "customer": "Cole, a kid whose snowman ends up on grumpy Mr. Crabb's porch every morning, and Crabb blames Cole for the prank",
     "item": "sky-blue block mittens: put them on a snowman, and whoever touches it next gets a pair stuck on their hands until midnight",
     "file": "stories/2026-12-19/c.json"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "b",
+    "length": "short",
+    "title": "POV: Every Lie You Tell Makes Your Backpack Heavier",
+    "engine": "comeuppance",
+    "type": "comedy",
+    "customer": "Kai, a kid whose teen sister Brooke breaks things around the house and blames him every time, so Kai keeps getting grounded",
+    "item": "a lime-green block backpack: blame someone else for your own mess, and it jumps onto YOUR back, getting heavier with every fib, until midnight",
+    "file": "stories/2026-12-19/b.json"
   }
 ]

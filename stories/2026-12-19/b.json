@@ -1,0 +1,522 @@
+{
+  "title": "POV: Every Lie You Tell Makes Your Backpack Heavier",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "kai": {
+      "name": "Kai",
+      "skin": "#c68a5e",
+      "shirt": "#4dabf7",
+      "pants": "#495057",
+      "hair": "#1a1a1a",
+      "hairStyle": "spiky",
+      "age": "kid",
+      "voice": "Achird"
+    },
+    "brooke": {
+      "name": "Brooke",
+      "skin": "#c68a5e",
+      "shirt": "#e64980",
+      "pants": "#212529",
+      "hair": "#1a1a1a",
+      "hairStyle": "long",
+      "age": "teen",
+      "voice": "Zephyr"
+    },
+    "mom": {
+      "name": "Mom",
+      "skin": "#b97a50",
+      "shirt": "#f08c00",
+      "pants": "#343a40",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "adult",
+      "voice": "Sulafat"
+    }
+  },
+  "shots": [
+    {
+      "say": "Blame Kai, and this backpack jumps on YOU.",
+      "set": "kitchen",
+      "cam": "close:brooke",
+      "music": "happy",
+      "punch": true,
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "fall",
+          "wear": "backpack",
+          "wearColor": "#82c91e"
+        }
+      ]
+    },
+    {
+      "say": "Every fib makes it heavier. Even Kai's.",
+      "set": "kitchen",
+      "cam": "wide",
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            -0.5,
+            3
+          ],
+          "face": 30,
+          "pose": "shock",
+          "wear": "backpack",
+          "wearColor": "#82c91e",
+          "label": "?"
+        },
+        {
+          "id": "kai",
+          "at": [
+            2.5,
+            3
+          ],
+          "face": -50,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "That morning: \"My sister breaks stuff and blames me!\" Kai told Bix.",
+      "set": "shop",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "normal"
+        },
+        {
+          "id": "kai",
+          "at": [
+            0.3,
+            0.4
+          ],
+          "face": 0,
+          "pose": "angry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Kai wasn't perfect either. He'd hidden broccoli on Brooke's plate.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "props": [
+        {
+          "item": "bowl",
+          "at": [
+            1,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#40c057"
+        }
+      ],
+      "actors": [
+        {
+          "id": "kai",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "brooke",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "hold": "phone"
+        }
+      ]
+    },
+    {
+      "say": "Bix built a lime-green backpack. Blame someone falsely, it jumps on you.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#82c91e",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0.6,
+            -2.3
+          ],
+          "face": -20,
+          "pose": "point"
+        },
+        {
+          "id": "kai",
+          "at": [
+            -0.8,
+            0.4
+          ],
+          "face": 20,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Works on everyone. Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "face:bix",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Brooke knocked a cake down. \"Kai did it!\" Thud!",
+      "set": "kitchen",
+      "cam": "wide",
+      "music": "happy",
+      "sfx": "thud",
+      "props": [
+        {
+          "item": "cake",
+          "at": [
+            0.4,
+            2.6
+          ],
+          "color": "#f783ac"
+        }
+      ],
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            1.8,
+            3
+          ],
+          "face": -60,
+          "pose": "point",
+          "wear": "backpack",
+          "wearColor": "#82c91e",
+          "talk": true
+        },
+        {
+          "id": "kai",
+          "at": [
+            -2.2,
+            3
+          ],
+          "face": 60,
+          "pose": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"Kai broke the lamp too!\" Double weight. She waddled like a penguin.",
+      "set": "kitchen",
+      "cam": "mid",
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            2.5,
+            3
+          ],
+          "to": [
+            -0.5,
+            3
+          ],
+          "face": -90,
+          "pose": "walk",
+          "wear": "backpack",
+          "wearColor": "#82c91e",
+          "talk": true,
+          "label": "x2"
+        },
+        {
+          "id": "kai",
+          "at": [
+            -3,
+            3
+          ],
+          "face": 60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "She blamed the wind, the mailman, the goldfish. Splat.",
+      "set": "kitchen",
+      "cam": "high",
+      "sfx": "fail",
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "fall",
+          "wear": "backpack",
+          "wearColor": "#82c91e",
+          "label": "x99"
+        },
+        {
+          "id": "kai",
+          "at": [
+            -2.5,
+            2.5
+          ],
+          "face": 40,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "\"Why are you on the floor?\" Mom asked.",
+      "set": "kitchen",
+      "cam": "close:mom",
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            3,
+            2.5
+          ],
+          "face": -60,
+          "pose": "shock",
+          "talk": true
+        },
+        {
+          "id": "brooke",
+          "at": [
+            0,
+            3
+          ],
+          "face": 0,
+          "pose": "fall",
+          "wear": "backpack",
+          "wearColor": "#82c91e"
+        }
+      ]
+    },
+    {
+      "say": "\"Fine! I broke everything! Not Kai!\" The backpack floated off.",
+      "set": "kitchen",
+      "cam": "face:brooke",
+      "sfx": "pop",
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            -1,
+            3
+          ],
+          "color": "#82c91e",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "brooke",
+          "at": [
+            0,
+            3
+          ],
+          "face": 20,
+          "pose": "cry",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Who hid broccoli on Brooke's plate?\" Mom asked at dinner.",
+      "set": "kitchen",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "props": [
+        {
+          "item": "bowl",
+          "at": [
+            1,
+            0.5
+          ],
+          "y": 1.25,
+          "color": "#40c057"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mom",
+          "at": [
+            0,
+            2.6
+          ],
+          "face": 0,
+          "pose": "point",
+          "talk": true
+        },
+        {
+          "id": "kai",
+          "at": [
+            -2.2,
+            0.5
+          ],
+          "face": 90,
+          "sit": true,
+          "mood": "shock"
+        },
+        {
+          "id": "brooke",
+          "at": [
+            2.2,
+            0.5
+          ],
+          "face": -90,
+          "sit": true,
+          "mood": "normal"
+        }
+      ]
+    },
+    {
+      "say": "\"Uh... Brooke did?\" THUD.",
+      "set": "kitchen",
+      "cam": "close:kai",
+      "time": "evening",
+      "music": "happy",
+      "punch": true,
+      "sfx": "thud",
+      "actors": [
+        {
+          "id": "kai",
+          "at": [
+            -1.5,
+            3
+          ],
+          "face": 0,
+          "pose": "fall",
+          "wear": "backpack",
+          "wearColor": "#82c91e",
+          "talk": true
+        },
+        {
+          "id": "brooke",
+          "at": [
+            1.8,
+            3
+          ],
+          "face": -60,
+          "pose": "laugh"
+        }
+      ]
+    },
+    {
+      "say": "Kai carried it until midnight. Every heavy minute.",
+      "set": "room",
+      "cam": "wide",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "backpack",
+          "at": [
+            -3.4,
+            -0.4
+          ],
+          "y": 0.62,
+          "color": "#82c91e",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "kai",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sad"
+        }
+      ]
+    },
+    {
+      "say": "Kai's back at Bix's Block Shop. Asking for a lighter backpack.",
+      "set": "shop",
+      "cam": "mid",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "kai",
+          "at": [
+            0.4,
+            0.4
+          ],
+          "face": -10,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "Blame someone else and\nthis backpack jumps on YOU"
+}
