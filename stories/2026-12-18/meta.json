@@ -31,25 +31,9 @@
     "question": "What did Grandma do with Dex's backpack?"
   },
   "usage": {
-    "input": 28629,
-    "output": 19242,
-    "calls": [
-      {
-        "model": "claude-opus-5-5",
-        "input": 13919,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 14148,
-        "output": 11925
-      },
-      {
-        "model": "claude-haiku-5-5",
-        "input": 562,
-        "output": 1317
-      }
-    ]
+    "input": 0,
+    "output": 0,
+    "calls": []
   },
   "b": {
     "title": "Why Does Mr. Crabb Keep Taking Broken Toys?",
