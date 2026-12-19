@@ -501,5 +501,16 @@
     "customer": "Kai, a kid whose teen sister Brooke breaks things around the house and blames him every time, so Kai keeps getting grounded",
     "item": "a lime-green block backpack: blame someone else for your own mess, and it jumps onto YOUR back, getting heavier with every fib, until midnight",
     "file": "stories/2026-12-19/b.json"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "a",
+    "length": "short",
+    "title": "The Star That Makes Everyone Stare At You",
+    "engine": "wish gone wrong",
+    "type": "comedy",
+    "customer": "Rafi, a quiet kid nobody ever notices. Teachers skip his name at roll call, and kids walk right past him.",
+    "item": "a golden block star: whoever holds it gets noticed by EVERYONE, nonstop, until midnight",
+    "file": "stories/2026-12-19/a.json"
   }
 ]

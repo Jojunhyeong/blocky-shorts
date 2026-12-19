@@ -1,33 +1,23 @@
 {
   "date": "2026-12-19",
   "usage": {
-    "input": 57848,
-    "output": 37532,
+    "input": 29490,
+    "output": 18019,
     "calls": [
       {
         "model": "claude-opus-5-5",
-        "input": 14218,
+        "input": 14377,
         "output": 6000
       },
       {
         "model": "claude-opus-5-5",
-        "input": 14447,
-        "output": 12000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 14218,
-        "output": 6000
-      },
-      {
-        "model": "claude-opus-5-5",
-        "input": 14447,
-        "output": 11484
+        "input": 14605,
+        "output": 10017
       },
       {
         "model": "claude-haiku-5-5",
-        "input": 518,
-        "output": 2048
+        "input": 508,
+        "output": 2002
       }
     ]
   },
@@ -90,5 +80,35 @@
     "length": "short",
     "hook": "Blame someone else and\nthis backpack jumps on YOU",
     "question": "Was it fair that the backpack got Kai too?"
+  },
+  "a": {
+    "title": "The Star That Makes Everyone Stare At You",
+    "description": "Rafi is the kid nobody notices, so Bix builds him a golden star that makes EVERYONE notice him. Fan clubs, parades and a crowd in his bedroom later, Rafi learns who was watching all along.",
+    "tags": [
+      "bix block shop",
+      "blocky animation",
+      "magic star",
+      "wish gone wrong",
+      "funny story",
+      "kids cartoon",
+      "animated short",
+      "shy kid",
+      "story for kids",
+      "until midnight"
+    ],
+    "idea": {
+      "engine": "wish gone wrong",
+      "type": "comedy",
+      "customer": "Rafi, a quiet kid nobody ever notices. Teachers skip his name at roll call, and kids walk right past him.",
+      "item": "a golden block star: whoever holds it gets noticed by EVERYONE, nonstop, until midnight",
+      "clue": "In shot 2, while the whole crowd chases Rafi, his neighbor Juno just waves calmly like always. At the bus stop she says 'Hi, Rafi' without gasping.",
+      "twists": [
+        "After midnight, Ms. Vale skips his name again. This time Rafi stands up and says 'Here. It's Rafi.' He doesn't need the star anymore.",
+        "Bix reveals the star never worked on Juno. She had noticed Rafi all along."
+      ]
+    },
+    "length": "short",
+    "hook": "A star that makes\nEVERYONE notice you",
+    "question": "Would YOU want everyone to notice you for one whole day?"
   }
 }

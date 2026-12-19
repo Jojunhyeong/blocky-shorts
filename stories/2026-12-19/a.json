@@ -1,0 +1,710 @@
+{
+  "title": "The Star That Makes Everyone Stare At You",
+  "cast": {
+    "bix": {
+      "name": "Bix",
+      "skin": "#f6cfa6",
+      "shirt": "#12b886",
+      "pants": "#1c3d5a",
+      "hair": "#2b1d14",
+      "hairStyle": "short",
+      "hoodie": true
+    },
+    "rafi": {
+      "name": "Rafi",
+      "skin": "#c68e5f",
+      "shirt": "#748ffc",
+      "pants": "#495057",
+      "hair": "#1a1110",
+      "hairStyle": "short",
+      "hoodie": true,
+      "voice": "Achird",
+      "age": "kid"
+    },
+    "juno": {
+      "name": "Juno",
+      "skin": "#8d5a3b",
+      "shirt": "#f783ac",
+      "pants": "#5c3d99",
+      "hair": "#2b1a12",
+      "hairStyle": "curly",
+      "voice": "Zephyr",
+      "age": "kid"
+    },
+    "gus": {
+      "name": "Gus",
+      "skin": "#f1c7a0",
+      "shirt": "#ff922b",
+      "pants": "#2f9e44",
+      "hair": "#e8590c",
+      "hairStyle": "spiky",
+      "voice": "Fenrir",
+      "age": "kid"
+    },
+    "pip": {
+      "name": "Pip",
+      "skin": "#f6cfa6",
+      "shirt": "#f783ac",
+      "pants": "#7048e8",
+      "hair": "#2b1d14",
+      "hairStyle": "bun",
+      "age": "kid",
+      "size": 0.72,
+      "voice": "Leda"
+    },
+    "vale": {
+      "name": "Ms. Vale",
+      "skin": "#e0ac7e",
+      "shirt": "#be4bdb",
+      "pants": "#343a40",
+      "hair": "#6b4226",
+      "hairStyle": "bun",
+      "voice": "Kore",
+      "age": "adult"
+    }
+  },
+  "shots": [
+    {
+      "say": "This star makes everyone notice you. EVERYONE.",
+      "set": "street",
+      "cam": "close:rafi",
+      "time": "day",
+      "music": "happy",
+      "punch": true,
+      "sfx": "whoosh",
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            3,
+            0.5
+          ],
+          "to": [
+            -2,
+            0.5
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "gus",
+          "at": [
+            6,
+            0.2
+          ],
+          "to": [
+            1,
+            0.2
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "happy"
+        },
+        {
+          "id": "pip",
+          "at": [
+            7,
+            -0.8
+          ],
+          "to": [
+            2,
+            -0.8
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "happy"
+        },
+        {
+          "id": "vale",
+          "at": [
+            7.5,
+            0.8
+          ],
+          "to": [
+            3,
+            0.8
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Well... almost everyone.",
+      "set": "street",
+      "cam": "wide",
+      "time": "day",
+      "actors": [
+        {
+          "id": "juno",
+          "at": [
+            -4,
+            -1.5
+          ],
+          "face": 0,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "id": "rafi",
+          "at": [
+            4,
+            1
+          ],
+          "to": [
+            -6,
+            1
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "gus",
+          "at": [
+            7,
+            1.5
+          ],
+          "to": [
+            -3,
+            1.5
+          ],
+          "pose": "run",
+          "face": -90,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "\"Nobody ever notices me,\" Rafi told Bix. \"Not even teachers.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 20,
+          "mood": "normal"
+        },
+        {
+          "id": "rafi",
+          "at": [
+            0.8,
+            0.3
+          ],
+          "face": -30,
+          "pose": "sad",
+          "mood": "sad",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "Bix snapped golden blocks together. \"Built to last... until midnight.\"",
+      "set": "shop",
+      "cam": "close:bix",
+      "time": "day",
+      "music": "magic",
+      "sfx": "sparkle",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b",
+          "appear": true,
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "rafi",
+          "at": [
+            0.8,
+            0.3
+          ],
+          "face": -30,
+          "pose": "shock",
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "At the bus stop, kids gasped. Except Juno. \"Hi, Rafi,\" she said.",
+      "set": "street",
+      "cam": "mid",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            0,
+            -0.5
+          ],
+          "face": 0,
+          "mood": "happy",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "gus",
+          "at": [
+            2.2,
+            -0.8
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "pip",
+          "at": [
+            3.4,
+            -0.2
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "juno",
+          "at": [
+            -2,
+            -0.6
+          ],
+          "face": 60,
+          "pose": "wave",
+          "mood": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "say": "\"Rafi, line leader! Rafi, class president!\" cheered Ms. Vale.",
+      "set": "school",
+      "cam": "mid",
+      "time": "day",
+      "actors": [
+        {
+          "id": "vale",
+          "at": [
+            4.5,
+            -2
+          ],
+          "face": -50,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "rafi",
+          "at": [
+            -1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "gus",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "By lunch, Gus started the Rafi Fan Club. Members: everybody.",
+      "set": "school",
+      "cam": "close:gus",
+      "time": "day",
+      "actors": [
+        {
+          "id": "gus",
+          "at": [
+            0,
+            2
+          ],
+          "face": 0,
+          "pose": "cheer",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "pip",
+          "at": [
+            -2,
+            1.6
+          ],
+          "face": 30,
+          "pose": "cheer"
+        },
+        {
+          "id": "rafi",
+          "at": [
+            3,
+            1
+          ],
+          "face": -40,
+          "pose": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "Walking home, a parade followed. \"Rafi sneezed!\" Pip blurted. \"I'm telling!\"",
+      "set": "city",
+      "cam": "wide",
+      "time": "day",
+      "sfx": "boing",
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            -1,
+            -1
+          ],
+          "to": [
+            -5,
+            -1
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.5,
+            -1.5
+          ],
+          "to": [
+            -2.5,
+            -1.5
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "gus",
+          "at": [
+            2.5,
+            -0.5
+          ],
+          "to": [
+            -1.5,
+            -0.5
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy",
+          "hold": "note",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "vale",
+          "at": [
+            4,
+            -1.2
+          ],
+          "to": [
+            0,
+            -1.2
+          ],
+          "pose": "walk",
+          "face": -90,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "They even crammed into his bedroom. \"We'll watch you brush!\" said Gus.",
+      "set": "room",
+      "cam": "mid",
+      "time": "evening",
+      "music": "tense",
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "shock",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        },
+        {
+          "id": "gus",
+          "at": [
+            -1,
+            1
+          ],
+          "face": -60,
+          "pose": "cheer",
+          "talk": true
+        },
+        {
+          "id": "pip",
+          "at": [
+            1.2,
+            1.5
+          ],
+          "face": -70,
+          "pose": "point"
+        },
+        {
+          "id": "vale",
+          "at": [
+            3.5,
+            0.5
+          ],
+          "face": -70,
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Rafi ran to the one person not staring. Juno scooted over.",
+      "set": "park",
+      "cam": "mid",
+      "time": "evening",
+      "music": "sad",
+      "actors": [
+        {
+          "id": "juno",
+          "at": [
+            -0.6,
+            -0.25
+          ],
+          "face": 30,
+          "sit": true,
+          "mood": "happy"
+        },
+        {
+          "id": "rafi",
+          "at": [
+            3.5,
+            1.5
+          ],
+          "to": [
+            1,
+            0.4
+          ],
+          "pose": "walk",
+          "face": -60,
+          "mood": "sad",
+          "hold": "star",
+          "holdColor": "#ffd43b"
+        }
+      ]
+    },
+    {
+      "say": "At midnight, the star crumbled into sparkles.",
+      "set": "room",
+      "cam": "close:rafi",
+      "time": "night",
+      "music": "magic",
+      "sfx": "vanish",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            -3,
+            0.5
+          ],
+          "color": "#ffd43b",
+          "spin": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            -4.4,
+            -0.4
+          ],
+          "face": 90,
+          "sit": true,
+          "pose": "sleep"
+        }
+      ]
+    },
+    {
+      "say": "Next morning, Ms. Vale skipped his name. Rafi stood. \"Here. It's Rafi.\"",
+      "set": "school",
+      "cam": "close:rafi",
+      "time": "day",
+      "music": "happy",
+      "actors": [
+        {
+          "id": "rafi",
+          "at": [
+            -1.5,
+            0.8
+          ],
+          "face": 30,
+          "pose": "wave",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "vale",
+          "at": [
+            4.5,
+            -2
+          ],
+          "face": -50,
+          "pose": "shock"
+        },
+        {
+          "id": "gus",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": 0,
+          "sit": true,
+          "mood": "shock"
+        }
+      ]
+    },
+    {
+      "say": "\"That star never worked on Juno,\" Bix said. \"She already noticed you.\"",
+      "set": "shop",
+      "cam": "mid",
+      "time": "day",
+      "punch": true,
+      "sfx": "tada",
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            0,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "point",
+          "mood": "happy",
+          "talk": true
+        },
+        {
+          "id": "rafi",
+          "at": [
+            1.2,
+            0.3
+          ],
+          "face": -60,
+          "pose": "shock"
+        },
+        {
+          "id": "juno",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "face": 60,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ]
+    },
+    {
+      "say": "Bix's Block Shop still has one star. Nobody's noticed it.",
+      "set": "shop",
+      "cam": "wide",
+      "time": "day",
+      "props": [
+        {
+          "item": "star",
+          "at": [
+            0.8,
+            -1.2
+          ],
+          "y": 1.25,
+          "color": "#ffd43b"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bix",
+          "at": [
+            -0.5,
+            -2.3
+          ],
+          "face": 0,
+          "pose": "laugh"
+        },
+        {
+          "id": "rafi",
+          "at": [
+            1.5,
+            0.5
+          ],
+          "to": [
+            3,
+            1.5
+          ],
+          "pose": "walk",
+          "face": 90,
+          "mood": "happy"
+        },
+        {
+          "id": "juno",
+          "at": [
+            0.5,
+            0.5
+          ],
+          "to": [
+            2,
+            1.5
+          ],
+          "pose": "walk",
+          "face": 90,
+          "mood": "happy"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "google": "en-US-Chirp3-HD-Puck",
+    "rate": 1.1
+  },
+  "top": "A star that makes\nEVERYONE notice you"
+}

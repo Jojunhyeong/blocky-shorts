@@ -41,3 +41,23 @@
 | 13 | "Uh... Brooke did?" THUD. | "음... 브룩이요?" 쿵. |
 | 14 | Kai carried it until midnight. Every heavy minute. | 카이는 자정까지 그 가방을 들고 다녔다. 무거운 매 순간을. |
 | 15 | Kai's back at Bix's Block Shop. Asking for a lighter backpack. | 카이가 빅스의 블록 가게에 다시 찾아갔다. 더 가벼운 배낭을 달라고 부탁하려고. |
+
+## 쇼츠 a (1분 이내)
+### 모두가 너를 쳐다보게 만드는 별
+
+| 컷 | 영어 | 한국어 |
+|---|---|---|
+| 1 | This star makes everyone notice you. EVERYONE. | 이 별은 모두가 너를 알아보게 만들어. 전부! |
+| 2 | Well... almost everyone. | 음... 거의 모두. |
+| 3 | "Nobody ever notices me," Rafi told Bix. "Not even teachers." | "아무도 나를 알아보지 않아," 라피가 빅스에게 말했다. "선생님들조차도." |
+| 4 | Bix snapped golden blocks together. "Built to last... until midnight." | 빅스가 황금 블록을 딱 붙였다. "오래가도록 만들었어... 자정까지는." |
+| 5 | At the bus stop, kids gasped. Except Juno. "Hi, Rafi," she said. | 버스 정류장에서 아이들이 숨을 헉 들이켰다. 주노만 빼고. "안녕, 라피," 그녀가 말했다. |
+| 6 | "Rafi, line leader! Rafi, class president!" cheered Ms. Vale. | "라피, 줄 반장! 라피, 학급 회장!" 베일 선생님이 환호했다. |
+| 7 | By lunch, Gus started the Rafi Fan Club. Members: everybody. | 점심시간쯤 거스가 라피 팬클럽을 만들었다. 회원: 모두. |
+| 8 | Walking home, a parade followed. "Rafi sneezed!" Pip blurted. "I'm telling!" | 집에 걸어갈 때 퍼레이드가 따라왔다. "라피가 재채기했어!" 핍이 불쑥 외쳤다. "내가 이를 거야!" |
+| 9 | They even crammed into his bedroom. "We'll watch you brush!" said Gus. | 아이들은 그의 침실까지 몰려들었다. "네가 양치하는 거 볼 거야!" 거스가 말했다. |
+| 10 | Rafi ran to the one person not staring. Juno scooted over. | 라피는 쳐다보지 않는 단 한 사람에게 달려갔다. 주노가 옆으로 비켜 앉았다. |
+| 11 | At midnight, the star crumbled into sparkles. | 자정이 되자 별이 반짝이는 가루로 부서졌다. |
+| 12 | Next morning, Ms. Vale skipped his name. Rafi stood. "Here. It's Rafi." | 다음 날 아침, 베일 선생님이 그의 이름을 건너뛰었다. 라피가 일어섰다. "여기요. 라피예요." |
+| 13 | "That star never worked on Juno," Bix said. "She already noticed you." | "그 별은 주노한테는 한 번도 안 통했어," 빅스가 말했다. "걔는 이미 너를 알아봤잖아." |
+| 14 | Bix's Block Shop still has one star. Nobody's noticed it. | 빅스의 블록 가게에는 아직 별 하나가 남아 있다. 아무도 그걸 눈여겨보지 않았다. |
